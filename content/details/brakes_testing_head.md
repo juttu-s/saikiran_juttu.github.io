@@ -105,7 +105,7 @@ Developed and validated a custom **floating brake caliper** to suit the geometry
   - Pedal force vs stopping distance  
   - Response time  
 
-![Test Rig](/saikiran_juttu.github.io/uploads/test.png)  
+![Test Rig](/saikiran_juttu.github.io/uploads/test.jpg)  
 *On-field brake performance testing with Arduino sensor rig*
 
 ---

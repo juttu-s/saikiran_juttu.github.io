@@ -37,6 +37,35 @@
 
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;The Scout Mini in the lab: Livox MID360 on the mast, RealSense D455 facing forward, Jetson AGX Orin on the deck&#34; srcset=&#34;
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/featured_hu12757144491290792516.webp 400w,
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/featured_hu12221592373139877704.webp 760w,
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/featured_hu6746114885164847095.webp 1200w&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/featured_hu12757144491290792516.webp&#34;
+               width=&#34;760&#34;
+               height=&#34;428&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;/figure&gt;
+
+&lt;em&gt;The platform. MID360 on top, D455 behind the green baffles, Orin and the Scout base underneath.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure  &gt;
+  &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Stack architecture: sensors feeding the detector, the safety monitor as sole cmd_vel publisher, and the navigation path&#34; srcset=&#34;
                /saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu6569021334288778683.webp 400w,
                /saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu2217318525004034442.webp 760w,
@@ -87,8 +116,65 @@
       &lt;/tr&gt;
   &lt;/tbody&gt;
 &lt;/table&gt;
+&lt;p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure  &gt;
+  &lt;div class=&#34;flex justify-center	&#34;&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Live safety output: the monitor shows SAFETY SLOW holding at a person 1.73 m ahead, capping speed at 0.39 m/s, with per-object distances on the detections&#34; srcset=&#34;
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/safety-live_hu2716896231282242632.webp 400w,
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/safety-live_hu18040879440484782277.webp 760w,
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/safety-live_hu10315170855354586697.webp 1200w&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/safety-live_hu2716896231282242632.webp&#34;
+               width=&#34;760&#34;
+               height=&#34;462&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;/figure&gt;
+
+&lt;em&gt;The monitor is the live annotated feed. The banner is the safety node&amp;rsquo;s own state — SLOW, holding for a person 1.73 m ahead, forward speed capped at 0.39 m/s — and the right-hand screen is the per-cycle telemetry it publishes.&lt;/em&gt;&lt;/p&gt;
 &lt;h3 id=&#34;the-stop-distance-is-a-function-of-speed&#34;&gt;The stop distance is a function of speed&lt;/h3&gt;
 $$d_{stop} = d_0 + v \cdot t_{reaction} + \frac{v^2}{2a_{decel}}$$&lt;p&gt;At 0.5 m/s with the shipped defaults that is 0.8 + 0.15 + 0.125 = &lt;strong&gt;1.08 m&lt;/strong&gt;. Braking distance is not a constant, and treating it as one is how you get a robot that is safe at 0.2 m/s and not at 0.5.&lt;/p&gt;
+&lt;p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure  &gt;
+  &lt;div class=&#34;flex justify-center	&#34;&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;The three zones drawn to scale: STOP, SLOW and OK bands ahead of the robot with the 1.08 m stop line marked&#34; srcset=&#34;
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/safety-zones_hu3593021235269890762.webp 400w,
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/safety-zones_hu17006087443193079395.webp 760w,
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/safety-zones_hu10881505971256927424.webp 1200w&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/safety-zones_hu3593021235269890762.webp&#34;
+               width=&#34;760&#34;
+               height=&#34;427&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;/figure&gt;
+&lt;/p&gt;
 &lt;h3 id=&#34;time-to-collision-not-just-distance&#34;&gt;Time-to-collision, not just distance&lt;/h3&gt;
 &lt;p&gt;Distance alone can&amp;rsquo;t tell a person walking &lt;em&gt;past&lt;/em&gt; the robot from one walking &lt;em&gt;into&lt;/em&gt; it. The TTC check uses &lt;code&gt;/rs_detector/tracks&lt;/code&gt;, which carry velocity fitted in &lt;code&gt;odom&lt;/code&gt; so the robot&amp;rsquo;s own motion is removed, follows the person&amp;rsquo;s relative velocity in a straight line, and computes when that line enters the robot&amp;rsquo;s circle. Someone crossing outside the circle never triggers it.&lt;/p&gt;
 &lt;h3 id=&#34;hysteresis-because-the-first-live-test-flickered&#34;&gt;Hysteresis, because the first live test flickered&lt;/h3&gt;
@@ -3135,7 +3221,7 @@ that doesn&amp;rsquo;t survive re-derivation — into a difference that is unamb
 
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/test.png&#34; alt=&#34;Test Rig&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/test.jpg&#34; alt=&#34;Test Rig&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;br&gt;
 &lt;em&gt;On-field brake performance testing with Arduino sensor rig&lt;/em&gt;&lt;/p&gt;

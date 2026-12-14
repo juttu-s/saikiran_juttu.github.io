@@ -161,4 +161,4 @@ skills:
       - name: CAN Bus, ODrive Motor Controllers
         percent: 78
 ---
-**Saikiran Juttu is a Robotics Software Engineer who recently earned his MS in Robotics from Northeastern University. He specializes in SLAM, state estimation, and multi-robot planning, with extensive experience deploying ROS 2 navigation stacks on embedded edge devices (NVIDIA Jetson). His work spans graph-based optimization (GTSAM), perception pipelines, and autonomy in GPS-denied environments, bridging academic research and industry-grade robotics systems.**
+I build autonomy that runs on real robots — perception, state estimation and planning, deployed on embedded hardware rather than left in simulation. Lately that has meant a person-aware safety and navigation stack on a Jetson-powered Scout Mini, heterogeneous UAV–UGV exploration at Northeastern's Multi-Agent Robotics Lab, and field robotics in Colorado. I care most about the part where it has to work outside the lab.

@@ -18,13 +18,16 @@ summary: A full ROS Noetic autonomy stack for an AgileX Scout Mini — GPU perso
 featured: true
 url_code: 'https://github.com/juttu-s/scout-mini-autonomy'
 image:
-  filename: featured.png
+  filename: featured.jpg
   preview_only: true
 ---
 
 A complete autonomy stack running on an **AgileX Scout Mini** with a **Jetson AGX Orin**, a **RealSense D455** and a **Livox MID360** — perception, a safety monitor, lidar-map navigation, a SLAM comparison harness, and the Docker and CI machinery that gets a tested release onto the robot.
 
 The part I care most about is the safety layer, because it is the one component where being wrong has a physical consequence. Everything else in the stack is arranged around the constraint that **one node owns `/cmd_vel` and nothing else is allowed to write to it**.
+
+![The Scout Mini in the lab: Livox MID360 on the mast, RealSense D455 facing forward, Jetson AGX Orin on the deck](featured.jpg)
+*The platform. MID360 on top, D455 behind the green baffles, Orin and the Scout base underneath.*
 
 ![Stack architecture: sensors feeding the detector, the safety monitor as sole cmd_vel publisher, and the navigation path](architecture.png)
 
@@ -44,11 +47,16 @@ People come from the detector as 3-D positions, get transformed into `base_link`
 | **STOP (full)** | anyone inside `footprint_radius + turn_margin` | all motion zero, turning included |
 | **FAULT** | no detector output, detections older than 0.3 s, or missing camera TF | all motion zero; needs 1 s of healthy input to recover |
 
+![Live safety output: the monitor shows SAFETY SLOW holding at a person 1.73 m ahead, capping speed at 0.39 m/s, with per-object distances on the detections](safety-live.jpg)
+*The monitor is the live annotated feed. The banner is the safety node's own state — SLOW, holding for a person 1.73 m ahead, forward speed capped at 0.39 m/s — and the right-hand screen is the per-cycle telemetry it publishes.*
+
 ### The stop distance is a function of speed
 
 $$d_{stop} = d_0 + v \cdot t_{reaction} + \frac{v^2}{2a_{decel}}$$
 
 At 0.5 m/s with the shipped defaults that is 0.8 + 0.15 + 0.125 = **1.08 m**. Braking distance is not a constant, and treating it as one is how you get a robot that is safe at 0.2 m/s and not at 0.5.
+
+![The three zones drawn to scale: STOP, SLOW and OK bands ahead of the robot with the 1.08 m stop line marked](safety-zones.png)
 
 ### Time-to-collision, not just distance
 
