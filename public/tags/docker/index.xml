@@ -5,12 +5,199 @@
     <link>https://juttu-s.github.io/saikiran_juttu.github.io/tags/docker/</link>
       <atom:link href="https://juttu-s.github.io/saikiran_juttu.github.io/tags/docker/index.xml" rel="self" type="application/rss+xml" />
     <description>Docker</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 26 Apr 2024 00:00:00 +0000</lastBuildDate>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 20 Nov 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://juttu-s.github.io/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png</url>
       <title>Docker</title>
       <link>https://juttu-s.github.io/saikiran_juttu.github.io/tags/docker/</link>
     </image>
+    
+    <item>
+      <title>Scout Mini — Perception, Safety and Navigation on Real Hardware</title>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/</link>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/</guid>
+      <description>&lt;p&gt;A complete autonomy stack running on an &lt;strong&gt;AgileX Scout Mini&lt;/strong&gt; with a &lt;strong&gt;Jetson AGX Orin&lt;/strong&gt;, a &lt;strong&gt;RealSense D455&lt;/strong&gt; and a &lt;strong&gt;Livox MID360&lt;/strong&gt; — perception, a safety monitor, lidar-map navigation, a SLAM comparison harness, and the Docker and CI machinery that gets a tested release onto the robot.&lt;/p&gt;
+&lt;p&gt;The part I care most about is the safety layer, because it is the one component where being wrong has a physical consequence. Everything else in the stack is arranged around the constraint that &lt;strong&gt;one node owns &lt;code&gt;/cmd_vel&lt;/code&gt; and nothing else is allowed to write to it&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure  &gt;
+  &lt;div class=&#34;flex justify-center	&#34;&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Stack architecture: sensors feeding the detector, the safety monitor as sole cmd_vel publisher, and the navigation path&#34; srcset=&#34;
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/featured_hu10628383795038624846.webp 400w,
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/featured_hu16365770676934043983.webp 760w,
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/featured_hu10956724015633259319.webp 1200w&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/featured_hu10628383795038624846.webp&#34;
+               width=&#34;760&#34;
+               height=&#34;443&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;/figure&gt;
+&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;the-safety-monitor&#34;&gt;The safety monitor&lt;/h2&gt;
+&lt;p&gt;&lt;code&gt;scout_safety&lt;/code&gt; sits between every command source and the wheels. It publishes &lt;code&gt;/cmd_vel&lt;/code&gt; at a fixed 20 Hz and emits zeros whenever nothing is allowed to move. Command inputs are prioritised — &lt;code&gt;/teleop/cmd_vel&lt;/code&gt; at 10 beats &lt;code&gt;/nav/cmd_vel&lt;/code&gt; at 5, so a human always overrides autonomy — and an input has to be newer than 0.5 s to count at all.&lt;/p&gt;
+&lt;p&gt;People come from the detector as 3-D positions, get transformed into &lt;code&gt;base_link&lt;/code&gt;, and drive a state:&lt;/p&gt;
+&lt;table&gt;
+  &lt;thead&gt;
+      &lt;tr&gt;
+          &lt;th&gt;State&lt;/th&gt;
+          &lt;th&gt;Trigger&lt;/th&gt;
+          &lt;th&gt;Effect&lt;/th&gt;
+      &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+      &lt;tr&gt;
+          &lt;td&gt;&lt;strong&gt;OK&lt;/strong&gt;&lt;/td&gt;
+          &lt;td&gt;nobody constrains motion&lt;/td&gt;
+          &lt;td&gt;command passed through, capped at &lt;code&gt;max_speed&lt;/code&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;&lt;strong&gt;SLOW&lt;/strong&gt;&lt;/td&gt;
+          &lt;td&gt;person in the corridor within &lt;code&gt;slow_distance&lt;/code&gt;, or seen without depth&lt;/td&gt;
+          &lt;td&gt;forward speed scaled down toward the stop distance, floored at &lt;code&gt;min_slow_speed&lt;/code&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;&lt;strong&gt;STOP&lt;/strong&gt;&lt;/td&gt;
+          &lt;td&gt;person closer than the stop distance, or a track whose path enters the safety circle within &lt;code&gt;ttc_stop&lt;/code&gt;&lt;/td&gt;
+          &lt;td&gt;forward motion zero; reversing and turning still allowed so the robot can back away&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;&lt;strong&gt;STOP (full)&lt;/strong&gt;&lt;/td&gt;
+          &lt;td&gt;anyone inside &lt;code&gt;footprint_radius + turn_margin&lt;/code&gt;&lt;/td&gt;
+          &lt;td&gt;all motion zero, turning included&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;&lt;strong&gt;FAULT&lt;/strong&gt;&lt;/td&gt;
+          &lt;td&gt;no detector output, detections older than 0.3 s, or missing camera TF&lt;/td&gt;
+          &lt;td&gt;all motion zero; needs 1 s of healthy input to recover&lt;/td&gt;
+      &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h3 id=&#34;the-stop-distance-is-a-function-of-speed&#34;&gt;The stop distance is a function of speed&lt;/h3&gt;
+$$d_{stop} = d_0 + v \cdot t_{reaction} + \frac{v^2}{2a_{decel}}$$&lt;p&gt;At 0.5 m/s with the shipped defaults that is 0.8 + 0.15 + 0.125 = &lt;strong&gt;1.08 m&lt;/strong&gt;. Braking distance is not a constant, and treating it as one is how you get a robot that is safe at 0.2 m/s and not at 0.5.&lt;/p&gt;
+&lt;h3 id=&#34;time-to-collision-not-just-distance&#34;&gt;Time-to-collision, not just distance&lt;/h3&gt;
+&lt;p&gt;Distance alone can&amp;rsquo;t tell a person walking &lt;em&gt;past&lt;/em&gt; the robot from one walking &lt;em&gt;into&lt;/em&gt; it. The TTC check uses &lt;code&gt;/rs_detector/tracks&lt;/code&gt;, which carry velocity fitted in &lt;code&gt;odom&lt;/code&gt; so the robot&amp;rsquo;s own motion is removed, follows the person&amp;rsquo;s relative velocity in a straight line, and computes when that line enters the robot&amp;rsquo;s circle. Someone crossing outside the circle never triggers it.&lt;/p&gt;
+&lt;h3 id=&#34;hysteresis-because-the-first-live-test-flickered&#34;&gt;Hysteresis, because the first live test flickered&lt;/h3&gt;
+&lt;p&gt;The node applies the most restrictive result of the last 0.5 s, for SLOW as well as STOP. This exists because the first time it ran on the robot, a person standing at the corridor edge made it toggle OK ↔ SLOW &lt;strong&gt;every 50–100 ms&lt;/strong&gt;. A detector that drops one box for one frame shouldn&amp;rsquo;t produce a speed step.&lt;/p&gt;
+&lt;h3 id=&#34;anything-that-bypasses-it&#34;&gt;Anything that bypasses it&lt;/h3&gt;
+&lt;p&gt;The layer is only as good as its monopoly on &lt;code&gt;/cmd_vel&lt;/code&gt;, and plenty of ROS software publishes there by default — &lt;code&gt;teleop_twist_keyboard&lt;/code&gt; does. So the node queries the master every 2 s and logs an ERROR naming any other publisher, exposing it as &lt;code&gt;bypass&lt;/code&gt; in its state topic. Confirming that &lt;code&gt;scout_base_node&lt;/code&gt; was the &lt;em&gt;only&lt;/em&gt; subscriber and nothing else was publishing was a documented bring-up step, not an assumption.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;This is not a certified safety function.&lt;/strong&gt; It is perception-based monitoring in Python, the hardware e-stop stays within reach, and the limitations section below is not boilerplate.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;perception&#34;&gt;Perception&lt;/h2&gt;
+&lt;p&gt;YOLO11s as a &lt;strong&gt;TensorRT FP16&lt;/strong&gt; engine on the Orin, with 3-D positions taken as the median depth over the central region of each box, deprojected through the colour intrinsics. ByteTrack supplies stable ids, trails and 3-D velocity.&lt;/p&gt;
+&lt;p&gt;Two inference backends exist, and the move to DeepStream is the single biggest performance change in the project:&lt;/p&gt;
+&lt;table&gt;
+  &lt;thead&gt;
+      &lt;tr&gt;
+          &lt;th&gt;Live, 848×480 @ 30 Hz&lt;/th&gt;
+          &lt;th&gt;ultralytics&lt;/th&gt;
+          &lt;th&gt;DeepStream&lt;/th&gt;
+      &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+      &lt;tr&gt;
+          &lt;td&gt;FPS&lt;/td&gt;
+          &lt;td&gt;~21&lt;/td&gt;
+          &lt;td&gt;&lt;strong&gt;~29 (every frame)&lt;/strong&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Image → detections, p50 / p95&lt;/td&gt;
+          &lt;td&gt;104 / 118 ms&lt;/td&gt;
+          &lt;td&gt;&lt;strong&gt;69 / 94 ms&lt;/strong&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;CPU, mean of 12 cores&lt;/td&gt;
+          &lt;td&gt;70%&lt;/td&gt;
+          &lt;td&gt;&lt;strong&gt;15%&lt;/strong&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;The DeepStream path runs &lt;code&gt;appsrc → nvvideoconvert → nvstreammux → nvinfer (YOLO11s FP16) → nvtracker&lt;/code&gt;. Depth registration, 3-D positions, re-ID and every published topic are the same code either way, so the backend is a swap rather than a fork.&lt;/p&gt;
+&lt;h3 id=&#34;not-using-the-drivers-aligned-depth&#34;&gt;Not using the driver&amp;rsquo;s aligned depth&lt;/h3&gt;
+&lt;p&gt;&lt;code&gt;realsense-ros&lt;/code&gt; here links the apt &lt;code&gt;librealsense2&lt;/code&gt; 2.50 from &lt;code&gt;/opt/ros/noetic&lt;/code&gt;, which is CPU-only. Its alignment drops aligned depth to &lt;strong&gt;~5 Hz&lt;/strong&gt; and delivers colour in bursts at ~200 ms latency — unusable for a safety loop. Running the camera with &lt;code&gt;align_depth:=false&lt;/code&gt; keeps colour and depth at a steady 30 Hz, and the detector reprojects raw depth into the colour image on the GPU instead, matching the driver&amp;rsquo;s own aligned output to &lt;strong&gt;~5 mm median&lt;/strong&gt;. That registered depth is then republished for the navigation costmaps, so it gets computed once and used twice.&lt;/p&gt;
+&lt;h3 id=&#34;re-identification&#34;&gt;Re-identification&lt;/h3&gt;
+&lt;p&gt;ByteTrack matches on predicted position alone, so turning the camera away and back gave a person a brand-new id. New tracks now appear as &lt;code&gt;#?&lt;/code&gt; while a TensorRT appearance embedding is compared against people who have gone out of view; a cosine match ≥ 0.6 restores the old id, and people are remembered for 300 s. The tracker is class-gated so a person&amp;rsquo;s track cannot jump onto a chair.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;navigation&#34;&gt;Navigation&lt;/h2&gt;
+&lt;p&gt;DLIO builds a 3-D point-cloud map while driving under teleop; that map becomes both the localisation reference and, projected down, the 2-D grid for &lt;code&gt;move_base&lt;/code&gt;. &lt;code&gt;hdl_localization&lt;/code&gt; matches each MID360 scan to the 3-D map with NDT. The costmaps take a static layer, a &lt;strong&gt;3-D voxel layer&lt;/strong&gt; fed by both the lidar and the camera depth cloud, and inflation.&lt;/p&gt;
+&lt;h3 id=&#34;what-the-stand-test-actually-broke&#34;&gt;What the stand test actually broke&lt;/h3&gt;
+&lt;p&gt;Everything below came out of one afternoon of testing, and each row is a real failure with a real cause:&lt;/p&gt;
+&lt;table&gt;
+  &lt;thead&gt;
+      &lt;tr&gt;
+          &lt;th&gt;Symptom&lt;/th&gt;
+          &lt;th&gt;Cause&lt;/th&gt;
+          &lt;th&gt;Fix&lt;/th&gt;
+      &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+      &lt;tr&gt;
+          &lt;td&gt;&amp;ldquo;sensor origin out of map bounds&amp;rdquo;&lt;/td&gt;
+          &lt;td&gt;voxel grid sat below the lidar; &lt;code&gt;origin_z&lt;/code&gt; clamps to ≥ 0&lt;/td&gt;
+          &lt;td&gt;floor-level frames, floor-relative heights&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;lethal cells on the robot itself&lt;/td&gt;
+          &lt;td&gt;the Livox driver emits (0,0,0) for no-return beams — &lt;strong&gt;~18% of a scan&lt;/strong&gt;&lt;/td&gt;
+          &lt;td&gt;&lt;code&gt;CropBox&lt;/code&gt; drops ±0.4 m around the lidar&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;DWA &amp;ldquo;could not transform the global plan&amp;rdquo;&lt;/td&gt;
+          &lt;td&gt;&lt;code&gt;map → odom&lt;/code&gt; stamped with scan time, 0.3–0.7 s stale&lt;/td&gt;
+          &lt;td&gt;local patch post-dating the transform, like AMCL&amp;rsquo;s &lt;code&gt;transform_tolerance&lt;/code&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;localisation 0.56 s behind at &lt;strong&gt;415% CPU&lt;/strong&gt;&lt;/td&gt;
+          &lt;td&gt;NDT_OMP on 10 cm scans using every core&lt;/td&gt;
+          &lt;td&gt;25 cm scans, 4 threads → &lt;strong&gt;0.17 s, 148% CPU&lt;/strong&gt;, still 98.8% inliers&lt;/td&gt;
+      &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;A separate frame bug is worth naming because it was silent: until late October, &lt;code&gt;base_link&lt;/code&gt; &lt;em&gt;was&lt;/em&gt; the lidar rather than the Scout&amp;rsquo;s turning centre. Every turn in place swung the robot&amp;rsquo;s origin around a 0.18 m circle and the footprint sat 0.18 m too far forward — a geometry error that produces plausible-looking behaviour right up until it clips something.&lt;/p&gt;
+&lt;h3 id=&#34;the-map-you-record-is-not-the-map-you-want&#34;&gt;The map you record is not the map you want&lt;/h3&gt;
+&lt;p&gt;DLIO&amp;rsquo;s saved map is sparse because its keyframes are voxelised at 25 cm for odometry. Re-placing every full-resolution scan at DLIO&amp;rsquo;s pose and merging at 5 cm turned &lt;strong&gt;5,891 scans / 107 M points into 1.67 M voxels&lt;/strong&gt;, against DLIO&amp;rsquo;s own 57 k — the grid went from 1,541 occupied cells to 44,438, which is the difference between dotted lines and actual walls.&lt;/p&gt;
+&lt;p&gt;Then the floor test found the obvious-in-hindsight problem: the people walking behind the robot during mapping had been &lt;strong&gt;stamped into the map as walls, occupying 51% of the driven path&lt;/strong&gt;. Ignoring returns closer than 1.2 m and clearing the swept volume along the trajectory took that to 0%.&lt;/p&gt;
+&lt;h3 id=&#34;first-successful-goal&#34;&gt;First successful goal&lt;/h3&gt;
+&lt;p&gt;After fixing localisation initialisation, ghost obstacles in the global costmap, and a recovery spin running at twice the intended rate: &lt;strong&gt;79.8 s, 8.4 m driven, 0.14 m final position error, zero transform errors&lt;/strong&gt;, inliers ≥ 0.997.&lt;/p&gt;
+&lt;p&gt;It is not graceful yet — average speed 0.12 m/s with 19 turn-direction reversals over the drive. DWA tuning is the open item.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;shipping-it&#34;&gt;Shipping it&lt;/h2&gt;
+&lt;p&gt;Four containers split by &lt;strong&gt;failure domain&lt;/strong&gt; rather than one per process: &lt;code&gt;master&lt;/code&gt; never restarts because ROS 1 nodes don&amp;rsquo;t re-register with a new master, while &lt;code&gt;safety&lt;/code&gt;, &lt;code&gt;perception&lt;/code&gt; and &lt;code&gt;base&lt;/code&gt; restart on failure independently.&lt;/p&gt;
+&lt;p&gt;CI runs on every push: ruff and shellcheck, a &lt;code&gt;catkin_make&lt;/code&gt; of all four packages in &lt;code&gt;ros:noetic&lt;/code&gt;, unit tests, and — the useful part — &lt;strong&gt;each of the 15 safety scenarios as its own job&lt;/strong&gt; against a freshly started node with the shipped config. A failing scenario on master opens an issue listing every failed assertion with its measured value against its threshold, and attaches the bag and logs. The scenario that matters most: kill the detector mid-run and every &lt;code&gt;/cmd_vel&lt;/code&gt; must be exactly zero within the staleness budget of 0.39 s — &lt;strong&gt;measured 0.31–0.32 s&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Tagged releases build arm64 images to GHCR. &lt;code&gt;deploy.sh&lt;/code&gt; then pulls them onto the robot and gates the rollout — it verifies the images are arm64 and carry the tag&amp;rsquo;s commit, &lt;strong&gt;refuses to deploy unless the robot is idle&lt;/strong&gt;, runs the safety scenarios on the Orin itself, restarts the stack, smoke-tests it, and rolls back on failure. Perception is never built in CI because it needs CUDA and TensorRT on JetPack, so a deploy keeps whichever perception image is already running.&lt;/p&gt;
+&lt;p&gt;Nothing requiring the robot, the sensors or the GPU is tested in CI, and the README says so rather than implying coverage it doesn&amp;rsquo;t have.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;slam-comparison&#34;&gt;SLAM comparison&lt;/h2&gt;
+&lt;p&gt;&lt;code&gt;slam_eval&lt;/code&gt; replays one recorded session through &lt;strong&gt;DLIO, FAST-LIO, LIO-SAM and RTAB-Map&lt;/strong&gt; and scores them with &lt;code&gt;evo&lt;/code&gt;. The fiddly part is not running them, it is making the comparison fair: each method wants a different input format and stamps its output differently. FAST-LIO stamps the &lt;em&gt;end&lt;/em&gt; of a scan where DLIO stamps the header, so the harness carries a per-method &lt;code&gt;stamp_offset&lt;/code&gt;; the MID360 IMU reports acceleration in &lt;strong&gt;g&lt;/strong&gt; rather than m/s², which LIO-SAM needs converted; and each method&amp;rsquo;s body frame sits at a different offset from the lidar, so trajectories have to be moved into a common frame before any number means anything.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;known-limitations&#34;&gt;Known limitations&lt;/h2&gt;
+&lt;p&gt;Stated plainly, because a safety-adjacent system that advertises only its successes is worse than useless:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Forward view only.&lt;/strong&gt; The D455 sees ~87° × 58°. Sides and rear are blind — hence the reverse speed cap. The MID360 sees 360° but isn&amp;rsquo;t used for people yet.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Close range.&lt;/strong&gt; The D455&amp;rsquo;s minimum depth is ~0.4–0.5 m. Someone closer than that has no depth at all, handled by a box-size rule rather than a measurement.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Missed detections.&lt;/strong&gt; The stop logic only knows what YOLO reports. Poor light, occlusion, unusual poses and partial views all cost detections.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;People only.&lt;/strong&gt; COCO class 0 is protected; every other obstacle needs the lidar or depth path.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Python, not real-time.&lt;/strong&gt; A scheduling hiccup surfaces as stale detections and is handled as FAULT — fail-safe, but it is a fault, not protection.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Navigation is bench- and lab-tested&lt;/strong&gt;, not deployed. No global relocalisation; losing localisation means setting the pose by hand.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;stack&#34;&gt;Stack&lt;/h2&gt;
+&lt;p&gt;ROS Noetic, C++, Python. Jetson AGX Orin (JetPack, CUDA, TensorRT, DeepStream 6.3), AgileX Scout Mini over CAN, RealSense D455, Livox MID360. YOLO11, ByteTrack, DLIO, hdl_localization, NDT-OMP, move_base, PCL, Docker Compose, GitHub Actions, GHCR, Foxglove.&lt;/p&gt;
+</description>
+    </item>
     
     <item>
       <title>Kimera VIO on EuRoC and Custom Datasets</title>

@@ -23,6 +23,20 @@ sections:
 
   - block: collection
     content:
+      title: Robot Autonomy and Deployment
+      text: A full ROS stack on an AgileX Scout Mini — GPU perception, a speed-and-separation safety monitor, lidar-map navigation, and the containerised release pipeline that puts it on the robot.
+      count: 0
+      filters:
+        folders:
+          - project
+        category: Robot Autonomy and Deployment
+    design:
+      view: article-grid
+      fill_image: false
+      columns: 3
+
+  - block: collection
+    content:
       title: SLAM & Visual-Inertial Odometry
       text: Semantic and geometric SLAM, visual-inertial state estimation, and IMU/GNSS fusion — built in C++ and evaluated on benchmark and self-collected datasets.
       count: 0
