@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Dead Reckoning | Saikiran Juttu | Robotics Portfolio</title>
-    <link>http://localhost:1313/saikiran_juttu.github.io/tags/dead-reckoning/</link>
-      <atom:link href="http://localhost:1313/saikiran_juttu.github.io/tags/dead-reckoning/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://juttu-s.github.io/saikiran_juttu.github.io/tags/dead-reckoning/</link>
+      <atom:link href="https://juttu-s.github.io/saikiran_juttu.github.io/tags/dead-reckoning/index.xml" rel="self" type="application/rss+xml" />
     <description>Dead Reckoning</description>
     <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 09 Apr 2024 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>http://localhost:1313/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png</url>
+      <url>https://juttu-s.github.io/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png</url>
       <title>Dead Reckoning</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/tags/dead-reckoning/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/tags/dead-reckoning/</link>
     </image>
     
     <item>
       <title>Dead Reckoning with IMU &amp; GPS in Vehicle Navigation</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/project/dead-reckoning/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/dead-reckoning/</link>
       <pubDate>Tue, 09 Apr 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/project/dead-reckoning/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/dead-reckoning/</guid>
       <description>&lt;p&gt;Take away the GPS fix and a vehicle has to work out where it is from acceleration and rotation alone. This project does that end to end on real data — instrument a car, calibrate the magnetometer properly, fuse a heading estimate, integrate forward velocity, and reconstruct the trajectory — then compares the result against GPS to find out how long dead reckoning actually survives.&lt;/p&gt;
 &lt;p&gt;The short answer: &lt;strong&gt;about three minutes.&lt;/strong&gt; After that it is off by the length of a city block.&lt;/p&gt;
 &lt;p&gt;Coursework for &lt;strong&gt;EECE5554: Robotics Sensing and Navigation&lt;/strong&gt; at Northeastern.&lt;/p&gt;
@@ -50,10 +50,10 @@
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Magnetometer X-Y scatter before and after calibration — the measured ring offset from the origin, the calibrated ring centred on it&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/dead-reckoning/magnetometer-calibration_hu6564607695943048432.webp 400w,
-               /saikiran_juttu.github.io/project/dead-reckoning/magnetometer-calibration_hu4157646788420770913.webp 760w,
+               /saikiran_juttu.github.io/project/dead-reckoning/magnetometer-calibration_hu14454973726823894715.webp 400w,
+               /saikiran_juttu.github.io/project/dead-reckoning/magnetometer-calibration_hu7592282109666284957.webp 760w,
                /saikiran_juttu.github.io/project/dead-reckoning/magnetometer-calibration_hu17823870522234568360.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/dead-reckoning/magnetometer-calibration_hu6564607695943048432.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/dead-reckoning/magnetometer-calibration_hu14454973726823894715.webp&#34;
                width=&#34;760&#34;
                height=&#34;573&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -92,10 +92,10 @@
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Four-panel comparison: low-passed magnetometer yaw, high-passed gyro yaw, complementary filter output, and the VN-100&amp;rsquo;s own onboard heading estimate&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/dead-reckoning/heading-fusion_hu16052623581733354419.webp 400w,
-               /saikiran_juttu.github.io/project/dead-reckoning/heading-fusion_hu9034352427183490476.webp 760w,
+               /saikiran_juttu.github.io/project/dead-reckoning/heading-fusion_hu14214806734791839383.webp 400w,
+               /saikiran_juttu.github.io/project/dead-reckoning/heading-fusion_hu4622686545074696676.webp 760w,
                /saikiran_juttu.github.io/project/dead-reckoning/heading-fusion_hu864362406907695216.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/dead-reckoning/heading-fusion_hu16052623581733354419.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/dead-reckoning/heading-fusion_hu14214806734791839383.webp&#34;
                width=&#34;760&#34;
                height=&#34;372&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -125,10 +125,10 @@
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Raw integrated forward velocity against the filtered and clamped version&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/dead-reckoning/forward-velocity_hu6766549600153078957.webp 400w,
-               /saikiran_juttu.github.io/project/dead-reckoning/forward-velocity_hu2268536860800196880.webp 760w,
+               /saikiran_juttu.github.io/project/dead-reckoning/forward-velocity_hu6018675553702588067.webp 400w,
+               /saikiran_juttu.github.io/project/dead-reckoning/forward-velocity_hu5685097781785503478.webp 760w,
                /saikiran_juttu.github.io/project/dead-reckoning/forward-velocity_hu229241971526026250.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/dead-reckoning/forward-velocity_hu6766549600153078957.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/dead-reckoning/forward-velocity_hu6018675553702588067.webp&#34;
                width=&#34;760&#34;
                height=&#34;398&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -158,10 +158,10 @@
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Dead-reckoned trajectory beside the GPS ground track, both in Easting/Northing metres&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/dead-reckoning/trajectories_hu12573546119952805973.webp 400w,
-               /saikiran_juttu.github.io/project/dead-reckoning/trajectories_hu11079378006867108752.webp 760w,
+               /saikiran_juttu.github.io/project/dead-reckoning/trajectories_hu17750769211577741059.webp 400w,
+               /saikiran_juttu.github.io/project/dead-reckoning/trajectories_hu14887183009697581393.webp 760w,
                /saikiran_juttu.github.io/project/dead-reckoning/trajectories_hu14489892853533858604.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/dead-reckoning/trajectories_hu12573546119952805973.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/dead-reckoning/trajectories_hu17750769211577741059.webp&#34;
                width=&#34;760&#34;
                height=&#34;347&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;

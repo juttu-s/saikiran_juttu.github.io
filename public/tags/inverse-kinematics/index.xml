@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Inverse Kinematics | Saikiran Juttu | Robotics Portfolio</title>
-    <link>http://localhost:1313/saikiran_juttu.github.io/tags/inverse-kinematics/</link>
-      <atom:link href="http://localhost:1313/saikiran_juttu.github.io/tags/inverse-kinematics/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://juttu-s.github.io/saikiran_juttu.github.io/tags/inverse-kinematics/</link>
+      <atom:link href="https://juttu-s.github.io/saikiran_juttu.github.io/tags/inverse-kinematics/index.xml" rel="self" type="application/rss+xml" />
     <description>Inverse Kinematics</description>
     <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Sun, 01 Sep 2024 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>http://localhost:1313/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png</url>
+      <url>https://juttu-s.github.io/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png</url>
       <title>Inverse Kinematics</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/tags/inverse-kinematics/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/tags/inverse-kinematics/</link>
     </image>
     
     <item>
       <title>Teaching Assistant — Robot Mechanics &amp; Control</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/details/teaching-assistant/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/details/teaching-assistant/</link>
       <pubDate>Sun, 01 Sep 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/details/teaching-assistant/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/details/teaching-assistant/</guid>
       <description>&lt;h2 id=&#34;the-lab&#34;&gt;The lab&lt;/h2&gt;
 &lt;p&gt;Northeastern, Sep 2024 – Apr 2025. A MathWorks-funded, cost-optimised robotics
 curriculum built around the &lt;strong&gt;PincherX-100&lt;/strong&gt; — a four-DOF arm with Dynamixel
@@ -39,7 +39,7 @@ servos, cheap enough to put a cell in front of every student group.&lt;/p&gt;
 
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/px100_lab_cell.png&#34; alt=&#34;Annotated PincherX-100 workstation: overhead camera, side-view camera, marked workspace, payload and control computer&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/px100_lab_cell.png&#34; alt=&#34;Annotated PincherX-100 workstation: overhead camera, side-view camera, marked workspace, payload and control computer&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 
 &lt;em&gt;One lab cell. Overhead camera for marker-based pose estimation, side camera for

@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Saikiran Juttu | Robotics Portfolio</title>
-    <link>http://localhost:1313/saikiran_juttu.github.io/</link>
-      <atom:link href="http://localhost:1313/saikiran_juttu.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://juttu-s.github.io/saikiran_juttu.github.io/</link>
+      <atom:link href="https://juttu-s.github.io/saikiran_juttu.github.io/index.xml" rel="self" type="application/rss+xml" />
     <description>Saikiran Juttu | Robotics Portfolio</description>
     <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 24 Oct 2022 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>http://localhost:1313/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png</url>
+      <url>https://juttu-s.github.io/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png</url>
       <title>Saikiran Juttu | Robotics Portfolio</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/</link>
     </image>
     
     <item>
       <title>Scout Mini — Perception, Safety and Navigation on Real Hardware</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/project/scout-mini-autonomy/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/</link>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/project/scout-mini-autonomy/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/</guid>
       <description>&lt;p&gt;A complete autonomy stack running on an &lt;strong&gt;AgileX Scout Mini&lt;/strong&gt; with a &lt;strong&gt;Jetson AGX Orin&lt;/strong&gt;, a &lt;strong&gt;RealSense D455&lt;/strong&gt; and a &lt;strong&gt;Livox MID360&lt;/strong&gt; — perception, a safety monitor, lidar-map navigation, a SLAM comparison harness, and the Docker and CI machinery that gets a tested release onto the robot.&lt;/p&gt;
 &lt;p&gt;The part I care most about is the safety layer, because it is the one component where being wrong has a physical consequence. Everything else in the stack is arranged around the constraint that &lt;strong&gt;one node owns &lt;code&gt;/cmd_vel&lt;/code&gt; and nothing else is allowed to write to it&lt;/strong&gt;.&lt;/p&gt;
 &lt;p&gt;
@@ -38,10 +38,10 @@
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Stack architecture: sensors feeding the detector, the safety monitor as sole cmd_vel publisher, and the navigation path&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu10628383795038624846.webp 400w,
-               /saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu16365770676934043983.webp 760w,
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu6569021334288778683.webp 400w,
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu2217318525004034442.webp 760w,
                /saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu10956724015633259319.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu10628383795038624846.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu6569021334288778683.webp&#34;
                width=&#34;760&#34;
                height=&#34;443&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -201,9 +201,9 @@ $$d_{stop} = d_0 + v \cdot t_{reaction} + \frac{v^2}{2a_{decel}}$$&lt;p&gt;At 0.
     
     <item>
       <title>Debugging OpenVLA on LIBERO — From 0% to 99% Success</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/project/vla-libero-bench/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/vla-libero-bench/</link>
       <pubDate>Thu, 27 Aug 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/project/vla-libero-bench/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/vla-libero-bench/</guid>
       <description>&lt;p&gt;A &lt;strong&gt;vision-language-action (VLA)&lt;/strong&gt; model that &amp;ldquo;loads successfully&amp;rdquo; and a VLA model that &lt;em&gt;works&lt;/em&gt; are two very different things. This project benchmarks &lt;strong&gt;OpenVLA&lt;/strong&gt; and &lt;strong&gt;OpenVLA-OFT&lt;/strong&gt; on the &lt;strong&gt;LIBERO&lt;/strong&gt; manipulation benchmark, and documents the gap between those two states.&lt;/p&gt;
 &lt;p&gt;The headline result is not the final accuracy — it is that a naive but seemingly correct integration scored &lt;strong&gt;0% across 250 episodes&lt;/strong&gt;, and every point of recovery came from a specific, identifiable bug at the model–simulator boundary.&lt;/p&gt;
 &lt;blockquote&gt;
@@ -304,30 +304,30 @@ $$d_{stop} = d_0 + v \cdot t_{reaction} + \frac{v^2}{2a_{decel}}$$&lt;p&gt;At 0.
     
     <item>
       <title>Energy-Aware Collaborative Exploration for a UAV–UGV Team</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/project/uav-ugv-collaborative-exploration/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/uav-ugv-collaborative-exploration/</link>
       <pubDate>Sun, 01 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/project/uav-ugv-collaborative-exploration/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/uav-ugv-collaborative-exploration/</guid>
       <description>&lt;p&gt;Research with the Multi-Agent Robotics and Autonomy Lab, Northeastern University —
 C. I. Er, S. Juttu, Y. Yazıcıoğlu, &lt;a href=&#34;https://arxiv.org/abs/2603.22507&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;arXiv:2603.22507&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;The full write-up — problem, planner, coordinator, shared mapping and a hardware run —
-is on the &lt;a href=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/details/grad-research-assistant/&#34;&gt;Graduate Research Assistant&lt;/a&gt; page.&lt;/p&gt;
+is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/details/grad-research-assistant/&#34;&gt;Graduate Research Assistant&lt;/a&gt; page.&lt;/p&gt;
 </description>
     </item>
     
     <item>
       <title>Energy-Aware Collaborative Exploration for a UAV–UGV Team</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/publication/energy-aware-uav-ugv-exploration/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/publication/energy-aware-uav-ugv-exploration/</link>
       <pubDate>Sun, 01 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/publication/energy-aware-uav-ugv-exploration/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/publication/energy-aware-uav-ugv-exploration/</guid>
       <description>&lt;p&gt;This work was submitted to &lt;strong&gt;IEEE/RSJ IROS 2026&lt;/strong&gt;. It proposes a &lt;strong&gt;density-aware layered PRM&lt;/strong&gt; and a &lt;strong&gt;coupled orienteering formulation&lt;/strong&gt; for &lt;strong&gt;energy-bounded UAV–UGV collaborative exploration&lt;/strong&gt; with rendezvous constraints, validated through both simulation benchmarks and real-world experiments.&lt;/p&gt;
 </description>
     </item>
     
     <item>
       <title>Robotics Engineer Co-op</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/details/robotics-coop/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/details/robotics-coop/</link>
       <pubDate>Thu, 01 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/details/robotics-coop/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/details/robotics-coop/</guid>
       <description>&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;
 &lt;p&gt;Worked at Northeastern University on:&lt;/p&gt;
 &lt;hr&gt;
@@ -352,7 +352,7 @@ is on the &lt;a href=&#34;http://localhost:1313/saikiran_juttu.github.io/saikira
 
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/Robot.jpeg&#34; alt=&#34;Scout Mini Rover Setup&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/Robot.jpeg&#34; alt=&#34;Scout Mini Rover Setup&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;/p&gt;
 &lt;h3 id=&#34;slam-implementation&#34;&gt;SLAM Implementation&lt;/h3&gt;
@@ -366,7 +366,7 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
 &lt;/ul&gt;
 &lt;p&gt;&lt;strong&gt;RTAB-Map Demo:&lt;/strong&gt;&lt;/p&gt;
 &lt;video controls width=&#34;100%&#34; muted autoplay loop&gt;
-  &lt;source src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/RTAB_demo.mp4&#34; type=&#34;video/mp4&#34;&gt;
+  &lt;source src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/RTAB_demo.mp4&#34; type=&#34;video/mp4&#34;&gt;
 &lt;/video&gt;
 &lt;p&gt;&lt;strong&gt;LIO-SAM Screenshot:&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;
@@ -387,7 +387,7 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
 
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/lio_sam.png&#34; alt=&#34;LIO-SAM Visualization&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/lio_sam.png&#34; alt=&#34;LIO-SAM Visualization&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;/p&gt;
 &lt;hr&gt;
@@ -411,9 +411,9 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
     
     <item>
       <title>Autonomous Race Driving with Action Mapping RL</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/project/am-race-driving-rl/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/am-race-driving-rl/</link>
       <pubDate>Thu, 10 Apr 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/project/am-race-driving-rl/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/am-race-driving-rl/</guid>
       <description>&lt;h2 id=&#34;autonomous-race-driving-with-action-mapping-rl&#34;&gt;Autonomous Race Driving with Action Mapping RL&lt;/h2&gt;
 &lt;p&gt;This project evaluates the impact of &lt;strong&gt;Action Mapping (AM)&lt;/strong&gt; on &lt;strong&gt;deep reinforcement learning (DRL)&lt;/strong&gt; algorithms for high-speed autonomous race driving. The primary goal was to enforce &lt;strong&gt;friction and vehicle dynamics constraints&lt;/strong&gt; while ensuring agents could learn to complete laps efficiently and safely.&lt;/p&gt;
 &lt;p&gt;We &lt;strong&gt;extended the GitHub framework from the AM-RL paper&lt;/strong&gt; (ISA Transactions 2024) that used TD3 + AM, and &lt;strong&gt;re-implemented the actor-critic models using DDPG and SAC&lt;/strong&gt; with Action Mapping. The experiments were conducted on &lt;strong&gt;Track A&lt;/strong&gt; in the custom race simulator.&lt;/p&gt;
@@ -495,10 +495,10 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;TD3 vs DDPG Lap 1 &amp;amp; 2&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/am-race-driving-rl/TD3_DDPG_hu11255701520106207767.webp 400w,
-               /saikiran_juttu.github.io/project/am-race-driving-rl/TD3_DDPG_hu16877567874459994854.webp 760w,
+               /saikiran_juttu.github.io/project/am-race-driving-rl/TD3_DDPG_hu16546931629084983616.webp 400w,
+               /saikiran_juttu.github.io/project/am-race-driving-rl/TD3_DDPG_hu16294035329218128098.webp 760w,
                /saikiran_juttu.github.io/project/am-race-driving-rl/TD3_DDPG_hu9699183390352886908.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/am-race-driving-rl/TD3_DDPG_hu11255701520106207767.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/am-race-driving-rl/TD3_DDPG_hu16546931629084983616.webp&#34;
                width=&#34;601&#34;
                height=&#34;760&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -537,10 +537,10 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;SAC Lap 1 Intermediate Failures&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/am-race-driving-rl/SAC_hu7060679015506459835.webp 400w,
-               /saikiran_juttu.github.io/project/am-race-driving-rl/SAC_hu17451594598186353989.webp 760w,
+               /saikiran_juttu.github.io/project/am-race-driving-rl/SAC_hu7622361685122818620.webp 400w,
+               /saikiran_juttu.github.io/project/am-race-driving-rl/SAC_hu16538190734453390420.webp 760w,
                /saikiran_juttu.github.io/project/am-race-driving-rl/SAC_hu100650002741892404.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/am-race-driving-rl/SAC_hu7060679015506459835.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/am-race-driving-rl/SAC_hu7622361685122818620.webp&#34;
                width=&#34;655&#34;
                height=&#34;377&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -599,9 +599,9 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
     
     <item>
       <title>Sparse 3D Reconstruction and Bundle Adjustment</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/project/sparse-reconstruction/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/sparse-reconstruction/</link>
       <pubDate>Thu, 07 Nov 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/project/sparse-reconstruction/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/sparse-reconstruction/</guid>
       <description>&lt;p&gt;This project implements a full Structure from Motion (SfM) pipeline on a &lt;strong&gt;Buddha statue&lt;/strong&gt; using a sequence of &lt;strong&gt;24 grayscale images&lt;/strong&gt;. It combines feature detection, epipolar geometry, camera pose recovery, triangulation, and bundle adjustment.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;dataset&#34;&gt;Dataset&lt;/h3&gt;
@@ -675,10 +675,10 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Initial Trajectory&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/sparse-reconstruction/Initial_plot_hu12090084634136375331.webp 400w,
-               /saikiran_juttu.github.io/project/sparse-reconstruction/Initial_plot_hu6971695684859321629.webp 760w,
+               /saikiran_juttu.github.io/project/sparse-reconstruction/Initial_plot_hu10835635734811975330.webp 400w,
+               /saikiran_juttu.github.io/project/sparse-reconstruction/Initial_plot_hu3494654271948137486.webp 760w,
                /saikiran_juttu.github.io/project/sparse-reconstruction/Initial_plot_hu11908849571792030370.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/sparse-reconstruction/Initial_plot_hu12090084634136375331.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/sparse-reconstruction/Initial_plot_hu10835635734811975330.webp&#34;
                width=&#34;760&#34;
                height=&#34;282&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -704,10 +704,10 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Optimized Trajectory&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/sparse-reconstruction/Optimized_plot_hu1365288965832748826.webp 400w,
-               /saikiran_juttu.github.io/project/sparse-reconstruction/Optimized_plot_hu5432368712792554619.webp 760w,
+               /saikiran_juttu.github.io/project/sparse-reconstruction/Optimized_plot_hu5177776517657751393.webp 400w,
+               /saikiran_juttu.github.io/project/sparse-reconstruction/Optimized_plot_hu13466668276121951944.webp 760w,
                /saikiran_juttu.github.io/project/sparse-reconstruction/Optimized_plot_hu6617160073620067270.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/sparse-reconstruction/Optimized_plot_hu1365288965832748826.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/sparse-reconstruction/Optimized_plot_hu5177776517657751393.webp&#34;
                width=&#34;760&#34;
                height=&#34;282&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -738,9 +738,9 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
     
     <item>
       <title>Photo Mosaicking of Low-Contrast Underwater Images</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/project/photo-mosaicking/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/photo-mosaicking/</link>
       <pubDate>Sat, 05 Oct 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/project/photo-mosaicking/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/photo-mosaicking/</guid>
       <description>&lt;p&gt;This project implements a full photo mosaicking and optimization pipeline using low-contrast underwater images from the &lt;strong&gt;Skerki Bank Roman shipwreck&lt;/strong&gt; dataset. The approach registers both sequential and non-sequential images using SIFT and RANSAC, computes affine transformations, and optimizes a global trajectory using GTSAM.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;pipeline-breakdown&#34;&gt;Pipeline Breakdown&lt;/h3&gt;
@@ -797,10 +797,10 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Initial Trajectory&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/photo-mosaicking/plot_before_hu6875028771095386571.webp 400w,
-               /saikiran_juttu.github.io/project/photo-mosaicking/plot_before_hu3546410195309766098.webp 760w,
+               /saikiran_juttu.github.io/project/photo-mosaicking/plot_before_hu6074650671106195617.webp 400w,
+               /saikiran_juttu.github.io/project/photo-mosaicking/plot_before_hu13028397701127152722.webp 760w,
                /saikiran_juttu.github.io/project/photo-mosaicking/plot_before_hu3825931163024726418.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/photo-mosaicking/plot_before_hu6875028771095386571.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/photo-mosaicking/plot_before_hu6074650671106195617.webp&#34;
                width=&#34;571&#34;
                height=&#34;455&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -832,10 +832,10 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Optimized Trajectory&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/photo-mosaicking/plot_after_hu16779151673749428898.webp 400w,
-               /saikiran_juttu.github.io/project/photo-mosaicking/plot_after_hu14280678253068865284.webp 760w,
+               /saikiran_juttu.github.io/project/photo-mosaicking/plot_after_hu5978822041465436751.webp 400w,
+               /saikiran_juttu.github.io/project/photo-mosaicking/plot_after_hu8474152491501203495.webp 760w,
                /saikiran_juttu.github.io/project/photo-mosaicking/plot_after_hu13790384701387224375.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/photo-mosaicking/plot_after_hu16779151673749428898.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/photo-mosaicking/plot_after_hu5978822041465436751.webp&#34;
                width=&#34;580&#34;
                height=&#34;455&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -864,8 +864,8 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
 &lt;ul&gt;
 &lt;li&gt;🔗 &lt;a href=&#34;https://github.com/juttu-s/Photo-Mosaicking-of-Low-Contrast-Underwater-Images&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;GitHub Repository&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;📁 &lt;a href=&#34;https://drive.google.com/drive/folders/1AtvT65txGIgAG23NRs3EkvDET036a81O&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Skerki Dataset Reference (Google Drive)&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;📓 &lt;a href=&#34;http://localhost:1313/saikiran_juttu.github.io/files/Part1_and_2.ipynb&#34;&gt;Project Notebook&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;📓 &lt;a href=&#34;http://localhost:1313/saikiran_juttu.github.io/files/Part_3.ipynb&#34;&gt;Extended Analysis&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;📓 &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/files/Part1_and_2.ipynb&#34;&gt;Project Notebook&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;📓 &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/files/Part_3.ipynb&#34;&gt;Extended Analysis&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
@@ -878,9 +878,9 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
     
     <item>
       <title>Teaching Assistant — Robot Mechanics &amp; Control</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/details/teaching-assistant/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/details/teaching-assistant/</link>
       <pubDate>Sun, 01 Sep 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/details/teaching-assistant/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/details/teaching-assistant/</guid>
       <description>&lt;h2 id=&#34;the-lab&#34;&gt;The lab&lt;/h2&gt;
 &lt;p&gt;Northeastern, Sep 2024 – Apr 2025. A MathWorks-funded, cost-optimised robotics
 curriculum built around the &lt;strong&gt;PincherX-100&lt;/strong&gt; — a four-DOF arm with Dynamixel
@@ -903,7 +903,7 @@ servos, cheap enough to put a cell in front of every student group.&lt;/p&gt;
 
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/px100_lab_cell.png&#34; alt=&#34;Annotated PincherX-100 workstation: overhead camera, side-view camera, marked workspace, payload and control computer&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/px100_lab_cell.png&#34; alt=&#34;Annotated PincherX-100 workstation: overhead camera, side-view camera, marked workspace, payload and control computer&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 
 &lt;em&gt;One lab cell. Overhead camera for marker-based pose estimation, side camera for
@@ -1094,17 +1094,17 @@ eats the first hour of every lab session.&lt;/p&gt;
     
     <item>
       <title>Projects</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/projects/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/projects/</link>
       <pubDate>Sun, 19 May 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/projects/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/projects/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Kimera VIO on EuRoC and Custom Datasets</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/project/kimera-vio/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/kimera-vio/</link>
       <pubDate>Fri, 26 Apr 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/project/kimera-vio/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/kimera-vio/</guid>
       <description>&lt;p&gt;An evaluation and deployment project rather than an algorithms one. &lt;a href=&#34;https://github.com/MIT-SPARK/Kimera-VIO&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Kimera-VIO&lt;/a&gt; from MIT-SPARK was used as shipped; the work here was getting it running reproducibly, reproducing its published benchmark on EuRoC, and then pointing it at a sequence it had never seen — recorded on an Intel RealSense D455 in an ordinary office — to find out what breaks when you leave the benchmark behind.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;what-kimera-vio-is-doing&#34;&gt;What Kimera-VIO is doing&lt;/h2&gt;
@@ -1183,10 +1183,10 @@ eats the first hour of every lab session.&lt;/p&gt;
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;The post-optimisation trajectory recovering the oval path walked during recording&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/kimera-vio/trajectory_hu18271531692901669461.webp 400w,
-               /saikiran_juttu.github.io/project/kimera-vio/trajectory_hu14690658229423064687.webp 760w,
+               /saikiran_juttu.github.io/project/kimera-vio/trajectory_hu581713274263783659.webp 400w,
+               /saikiran_juttu.github.io/project/kimera-vio/trajectory_hu18268300548490970298.webp 760w,
                /saikiran_juttu.github.io/project/kimera-vio/trajectory_hu16662803654171847119.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/kimera-vio/trajectory_hu18271531692901669461.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/kimera-vio/trajectory_hu581713274263783659.webp&#34;
                width=&#34;760&#34;
                height=&#34;576&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -1213,9 +1213,9 @@ eats the first hour of every lab session.&lt;/p&gt;
     
     <item>
       <title>Semantic Geometric SLAM (SG-SLAM) in Dynamic Scenes</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/project/sg-slam/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/sg-slam/</link>
       <pubDate>Fri, 19 Apr 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/project/sg-slam/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/sg-slam/</guid>
       <description>&lt;p&gt;Feature-based visual SLAM assumes the world holds still. It doesn&amp;rsquo;t. When someone walks through the frame, their features get matched across keyframes like any other, and the optimiser dutifully fits a camera trajectory to a person who was never part of the scene geometry. On the TUM &lt;code&gt;fr3/walking_*&lt;/code&gt; sequences this is not a marginal degradation — ORB-SLAM2&amp;rsquo;s absolute trajectory error goes to roughly half a metre.&lt;/p&gt;
 &lt;p&gt;This project reimplements &lt;strong&gt;SG-SLAM&lt;/strong&gt; (&lt;a href=&#34;https://ieeexplore.ieee.org/document/10018238&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Cheng, Sun, Zhang &amp;amp; Zhang, &lt;em&gt;IEEE TIM&lt;/em&gt; vol. 72, 2023&lt;/a&gt;), which addresses this by adding two parallel threads to ORB-SLAM2 — one for object detection, one for semantic mapping — and a feature-rejection stage in the tracking thread that consults both geometry and semantics before deciding what to keep.&lt;/p&gt;
 &lt;p&gt;
@@ -1237,10 +1237,10 @@ eats the first hour of every lab session.&lt;/p&gt;
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;SG-SLAM running on a live RGB-D stream: ORB features tracked on the static scene while a person walks through the frame, the keyframe graph, and the semantically labelled point cloud in RViz&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/sg-slam/system_hu9625658651780549619.webp 400w,
-               /saikiran_juttu.github.io/project/sg-slam/system_hu10093939004686469362.webp 760w,
+               /saikiran_juttu.github.io/project/sg-slam/system_hu17973290864173766864.webp 400w,
+               /saikiran_juttu.github.io/project/sg-slam/system_hu13911282424951538620.webp 760w,
                /saikiran_juttu.github.io/project/sg-slam/system_hu15078296984376168334.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/sg-slam/system_hu9625658651780549619.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/sg-slam/system_hu17973290864173766864.webp&#34;
                width=&#34;760&#34;
                height=&#34;422&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -1301,10 +1301,10 @@ eats the first hour of every lab session.&lt;/p&gt;
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Detection overlay with bounding boxes and class confidences&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/sg-slam/detection_hu9192830305904395551.webp 400w,
-               /saikiran_juttu.github.io/project/sg-slam/detection_hu10414967818364573976.webp 760w,
+               /saikiran_juttu.github.io/project/sg-slam/detection_hu9771639990430944522.webp 400w,
+               /saikiran_juttu.github.io/project/sg-slam/detection_hu14959032348689412857.webp 760w,
                /saikiran_juttu.github.io/project/sg-slam/detection_hu7677053416326043211.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/sg-slam/detection_hu9192830305904395551.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/sg-slam/detection_hu9771639990430944522.webp&#34;
                width=&#34;368&#34;
                height=&#34;226&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -1332,10 +1332,10 @@ eats the first hour of every lab session.&lt;/p&gt;
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Semantic object map with per-object 3D coordinates in RViz&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/sg-slam/semantic-map_hu10489737656378413939.webp 400w,
-               /saikiran_juttu.github.io/project/sg-slam/semantic-map_hu13843709679552535452.webp 760w,
+               /saikiran_juttu.github.io/project/sg-slam/semantic-map_hu2658122057097975659.webp 400w,
+               /saikiran_juttu.github.io/project/sg-slam/semantic-map_hu14973663585730715698.webp 760w,
                /saikiran_juttu.github.io/project/sg-slam/semantic-map_hu13383796692928516754.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/sg-slam/semantic-map_hu10489737656378413939.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/sg-slam/semantic-map_hu2658122057097975659.webp&#34;
                width=&#34;368&#34;
                height=&#34;233&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -1414,9 +1414,9 @@ eats the first hour of every lab session.&lt;/p&gt;
     
     <item>
       <title>Automated Insect Leg Labeling using DeepLabCut</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/project/automated-insect-leg-labeling/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/automated-insect-leg-labeling/</link>
       <pubDate>Mon, 15 Apr 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/project/automated-insect-leg-labeling/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/automated-insect-leg-labeling/</guid>
       <description>&lt;p&gt;This project proposes a robust and scalable method for automating insect leg labeling using &lt;strong&gt;image processing, feature detection, and clustering&lt;/strong&gt;, enabling seamless integration with &lt;strong&gt;DeepLabCut&lt;/strong&gt; for behavioral analysis.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;methodology-overview&#34;&gt;Methodology Overview&lt;/h2&gt;
@@ -1451,10 +1451,10 @@ eats the first hour of every lab session.&lt;/p&gt;
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Canny Edge Result&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/canny_hu11275747406885085122.webp 400w,
-               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/canny_hu15745542599272552929.webp 760w,
+               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/canny_hu10583061073853200651.webp 400w,
+               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/canny_hu18382434038356851733.webp 760w,
                /saikiran_juttu.github.io/project/automated-insect-leg-labeling/canny_hu3473078471050911037.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/automated-insect-leg-labeling/canny_hu11275747406885085122.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/automated-insect-leg-labeling/canny_hu10583061073853200651.webp&#34;
                width=&#34;555&#34;
                height=&#34;350&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -1486,10 +1486,10 @@ eats the first hour of every lab session.&lt;/p&gt;
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Shi-Tomasi Detection&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/shi_tomasi_hu3655572418342755069.webp 400w,
-               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/shi_tomasi_hu14103565545081466617.webp 760w,
+               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/shi_tomasi_hu16834397630415386202.webp 400w,
+               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/shi_tomasi_hu8266434633803985349.webp 760w,
                /saikiran_juttu.github.io/project/automated-insect-leg-labeling/shi_tomasi_hu4890327641649225453.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/automated-insect-leg-labeling/shi_tomasi_hu3655572418342755069.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/automated-insect-leg-labeling/shi_tomasi_hu16834397630415386202.webp&#34;
                width=&#34;555&#34;
                height=&#34;350&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -1522,10 +1522,10 @@ eats the first hour of every lab session.&lt;/p&gt;
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Skeleton Extraction&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/skeleton_extraction_hu7723478630954022702.webp 400w,
-               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/skeleton_extraction_hu1654188756838549732.webp 760w,
+               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/skeleton_extraction_hu2777168497792121727.webp 400w,
+               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/skeleton_extraction_hu18420418376028627078.webp 760w,
                /saikiran_juttu.github.io/project/automated-insect-leg-labeling/skeleton_extraction_hu4799263873215453537.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/automated-insect-leg-labeling/skeleton_extraction_hu7723478630954022702.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/automated-insect-leg-labeling/skeleton_extraction_hu2777168497792121727.webp&#34;
                width=&#34;553&#34;
                height=&#34;355&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -1551,10 +1551,10 @@ eats the first hour of every lab session.&lt;/p&gt;
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Connected Components&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/connected_components_hu7217986797033856015.webp 400w,
-               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/connected_components_hu12195037151038958192.webp 760w,
+               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/connected_components_hu15438445544761050025.webp 400w,
+               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/connected_components_hu3856369857994161493.webp 760w,
                /saikiran_juttu.github.io/project/automated-insect-leg-labeling/connected_components_hu4918036970471170597.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/automated-insect-leg-labeling/connected_components_hu7217986797033856015.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/automated-insect-leg-labeling/connected_components_hu15438445544761050025.webp&#34;
                width=&#34;545&#34;
                height=&#34;378&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -1580,10 +1580,10 @@ eats the first hour of every lab session.&lt;/p&gt;
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Body Template&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/template_hu11659726123555705027.webp 400w,
-               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/template_hu18209107862982516437.webp 760w,
+               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/template_hu14776229017234661378.webp 400w,
+               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/template_hu16546087970491605463.webp 760w,
                /saikiran_juttu.github.io/project/automated-insect-leg-labeling/template_hu2884419823242467532.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/automated-insect-leg-labeling/template_hu11659726123555705027.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/automated-insect-leg-labeling/template_hu14776229017234661378.webp&#34;
                width=&#34;499&#34;
                height=&#34;353&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -1615,10 +1615,10 @@ eats the first hour of every lab session.&lt;/p&gt;
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Detected Leg Features&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/leg_features_hu7341448728120080587.webp 400w,
-               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/leg_features_hu18101909398949920466.webp 760w,
+               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/leg_features_hu12276522692830880217.webp 400w,
+               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/leg_features_hu7710386939621547473.webp 760w,
                /saikiran_juttu.github.io/project/automated-insect-leg-labeling/leg_features_hu14108854493791996505.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/automated-insect-leg-labeling/leg_features_hu7341448728120080587.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/automated-insect-leg-labeling/leg_features_hu12276522692830880217.webp&#34;
                width=&#34;489&#34;
                height=&#34;320&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -1644,10 +1644,10 @@ eats the first hour of every lab session.&lt;/p&gt;
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Feature Angles&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/angles_hu911305775039293742.webp 400w,
-               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/angles_hu16264059692635278634.webp 760w,
+               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/angles_hu12220021668273460364.webp 400w,
+               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/angles_hu6295184772007786828.webp 760w,
                /saikiran_juttu.github.io/project/automated-insect-leg-labeling/angles_hu12389778951175088630.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/automated-insect-leg-labeling/angles_hu911305775039293742.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/automated-insect-leg-labeling/angles_hu12220021668273460364.webp&#34;
                width=&#34;496&#34;
                height=&#34;338&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -1679,10 +1679,10 @@ eats the first hour of every lab session.&lt;/p&gt;
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;KMeans Clustering&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/kmeans_hu2991777993052901984.webp 400w,
-               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/kmeans_hu1537055730035741828.webp 760w,
+               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/kmeans_hu15780431472901370266.webp 400w,
+               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/kmeans_hu15170016718441474251.webp 760w,
                /saikiran_juttu.github.io/project/automated-insect-leg-labeling/kmeans_hu8003083638116927705.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/automated-insect-leg-labeling/kmeans_hu2991777993052901984.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/automated-insect-leg-labeling/kmeans_hu15780431472901370266.webp&#34;
                width=&#34;556&#34;
                height=&#34;406&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -1715,10 +1715,10 @@ eats the first hour of every lab session.&lt;/p&gt;
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;DLC Integration&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/integration_hu13320621738235640093.webp 400w,
-               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/integration_hu5511305675759056958.webp 760w,
+               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/integration_hu8569844049340531612.webp 400w,
+               /saikiran_juttu.github.io/project/automated-insect-leg-labeling/integration_hu2226910570023757860.webp 760w,
                /saikiran_juttu.github.io/project/automated-insect-leg-labeling/integration_hu10805202269737531730.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/automated-insect-leg-labeling/integration_hu13320621738235640093.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/automated-insect-leg-labeling/integration_hu8569844049340531612.webp&#34;
                width=&#34;671&#34;
                height=&#34;615&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -1816,9 +1816,9 @@ eats the first hour of every lab session.&lt;/p&gt;
     
     <item>
       <title>Dead Reckoning with IMU &amp; GPS in Vehicle Navigation</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/project/dead-reckoning/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/dead-reckoning/</link>
       <pubDate>Tue, 09 Apr 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/project/dead-reckoning/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/dead-reckoning/</guid>
       <description>&lt;p&gt;Take away the GPS fix and a vehicle has to work out where it is from acceleration and rotation alone. This project does that end to end on real data — instrument a car, calibrate the magnetometer properly, fuse a heading estimate, integrate forward velocity, and reconstruct the trajectory — then compares the result against GPS to find out how long dead reckoning actually survives.&lt;/p&gt;
 &lt;p&gt;The short answer: &lt;strong&gt;about three minutes.&lt;/strong&gt; After that it is off by the length of a city block.&lt;/p&gt;
 &lt;p&gt;Coursework for &lt;strong&gt;EECE5554: Robotics Sensing and Navigation&lt;/strong&gt; at Northeastern.&lt;/p&gt;
@@ -1852,10 +1852,10 @@ eats the first hour of every lab session.&lt;/p&gt;
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Magnetometer X-Y scatter before and after calibration — the measured ring offset from the origin, the calibrated ring centred on it&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/dead-reckoning/magnetometer-calibration_hu6564607695943048432.webp 400w,
-               /saikiran_juttu.github.io/project/dead-reckoning/magnetometer-calibration_hu4157646788420770913.webp 760w,
+               /saikiran_juttu.github.io/project/dead-reckoning/magnetometer-calibration_hu14454973726823894715.webp 400w,
+               /saikiran_juttu.github.io/project/dead-reckoning/magnetometer-calibration_hu7592282109666284957.webp 760w,
                /saikiran_juttu.github.io/project/dead-reckoning/magnetometer-calibration_hu17823870522234568360.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/dead-reckoning/magnetometer-calibration_hu6564607695943048432.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/dead-reckoning/magnetometer-calibration_hu14454973726823894715.webp&#34;
                width=&#34;760&#34;
                height=&#34;573&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -1894,10 +1894,10 @@ eats the first hour of every lab session.&lt;/p&gt;
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Four-panel comparison: low-passed magnetometer yaw, high-passed gyro yaw, complementary filter output, and the VN-100&amp;rsquo;s own onboard heading estimate&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/dead-reckoning/heading-fusion_hu16052623581733354419.webp 400w,
-               /saikiran_juttu.github.io/project/dead-reckoning/heading-fusion_hu9034352427183490476.webp 760w,
+               /saikiran_juttu.github.io/project/dead-reckoning/heading-fusion_hu14214806734791839383.webp 400w,
+               /saikiran_juttu.github.io/project/dead-reckoning/heading-fusion_hu4622686545074696676.webp 760w,
                /saikiran_juttu.github.io/project/dead-reckoning/heading-fusion_hu864362406907695216.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/dead-reckoning/heading-fusion_hu16052623581733354419.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/dead-reckoning/heading-fusion_hu14214806734791839383.webp&#34;
                width=&#34;760&#34;
                height=&#34;372&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -1927,10 +1927,10 @@ eats the first hour of every lab session.&lt;/p&gt;
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Raw integrated forward velocity against the filtered and clamped version&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/dead-reckoning/forward-velocity_hu6766549600153078957.webp 400w,
-               /saikiran_juttu.github.io/project/dead-reckoning/forward-velocity_hu2268536860800196880.webp 760w,
+               /saikiran_juttu.github.io/project/dead-reckoning/forward-velocity_hu6018675553702588067.webp 400w,
+               /saikiran_juttu.github.io/project/dead-reckoning/forward-velocity_hu5685097781785503478.webp 760w,
                /saikiran_juttu.github.io/project/dead-reckoning/forward-velocity_hu229241971526026250.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/dead-reckoning/forward-velocity_hu6766549600153078957.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/dead-reckoning/forward-velocity_hu6018675553702588067.webp&#34;
                width=&#34;760&#34;
                height=&#34;398&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -1960,10 +1960,10 @@ eats the first hour of every lab session.&lt;/p&gt;
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Dead-reckoned trajectory beside the GPS ground track, both in Easting/Northing metres&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/dead-reckoning/trajectories_hu12573546119952805973.webp 400w,
-               /saikiran_juttu.github.io/project/dead-reckoning/trajectories_hu11079378006867108752.webp 760w,
+               /saikiran_juttu.github.io/project/dead-reckoning/trajectories_hu17750769211577741059.webp 400w,
+               /saikiran_juttu.github.io/project/dead-reckoning/trajectories_hu14887183009697581393.webp 760w,
                /saikiran_juttu.github.io/project/dead-reckoning/trajectories_hu14489892853533858604.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/dead-reckoning/trajectories_hu12573546119952805973.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/dead-reckoning/trajectories_hu17750769211577741059.webp&#34;
                width=&#34;760&#34;
                height=&#34;347&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -1986,9 +1986,9 @@ eats the first hour of every lab session.&lt;/p&gt;
     
     <item>
       <title>Digit Recognition &amp; Transfer Learning with CNNs</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/project/digit-recognition/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/digit-recognition/</link>
       <pubDate>Mon, 01 Apr 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/project/digit-recognition/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/digit-recognition/</guid>
       <description>&lt;p&gt;This project focused on &lt;strong&gt;designing, training, and analyzing convolutional neural networks (CNNs)&lt;/strong&gt; for digit recognition and then &lt;strong&gt;applying transfer learning&lt;/strong&gt; to recognize Greek characters using PyTorch.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;cnn-for-digit-recognition-mnist&#34;&gt;CNN for Digit Recognition (MNIST)&lt;/h2&gt;
@@ -2018,10 +2018,10 @@ eats the first hour of every lab session.&lt;/p&gt;
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Sample MNIST Digits&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/digit-recognition/firstsix_hu15902310905350978628.webp 400w,
-               /saikiran_juttu.github.io/project/digit-recognition/firstsix_hu10625707504812272563.webp 760w,
+               /saikiran_juttu.github.io/project/digit-recognition/firstsix_hu2245707177970868857.webp 400w,
+               /saikiran_juttu.github.io/project/digit-recognition/firstsix_hu12009867035241995984.webp 760w,
                /saikiran_juttu.github.io/project/digit-recognition/firstsix_hu9923025005567100836.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/digit-recognition/firstsix_hu15902310905350978628.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/digit-recognition/firstsix_hu2245707177970868857.webp&#34;
                width=&#34;708&#34;
                height=&#34;400&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -2049,10 +2049,10 @@ eats the first hour of every lab session.&lt;/p&gt;
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;CNN Diagram&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/digit-recognition/NN_hu7544495459113416032.webp 400w,
-               /saikiran_juttu.github.io/project/digit-recognition/NN_hu11458655653262536510.webp 760w,
+               /saikiran_juttu.github.io/project/digit-recognition/NN_hu10921336665846590691.webp 400w,
+               /saikiran_juttu.github.io/project/digit-recognition/NN_hu5291798712282215371.webp 760w,
                /saikiran_juttu.github.io/project/digit-recognition/NN_hu5398614519963812698.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/digit-recognition/NN_hu7544495459113416032.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/digit-recognition/NN_hu10921336665846590691.webp&#34;
                width=&#34;760&#34;
                height=&#34;509&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -2084,10 +2084,10 @@ eats the first hour of every lab session.&lt;/p&gt;
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Loss Curve&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/digit-recognition/loss_hu2647141672864762400.webp 400w,
-               /saikiran_juttu.github.io/project/digit-recognition/loss_hu14298867483472384218.webp 760w,
+               /saikiran_juttu.github.io/project/digit-recognition/loss_hu7104821467377130578.webp 400w,
+               /saikiran_juttu.github.io/project/digit-recognition/loss_hu5921786877229977313.webp 760w,
                /saikiran_juttu.github.io/project/digit-recognition/loss_hu3418306977125921203.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/digit-recognition/loss_hu2647141672864762400.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/digit-recognition/loss_hu7104821467377130578.webp&#34;
                width=&#34;760&#34;
                height=&#34;559&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -2119,10 +2119,10 @@ eats the first hour of every lab session.&lt;/p&gt;
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Filter Maps&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/digit-recognition/filter_maps1_hu6510234662074493762.webp 400w,
-               /saikiran_juttu.github.io/project/digit-recognition/filter_maps1_hu11416344688562476833.webp 760w,
+               /saikiran_juttu.github.io/project/digit-recognition/filter_maps1_hu15004060426266493131.webp 400w,
+               /saikiran_juttu.github.io/project/digit-recognition/filter_maps1_hu15094738660310623867.webp 760w,
                /saikiran_juttu.github.io/project/digit-recognition/filter_maps1_hu16678790348298768722.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/digit-recognition/filter_maps1_hu6510234662074493762.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/digit-recognition/filter_maps1_hu15004060426266493131.webp&#34;
                width=&#34;638&#34;
                height=&#34;469&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -2155,10 +2155,10 @@ eats the first hour of every lab session.&lt;/p&gt;
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Greek Classification Output&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/digit-recognition/greek_hu4305634218149458193.webp 400w,
-               /saikiran_juttu.github.io/project/digit-recognition/greek_hu16620829909298196167.webp 760w,
+               /saikiran_juttu.github.io/project/digit-recognition/greek_hu17158034426685454912.webp 400w,
+               /saikiran_juttu.github.io/project/digit-recognition/greek_hu8637511099027073156.webp 760w,
                /saikiran_juttu.github.io/project/digit-recognition/greek_hu10198682355568399909.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/digit-recognition/greek_hu4305634218149458193.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/digit-recognition/greek_hu17158034426685454912.webp&#34;
                width=&#34;652&#34;
                height=&#34;391&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -2189,10 +2189,10 @@ eats the first hour of every lab session.&lt;/p&gt;
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Greek Training Error Curve&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/digit-recognition/greek_training_hu10070426372364170428.webp 400w,
-               /saikiran_juttu.github.io/project/digit-recognition/greek_training_hu13936645240799545862.webp 760w,
+               /saikiran_juttu.github.io/project/digit-recognition/greek_training_hu16286496000691992366.webp 400w,
+               /saikiran_juttu.github.io/project/digit-recognition/greek_training_hu409596099262867010.webp 760w,
                /saikiran_juttu.github.io/project/digit-recognition/greek_training_hu10173284984926363065.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/digit-recognition/greek_training_hu10070426372364170428.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/digit-recognition/greek_training_hu16286496000691992366.webp&#34;
                width=&#34;640&#34;
                height=&#34;508&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -2224,10 +2224,10 @@ eats the first hour of every lab session.&lt;/p&gt;
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;live webcam&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/digit-recognition/live_hu16096523079256018570.webp 400w,
-               /saikiran_juttu.github.io/project/digit-recognition/live_hu4232723163901620511.webp 760w,
+               /saikiran_juttu.github.io/project/digit-recognition/live_hu15714763308319694887.webp 400w,
+               /saikiran_juttu.github.io/project/digit-recognition/live_hu12187685665659063462.webp 760w,
                /saikiran_juttu.github.io/project/digit-recognition/live_hu8695550706911073452.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/digit-recognition/live_hu16096523079256018570.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/digit-recognition/live_hu15714763308319694887.webp&#34;
                width=&#34;580&#34;
                height=&#34;760&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -2266,9 +2266,9 @@ eats the first hour of every lab session.&lt;/p&gt;
     
     <item>
       <title>Graduate Research Assistant</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/details/grad-research-assistant/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/details/grad-research-assistant/</link>
       <pubDate>Mon, 01 Apr 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/details/grad-research-assistant/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/details/grad-research-assistant/</guid>
       <description>&lt;h2 id=&#34;energy-aware-collaborative-exploration-for-a-uavugv-team&#34;&gt;Energy-Aware Collaborative Exploration for a UAV–UGV Team&lt;/h2&gt;
 &lt;p&gt;Multi-Agent Robotics and Autonomy Lab, Northeastern University.&lt;/p&gt;
 &lt;blockquote&gt;
@@ -2277,7 +2277,7 @@ eats the first hour of every lab session.&lt;/p&gt;
 &lt;a href=&#34;https://github.com/juttu-s/uav-ugv-collaborative-exploration&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;code&lt;/a&gt;&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;video controls width=&#34;100%&#34; muted autoplay loop&gt;
-  &lt;source src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/uav_ugv_exploration.mp4&#34; type=&#34;video/mp4&#34;&gt;
+  &lt;source src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/uav_ugv_exploration.mp4&#34; type=&#34;video/mp4&#34;&gt;
 &lt;/video&gt;
 &lt;p&gt;&lt;em&gt;Hardware run at 10× speed, terminating once the team passes 95% coverage. The
 &lt;a href=&#34;https://github.com/juttu-s/uav-ugv-collaborative-exploration/releases/latest&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;full-resolution video&lt;/a&gt;
@@ -2355,9 +2355,9 @@ baseline, selected as drop-in planner variants at configure time.&lt;/p&gt;
     
     <item>
       <title>Real-Time 2D Object Recognition with Feature Matching</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/project/object-recognition/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/object-recognition/</link>
       <pubDate>Sat, 30 Mar 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/project/object-recognition/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/object-recognition/</guid>
       <description>&lt;p&gt;Recognise objects on a tabletop from a live webcam, using classical computer vision and nothing else — no learned features, no pretrained backbone. Camera overhead, dark objects on a white surface, everything computed per frame in C++.&lt;/p&gt;
 &lt;p&gt;The constraint that made this interesting: most of the pipeline had to be written from scratch. Two of the first four stages were required to be; three ended up that way. The only OpenCV algorithm doing real work is connected-component labelling.&lt;/p&gt;
 &lt;p&gt;
@@ -2379,10 +2379,10 @@ baseline, selected as drop-in planner variants at configure time.&lt;/p&gt;
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;A watch and a pen segmented with oriented bounding boxes, axis-of-least-central-moment arrows, and live feature values overlaid&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/object-recognition/features-annotated_hu1285270646848479672.webp 400w,
-               /saikiran_juttu.github.io/project/object-recognition/features-annotated_hu4246342232475753791.webp 760w,
+               /saikiran_juttu.github.io/project/object-recognition/features-annotated_hu10044729984422953548.webp 400w,
+               /saikiran_juttu.github.io/project/object-recognition/features-annotated_hu2447501379927448302.webp 760w,
                /saikiran_juttu.github.io/project/object-recognition/features-annotated_hu5357358603646478662.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/object-recognition/features-annotated_hu1285270646848479672.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/object-recognition/features-annotated_hu10044729984422953548.webp&#34;
                width=&#34;640&#34;
                height=&#34;480&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -2469,9 +2469,9 @@ baseline, selected as drop-in planner variants at configure time.&lt;/p&gt;
     
     <item>
       <title>Camera Calibration and Augmented Reality</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/project/calibration/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/calibration/</link>
       <pubDate>Mon, 18 Mar 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/project/calibration/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/calibration/</guid>
       <description>&lt;p&gt;Everything in marker-based AR rests on one number: how well you know the camera. This project works through that chain end to end in C++/OpenCV — detect a calibration target, solve for intrinsics, recover live pose, and project virtual geometry that stays locked to the target as the camera moves.&lt;/p&gt;
 &lt;p&gt;
 
@@ -2492,10 +2492,10 @@ baseline, selected as drop-in planner variants at configure time.&lt;/p&gt;
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;A green wireframe object rendered over a chessboard with rainbow corner polylines and RGB origin axes&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/calibration/virtual-object_hu5133569573855807652.webp 400w,
-               /saikiran_juttu.github.io/project/calibration/virtual-object_hu6246078329211090082.webp 760w,
+               /saikiran_juttu.github.io/project/calibration/virtual-object_hu10200366772232489532.webp 400w,
+               /saikiran_juttu.github.io/project/calibration/virtual-object_hu10839065038741221818.webp 760w,
                /saikiran_juttu.github.io/project/calibration/virtual-object_hu6792843897147638943.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/calibration/virtual-object_hu5133569573855807652.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/calibration/virtual-object_hu10200366772232489532.webp&#34;
                width=&#34;474&#34;
                height=&#34;411&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -2560,10 +2560,10 @@ $$K = \begin{bmatrix} 611.41 &amp; 0 &amp; 311.84 \\ 0 &amp; 613.70 &amp; 236.82
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Projected 3D axes anchored at the board origin with all 54 corners detected and linked&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/calibration/projected-axes_hu14538787005341851264.webp 400w,
-               /saikiran_juttu.github.io/project/calibration/projected-axes_hu3207897690070648796.webp 760w,
+               /saikiran_juttu.github.io/project/calibration/projected-axes_hu12581027224330842692.webp 400w,
+               /saikiran_juttu.github.io/project/calibration/projected-axes_hu16620767228181352546.webp 760w,
                /saikiran_juttu.github.io/project/calibration/projected-axes_hu17627915606788624727.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/calibration/projected-axes_hu14538787005341851264.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/calibration/projected-axes_hu12581027224330842692.webp&#34;
                width=&#34;633&#34;
                height=&#34;388&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -2593,10 +2593,10 @@ $$K = \begin{bmatrix} 611.41 &amp; 0 &amp; 311.84 \\ 0 &amp; 613.70 &amp; 236.82
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;An arbitrary image warped over the chessboard region with the virtual object drawn on top&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/calibration/target-overlay_hu10769559096996454137.webp 400w,
-               /saikiran_juttu.github.io/project/calibration/target-overlay_hu16920568668342420622.webp 760w,
+               /saikiran_juttu.github.io/project/calibration/target-overlay_hu16104271382927703360.webp 400w,
+               /saikiran_juttu.github.io/project/calibration/target-overlay_hu1408853170733683638.webp 760w,
                /saikiran_juttu.github.io/project/calibration/target-overlay_hu14363001692669884525.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/calibration/target-overlay_hu10769559096996454137.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/calibration/target-overlay_hu16104271382927703360.webp&#34;
                width=&#34;491&#34;
                height=&#34;395&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -2623,10 +2623,10 @@ $$K = \begin{bmatrix} 611.41 &amp; 0 &amp; 311.84 \\ 0 &amp; 613.70 &amp; 236.82
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Two checkerboards of different sizes tracked simultaneously, each with its own coloured wireframe pyramid&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/calibration/multi-board_hu16617972295414141342.webp 400w,
-               /saikiran_juttu.github.io/project/calibration/multi-board_hu10299970603627648674.webp 760w,
+               /saikiran_juttu.github.io/project/calibration/multi-board_hu12211581704190385833.webp 400w,
+               /saikiran_juttu.github.io/project/calibration/multi-board_hu5757945329616868144.webp 760w,
                /saikiran_juttu.github.io/project/calibration/multi-board_hu7114270305068571192.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/calibration/multi-board_hu16617972295414141342.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/calibration/multi-board_hu12211581704190385833.webp&#34;
                width=&#34;656&#34;
                height=&#34;445&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -2646,9 +2646,9 @@ $$K = \begin{bmatrix} 611.41 &amp; 0 &amp; 311.84 \\ 0 &amp; 613.70 &amp; 236.82
     
     <item>
       <title>Control Strategies for Quadrotor Position and Altitude</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/project/quadrotor-control/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/quadrotor-control/</link>
       <pubDate>Tue, 05 Dec 2023 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/project/quadrotor-control/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/quadrotor-control/</guid>
       <description>&lt;p&gt;Three optimal-control formulations on the same quadrotor plant, compared on the same test, in MATLAB and Simulink. The interesting part turned out not to be which controller settles fastest — it was reading the control-effort axes afterwards and realising what the fastest one was spending to get there.&lt;/p&gt;
 &lt;p&gt;Coursework for &lt;strong&gt;ME5659: Control Systems Engineering&lt;/strong&gt; at Northeastern.&lt;/p&gt;
 &lt;hr&gt;
@@ -2727,10 +2727,10 @@ $$u(0) = [-7.5,\; -6.0,\; 5.5,\; 0]$$&lt;p&gt;matching the report&amp;rsquo;s pr
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;LQR-PI response: position decay, body moments, thrust and power perturbation&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/quadrotor-control/lqr-pi-response_hu2407646783812282393.webp 400w,
-               /saikiran_juttu.github.io/project/quadrotor-control/lqr-pi-response_hu6685818478649532550.webp 760w,
+               /saikiran_juttu.github.io/project/quadrotor-control/lqr-pi-response_hu3372984249515134945.webp 400w,
+               /saikiran_juttu.github.io/project/quadrotor-control/lqr-pi-response_hu7228914934482018248.webp 760w,
                /saikiran_juttu.github.io/project/quadrotor-control/lqr-pi-response_hu13583573080454341919.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/quadrotor-control/lqr-pi-response_hu2407646783812282393.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/quadrotor-control/lqr-pi-response_hu3372984249515134945.webp&#34;
                width=&#34;760&#34;
                height=&#34;380&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -2756,10 +2756,10 @@ $$u(0) = [-7.5,\; -6.0,\; 5.5,\; 0]$$&lt;p&gt;matching the report&amp;rsquo;s pr
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;LQR response on the same test and the same layout&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/quadrotor-control/lqr-response_hu8600440175981309337.webp 400w,
-               /saikiran_juttu.github.io/project/quadrotor-control/lqr-response_hu15163642574668778384.webp 760w,
+               /saikiran_juttu.github.io/project/quadrotor-control/lqr-response_hu18065423012829067935.webp 400w,
+               /saikiran_juttu.github.io/project/quadrotor-control/lqr-response_hu13148647706159546366.webp 760w,
                /saikiran_juttu.github.io/project/quadrotor-control/lqr-response_hu10311598550682387049.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/quadrotor-control/lqr-response_hu8600440175981309337.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/quadrotor-control/lqr-response_hu18065423012829067935.webp&#34;
                width=&#34;760&#34;
                height=&#34;380&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -2844,17 +2844,17 @@ that doesn&amp;rsquo;t survive re-derivation — into a difference that is unamb
     
     <item>
       <title>Experience</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/experience/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/experience/</link>
       <pubDate>Tue, 24 Oct 2023 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/experience/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/experience/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Brakes &amp; Testing Head — BAJA SAE Off-Road Racing</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/details/brakes_testing_head/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/details/brakes_testing_head/</link>
       <pubDate>Tue, 15 Jan 2019 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/details/brakes_testing_head/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/details/brakes_testing_head/</guid>
       <description>&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;Role:&lt;/strong&gt; Brakes and Testing Head&lt;br&gt;
 &lt;strong&gt;Team:&lt;/strong&gt; Off-Road Racing Team — NIT Jalandhar&lt;br&gt;
@@ -2882,7 +2882,7 @@ that doesn&amp;rsquo;t survive re-derivation — into a difference that is unamb
 
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/experience.jpg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/experience.jpg&#34; alt=&#34;&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
@@ -2922,7 +2922,7 @@ that doesn&amp;rsquo;t survive re-derivation — into a difference that is unamb
 
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/calliper_assembly.jpg&#34; alt=&#34;Exploded view of caliper assembly&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/calliper_assembly.jpg&#34; alt=&#34;Exploded view of caliper assembly&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;/p&gt;
 &lt;h4 id=&#34;ansys-fea-analysis&#34;&gt;ANSYS FEA Analysis&lt;/h4&gt;
@@ -2944,7 +2944,7 @@ that doesn&amp;rsquo;t survive re-derivation — into a difference that is unamb
 
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/caliper_ansys.jpg&#34; alt=&#34;FEA Stress Simulation in ANSYS&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/caliper_ansys.jpg&#34; alt=&#34;FEA Stress Simulation in ANSYS&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;/p&gt;
 &lt;hr&gt;
@@ -2972,7 +2972,7 @@ that doesn&amp;rsquo;t survive re-derivation — into a difference that is unamb
 
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/rear_rotor_thermal.jpg&#34; alt=&#34;Rear Rotor Thermal&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/rear_rotor_thermal.jpg&#34; alt=&#34;Rear Rotor Thermal&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;br&gt;
 *Rear Rotor — Thermal Simulation *&lt;/p&gt;
@@ -2994,7 +2994,7 @@ that doesn&amp;rsquo;t survive re-derivation — into a difference that is unamb
 
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/rear_rotor.jpg&#34; alt=&#34;Rear Rotor Stress&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/rear_rotor.jpg&#34; alt=&#34;Rear Rotor Stress&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;br&gt;
 *Rear Rotor — Static Structural FEA *&lt;/p&gt;
@@ -3022,7 +3022,7 @@ that doesn&amp;rsquo;t survive re-derivation — into a difference that is unamb
 
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/front_rotor_thermal.jpg&#34; alt=&#34;Front Rotor Thermal&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/front_rotor_thermal.jpg&#34; alt=&#34;Front Rotor Thermal&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;br&gt;
 &lt;em&gt;Front Rotor — Thermal Analysis&lt;/em&gt;&lt;/p&gt;
@@ -3044,7 +3044,7 @@ that doesn&amp;rsquo;t survive re-derivation — into a difference that is unamb
 
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/Front_rotor.jpg&#34; alt=&#34;Front Rotor Stress&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/Front_rotor.jpg&#34; alt=&#34;Front Rotor Stress&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;br&gt;
 &lt;em&gt;Front Rotor — Structural Stress Analysis&lt;/em&gt;&lt;/p&gt;
@@ -3072,7 +3072,7 @@ that doesn&amp;rsquo;t survive re-derivation — into a difference that is unamb
 
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/Brake_pedal_ansys.png&#34; alt=&#34;Brake Pedal ANSYS&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/Brake_pedal_ansys.png&#34; alt=&#34;Brake Pedal ANSYS&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;br&gt;
 &lt;em&gt;Brake Pedal — Stress Zones&lt;/em&gt;&lt;/p&gt;
@@ -3094,7 +3094,7 @@ that doesn&amp;rsquo;t survive re-derivation — into a difference that is unamb
 
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/pedal_mounting.png&#34; alt=&#34;Pedal Mounting&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/pedal_mounting.png&#34; alt=&#34;Pedal Mounting&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;br&gt;
 &lt;em&gt;Custom Bracket — Pedal Mount Geometry&lt;/em&gt;&lt;/p&gt;
@@ -3135,7 +3135,7 @@ that doesn&amp;rsquo;t survive re-derivation — into a difference that is unamb
 
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/test.png&#34; alt=&#34;Test Rig&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/test.png&#34; alt=&#34;Test Rig&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;br&gt;
 &lt;em&gt;On-field brake performance testing with Arduino sensor rig&lt;/em&gt;&lt;/p&gt;

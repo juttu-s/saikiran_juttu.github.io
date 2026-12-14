@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Control Systems | Saikiran Juttu | Robotics Portfolio</title>
-    <link>http://localhost:1313/saikiran_juttu.github.io/tags/control-systems/</link>
-      <atom:link href="http://localhost:1313/saikiran_juttu.github.io/tags/control-systems/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://juttu-s.github.io/saikiran_juttu.github.io/tags/control-systems/</link>
+      <atom:link href="https://juttu-s.github.io/saikiran_juttu.github.io/tags/control-systems/index.xml" rel="self" type="application/rss+xml" />
     <description>Control Systems</description>
     <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 05 Dec 2023 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>http://localhost:1313/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png</url>
+      <url>https://juttu-s.github.io/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png</url>
       <title>Control Systems</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/tags/control-systems/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/tags/control-systems/</link>
     </image>
     
     <item>
       <title>Control Strategies for Quadrotor Position and Altitude</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/project/quadrotor-control/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/quadrotor-control/</link>
       <pubDate>Tue, 05 Dec 2023 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/project/quadrotor-control/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/quadrotor-control/</guid>
       <description>&lt;p&gt;Three optimal-control formulations on the same quadrotor plant, compared on the same test, in MATLAB and Simulink. The interesting part turned out not to be which controller settles fastest — it was reading the control-effort axes afterwards and realising what the fastest one was spending to get there.&lt;/p&gt;
 &lt;p&gt;Coursework for &lt;strong&gt;ME5659: Control Systems Engineering&lt;/strong&gt; at Northeastern.&lt;/p&gt;
 &lt;hr&gt;
@@ -95,10 +95,10 @@ $$u(0) = [-7.5,\; -6.0,\; 5.5,\; 0]$$&lt;p&gt;matching the report&amp;rsquo;s pr
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;LQR-PI response: position decay, body moments, thrust and power perturbation&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/quadrotor-control/lqr-pi-response_hu2407646783812282393.webp 400w,
-               /saikiran_juttu.github.io/project/quadrotor-control/lqr-pi-response_hu6685818478649532550.webp 760w,
+               /saikiran_juttu.github.io/project/quadrotor-control/lqr-pi-response_hu3372984249515134945.webp 400w,
+               /saikiran_juttu.github.io/project/quadrotor-control/lqr-pi-response_hu7228914934482018248.webp 760w,
                /saikiran_juttu.github.io/project/quadrotor-control/lqr-pi-response_hu13583573080454341919.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/quadrotor-control/lqr-pi-response_hu2407646783812282393.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/quadrotor-control/lqr-pi-response_hu3372984249515134945.webp&#34;
                width=&#34;760&#34;
                height=&#34;380&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -124,10 +124,10 @@ $$u(0) = [-7.5,\; -6.0,\; 5.5,\; 0]$$&lt;p&gt;matching the report&amp;rsquo;s pr
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;LQR response on the same test and the same layout&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/quadrotor-control/lqr-response_hu8600440175981309337.webp 400w,
-               /saikiran_juttu.github.io/project/quadrotor-control/lqr-response_hu15163642574668778384.webp 760w,
+               /saikiran_juttu.github.io/project/quadrotor-control/lqr-response_hu18065423012829067935.webp 400w,
+               /saikiran_juttu.github.io/project/quadrotor-control/lqr-response_hu13148647706159546366.webp 760w,
                /saikiran_juttu.github.io/project/quadrotor-control/lqr-response_hu10311598550682387049.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/quadrotor-control/lqr-response_hu8600440175981309337.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/quadrotor-control/lqr-response_hu18065423012829067935.webp&#34;
                width=&#34;760&#34;
                height=&#34;380&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;

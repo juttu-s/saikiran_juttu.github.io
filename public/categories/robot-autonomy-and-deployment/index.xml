@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Robot Autonomy and Deployment | Saikiran Juttu | Robotics Portfolio</title>
-    <link>http://localhost:1313/saikiran_juttu.github.io/categories/robot-autonomy-and-deployment/</link>
-      <atom:link href="http://localhost:1313/saikiran_juttu.github.io/categories/robot-autonomy-and-deployment/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://juttu-s.github.io/saikiran_juttu.github.io/categories/robot-autonomy-and-deployment/</link>
+      <atom:link href="https://juttu-s.github.io/saikiran_juttu.github.io/categories/robot-autonomy-and-deployment/index.xml" rel="self" type="application/rss+xml" />
     <description>Robot Autonomy and Deployment</description>
     <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 20 Nov 2026 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>http://localhost:1313/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png</url>
+      <url>https://juttu-s.github.io/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png</url>
       <title>Robot Autonomy and Deployment</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/categories/robot-autonomy-and-deployment/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/categories/robot-autonomy-and-deployment/</link>
     </image>
     
     <item>
       <title>Scout Mini — Perception, Safety and Navigation on Real Hardware</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/project/scout-mini-autonomy/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/</link>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/project/scout-mini-autonomy/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/</guid>
       <description>&lt;p&gt;A complete autonomy stack running on an &lt;strong&gt;AgileX Scout Mini&lt;/strong&gt; with a &lt;strong&gt;Jetson AGX Orin&lt;/strong&gt;, a &lt;strong&gt;RealSense D455&lt;/strong&gt; and a &lt;strong&gt;Livox MID360&lt;/strong&gt; — perception, a safety monitor, lidar-map navigation, a SLAM comparison harness, and the Docker and CI machinery that gets a tested release onto the robot.&lt;/p&gt;
 &lt;p&gt;The part I care most about is the safety layer, because it is the one component where being wrong has a physical consequence. Everything else in the stack is arranged around the constraint that &lt;strong&gt;one node owns &lt;code&gt;/cmd_vel&lt;/code&gt; and nothing else is allowed to write to it&lt;/strong&gt;.&lt;/p&gt;
 &lt;p&gt;
@@ -38,10 +38,10 @@
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Stack architecture: sensors feeding the detector, the safety monitor as sole cmd_vel publisher, and the navigation path&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu10628383795038624846.webp 400w,
-               /saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu16365770676934043983.webp 760w,
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu6569021334288778683.webp 400w,
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu2217318525004034442.webp 760w,
                /saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu10956724015633259319.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu10628383795038624846.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu6569021334288778683.webp&#34;
                width=&#34;760&#34;
                height=&#34;443&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;

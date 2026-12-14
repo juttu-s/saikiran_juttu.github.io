@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>3D Reconstruction and Calibration | Saikiran Juttu | Robotics Portfolio</title>
-    <link>http://localhost:1313/saikiran_juttu.github.io/categories/3d-reconstruction-and-calibration/</link>
-      <atom:link href="http://localhost:1313/saikiran_juttu.github.io/categories/3d-reconstruction-and-calibration/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://juttu-s.github.io/saikiran_juttu.github.io/categories/3d-reconstruction-and-calibration/</link>
+      <atom:link href="https://juttu-s.github.io/saikiran_juttu.github.io/categories/3d-reconstruction-and-calibration/index.xml" rel="self" type="application/rss+xml" />
     <description>3D Reconstruction and Calibration</description>
     <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Thu, 07 Nov 2024 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>http://localhost:1313/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png</url>
+      <url>https://juttu-s.github.io/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png</url>
       <title>3D Reconstruction and Calibration</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/categories/3d-reconstruction-and-calibration/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/categories/3d-reconstruction-and-calibration/</link>
     </image>
     
     <item>
       <title>Sparse 3D Reconstruction and Bundle Adjustment</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/project/sparse-reconstruction/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/sparse-reconstruction/</link>
       <pubDate>Thu, 07 Nov 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/project/sparse-reconstruction/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/sparse-reconstruction/</guid>
       <description>&lt;p&gt;This project implements a full Structure from Motion (SfM) pipeline on a &lt;strong&gt;Buddha statue&lt;/strong&gt; using a sequence of &lt;strong&gt;24 grayscale images&lt;/strong&gt;. It combines feature detection, epipolar geometry, camera pose recovery, triangulation, and bundle adjustment.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;dataset&#34;&gt;Dataset&lt;/h3&gt;
@@ -90,10 +90,10 @@
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Initial Trajectory&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/sparse-reconstruction/Initial_plot_hu12090084634136375331.webp 400w,
-               /saikiran_juttu.github.io/project/sparse-reconstruction/Initial_plot_hu6971695684859321629.webp 760w,
+               /saikiran_juttu.github.io/project/sparse-reconstruction/Initial_plot_hu10835635734811975330.webp 400w,
+               /saikiran_juttu.github.io/project/sparse-reconstruction/Initial_plot_hu3494654271948137486.webp 760w,
                /saikiran_juttu.github.io/project/sparse-reconstruction/Initial_plot_hu11908849571792030370.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/sparse-reconstruction/Initial_plot_hu12090084634136375331.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/sparse-reconstruction/Initial_plot_hu10835635734811975330.webp&#34;
                width=&#34;760&#34;
                height=&#34;282&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -119,10 +119,10 @@
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Optimized Trajectory&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/sparse-reconstruction/Optimized_plot_hu1365288965832748826.webp 400w,
-               /saikiran_juttu.github.io/project/sparse-reconstruction/Optimized_plot_hu5432368712792554619.webp 760w,
+               /saikiran_juttu.github.io/project/sparse-reconstruction/Optimized_plot_hu5177776517657751393.webp 400w,
+               /saikiran_juttu.github.io/project/sparse-reconstruction/Optimized_plot_hu13466668276121951944.webp 760w,
                /saikiran_juttu.github.io/project/sparse-reconstruction/Optimized_plot_hu6617160073620067270.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/sparse-reconstruction/Optimized_plot_hu1365288965832748826.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/sparse-reconstruction/Optimized_plot_hu5177776517657751393.webp&#34;
                width=&#34;760&#34;
                height=&#34;282&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -153,9 +153,9 @@
     
     <item>
       <title>Photo Mosaicking of Low-Contrast Underwater Images</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/project/photo-mosaicking/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/photo-mosaicking/</link>
       <pubDate>Sat, 05 Oct 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/project/photo-mosaicking/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/photo-mosaicking/</guid>
       <description>&lt;p&gt;This project implements a full photo mosaicking and optimization pipeline using low-contrast underwater images from the &lt;strong&gt;Skerki Bank Roman shipwreck&lt;/strong&gt; dataset. The approach registers both sequential and non-sequential images using SIFT and RANSAC, computes affine transformations, and optimizes a global trajectory using GTSAM.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;pipeline-breakdown&#34;&gt;Pipeline Breakdown&lt;/h3&gt;
@@ -212,10 +212,10 @@
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Initial Trajectory&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/photo-mosaicking/plot_before_hu6875028771095386571.webp 400w,
-               /saikiran_juttu.github.io/project/photo-mosaicking/plot_before_hu3546410195309766098.webp 760w,
+               /saikiran_juttu.github.io/project/photo-mosaicking/plot_before_hu6074650671106195617.webp 400w,
+               /saikiran_juttu.github.io/project/photo-mosaicking/plot_before_hu13028397701127152722.webp 760w,
                /saikiran_juttu.github.io/project/photo-mosaicking/plot_before_hu3825931163024726418.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/photo-mosaicking/plot_before_hu6875028771095386571.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/photo-mosaicking/plot_before_hu6074650671106195617.webp&#34;
                width=&#34;571&#34;
                height=&#34;455&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -247,10 +247,10 @@
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Optimized Trajectory&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/photo-mosaicking/plot_after_hu16779151673749428898.webp 400w,
-               /saikiran_juttu.github.io/project/photo-mosaicking/plot_after_hu14280678253068865284.webp 760w,
+               /saikiran_juttu.github.io/project/photo-mosaicking/plot_after_hu5978822041465436751.webp 400w,
+               /saikiran_juttu.github.io/project/photo-mosaicking/plot_after_hu8474152491501203495.webp 760w,
                /saikiran_juttu.github.io/project/photo-mosaicking/plot_after_hu13790384701387224375.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/photo-mosaicking/plot_after_hu16779151673749428898.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/photo-mosaicking/plot_after_hu5978822041465436751.webp&#34;
                width=&#34;580&#34;
                height=&#34;455&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -279,8 +279,8 @@
 &lt;ul&gt;
 &lt;li&gt;🔗 &lt;a href=&#34;https://github.com/juttu-s/Photo-Mosaicking-of-Low-Contrast-Underwater-Images&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;GitHub Repository&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;📁 &lt;a href=&#34;https://drive.google.com/drive/folders/1AtvT65txGIgAG23NRs3EkvDET036a81O&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Skerki Dataset Reference (Google Drive)&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;📓 &lt;a href=&#34;http://localhost:1313/saikiran_juttu.github.io/files/Part1_and_2.ipynb&#34;&gt;Project Notebook&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;📓 &lt;a href=&#34;http://localhost:1313/saikiran_juttu.github.io/files/Part_3.ipynb&#34;&gt;Extended Analysis&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;📓 &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/files/Part1_and_2.ipynb&#34;&gt;Project Notebook&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;📓 &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/files/Part_3.ipynb&#34;&gt;Extended Analysis&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
@@ -293,9 +293,9 @@
     
     <item>
       <title>Camera Calibration and Augmented Reality</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/project/calibration/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/calibration/</link>
       <pubDate>Mon, 18 Mar 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/project/calibration/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/calibration/</guid>
       <description>&lt;p&gt;Everything in marker-based AR rests on one number: how well you know the camera. This project works through that chain end to end in C++/OpenCV — detect a calibration target, solve for intrinsics, recover live pose, and project virtual geometry that stays locked to the target as the camera moves.&lt;/p&gt;
 &lt;p&gt;
 
@@ -316,10 +316,10 @@
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;A green wireframe object rendered over a chessboard with rainbow corner polylines and RGB origin axes&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/calibration/virtual-object_hu5133569573855807652.webp 400w,
-               /saikiran_juttu.github.io/project/calibration/virtual-object_hu6246078329211090082.webp 760w,
+               /saikiran_juttu.github.io/project/calibration/virtual-object_hu10200366772232489532.webp 400w,
+               /saikiran_juttu.github.io/project/calibration/virtual-object_hu10839065038741221818.webp 760w,
                /saikiran_juttu.github.io/project/calibration/virtual-object_hu6792843897147638943.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/calibration/virtual-object_hu5133569573855807652.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/calibration/virtual-object_hu10200366772232489532.webp&#34;
                width=&#34;474&#34;
                height=&#34;411&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -384,10 +384,10 @@ $$K = \begin{bmatrix} 611.41 &amp; 0 &amp; 311.84 \\ 0 &amp; 613.70 &amp; 236.82
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Projected 3D axes anchored at the board origin with all 54 corners detected and linked&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/calibration/projected-axes_hu14538787005341851264.webp 400w,
-               /saikiran_juttu.github.io/project/calibration/projected-axes_hu3207897690070648796.webp 760w,
+               /saikiran_juttu.github.io/project/calibration/projected-axes_hu12581027224330842692.webp 400w,
+               /saikiran_juttu.github.io/project/calibration/projected-axes_hu16620767228181352546.webp 760w,
                /saikiran_juttu.github.io/project/calibration/projected-axes_hu17627915606788624727.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/calibration/projected-axes_hu14538787005341851264.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/calibration/projected-axes_hu12581027224330842692.webp&#34;
                width=&#34;633&#34;
                height=&#34;388&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -417,10 +417,10 @@ $$K = \begin{bmatrix} 611.41 &amp; 0 &amp; 311.84 \\ 0 &amp; 613.70 &amp; 236.82
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;An arbitrary image warped over the chessboard region with the virtual object drawn on top&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/calibration/target-overlay_hu10769559096996454137.webp 400w,
-               /saikiran_juttu.github.io/project/calibration/target-overlay_hu16920568668342420622.webp 760w,
+               /saikiran_juttu.github.io/project/calibration/target-overlay_hu16104271382927703360.webp 400w,
+               /saikiran_juttu.github.io/project/calibration/target-overlay_hu1408853170733683638.webp 760w,
                /saikiran_juttu.github.io/project/calibration/target-overlay_hu14363001692669884525.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/calibration/target-overlay_hu10769559096996454137.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/calibration/target-overlay_hu16104271382927703360.webp&#34;
                width=&#34;491&#34;
                height=&#34;395&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -447,10 +447,10 @@ $$K = \begin{bmatrix} 611.41 &amp; 0 &amp; 311.84 \\ 0 &amp; 613.70 &amp; 236.82
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Two checkerboards of different sizes tracked simultaneously, each with its own coloured wireframe pyramid&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/calibration/multi-board_hu16617972295414141342.webp 400w,
-               /saikiran_juttu.github.io/project/calibration/multi-board_hu10299970603627648674.webp 760w,
+               /saikiran_juttu.github.io/project/calibration/multi-board_hu12211581704190385833.webp 400w,
+               /saikiran_juttu.github.io/project/calibration/multi-board_hu5757945329616868144.webp 760w,
                /saikiran_juttu.github.io/project/calibration/multi-board_hu7114270305068571192.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/calibration/multi-board_hu16617972295414141342.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/calibration/multi-board_hu12211581704190385833.webp&#34;
                width=&#34;656&#34;
                height=&#34;445&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;

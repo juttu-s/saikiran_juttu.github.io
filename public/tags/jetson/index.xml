@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Jetson | Saikiran Juttu | Robotics Portfolio</title>
-    <link>http://localhost:1313/saikiran_juttu.github.io/tags/jetson/</link>
-      <atom:link href="http://localhost:1313/saikiran_juttu.github.io/tags/jetson/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://juttu-s.github.io/saikiran_juttu.github.io/tags/jetson/</link>
+      <atom:link href="https://juttu-s.github.io/saikiran_juttu.github.io/tags/jetson/index.xml" rel="self" type="application/rss+xml" />
     <description>Jetson</description>
     <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 20 Nov 2026 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>http://localhost:1313/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png</url>
+      <url>https://juttu-s.github.io/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png</url>
       <title>Jetson</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/tags/jetson/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/tags/jetson/</link>
     </image>
     
     <item>
       <title>Scout Mini — Perception, Safety and Navigation on Real Hardware</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/project/scout-mini-autonomy/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/</link>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/project/scout-mini-autonomy/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/</guid>
       <description>&lt;p&gt;A complete autonomy stack running on an &lt;strong&gt;AgileX Scout Mini&lt;/strong&gt; with a &lt;strong&gt;Jetson AGX Orin&lt;/strong&gt;, a &lt;strong&gt;RealSense D455&lt;/strong&gt; and a &lt;strong&gt;Livox MID360&lt;/strong&gt; — perception, a safety monitor, lidar-map navigation, a SLAM comparison harness, and the Docker and CI machinery that gets a tested release onto the robot.&lt;/p&gt;
 &lt;p&gt;The part I care most about is the safety layer, because it is the one component where being wrong has a physical consequence. Everything else in the stack is arranged around the constraint that &lt;strong&gt;one node owns &lt;code&gt;/cmd_vel&lt;/code&gt; and nothing else is allowed to write to it&lt;/strong&gt;.&lt;/p&gt;
 &lt;p&gt;
@@ -38,10 +38,10 @@
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Stack architecture: sensors feeding the detector, the safety monitor as sole cmd_vel publisher, and the navigation path&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu10628383795038624846.webp 400w,
-               /saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu16365770676934043983.webp 760w,
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu6569021334288778683.webp 400w,
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu2217318525004034442.webp 760w,
                /saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu10956724015633259319.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu10628383795038624846.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu6569021334288778683.webp&#34;
                width=&#34;760&#34;
                height=&#34;443&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -201,9 +201,9 @@ $$d_{stop} = d_0 + v \cdot t_{reaction} + \frac{v^2}{2a_{decel}}$$&lt;p&gt;At 0.
     
     <item>
       <title>Robotics Engineer Co-op</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/details/robotics-coop/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/details/robotics-coop/</link>
       <pubDate>Thu, 01 May 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/details/robotics-coop/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/details/robotics-coop/</guid>
       <description>&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;
 &lt;p&gt;Worked at Northeastern University on:&lt;/p&gt;
 &lt;hr&gt;
@@ -228,7 +228,7 @@ $$d_{stop} = d_0 + v \cdot t_{reaction} + \frac{v^2}{2a_{decel}}$$&lt;p&gt;At 0.
 
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/Robot.jpeg&#34; alt=&#34;Scout Mini Rover Setup&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/Robot.jpeg&#34; alt=&#34;Scout Mini Rover Setup&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;/p&gt;
 &lt;h3 id=&#34;slam-implementation&#34;&gt;SLAM Implementation&lt;/h3&gt;
@@ -242,7 +242,7 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
 &lt;/ul&gt;
 &lt;p&gt;&lt;strong&gt;RTAB-Map Demo:&lt;/strong&gt;&lt;/p&gt;
 &lt;video controls width=&#34;100%&#34; muted autoplay loop&gt;
-  &lt;source src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/RTAB_demo.mp4&#34; type=&#34;video/mp4&#34;&gt;
+  &lt;source src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/RTAB_demo.mp4&#34; type=&#34;video/mp4&#34;&gt;
 &lt;/video&gt;
 &lt;p&gt;&lt;strong&gt;LIO-SAM Screenshot:&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;
@@ -263,7 +263,7 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
 
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/lio_sam.png&#34; alt=&#34;LIO-SAM Visualization&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/lio_sam.png&#34; alt=&#34;LIO-SAM Visualization&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;/p&gt;
 &lt;hr&gt;

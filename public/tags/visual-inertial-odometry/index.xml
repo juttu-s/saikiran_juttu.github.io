@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Visual-Inertial Odometry | Saikiran Juttu | Robotics Portfolio</title>
-    <link>http://localhost:1313/saikiran_juttu.github.io/tags/visual-inertial-odometry/</link>
-      <atom:link href="http://localhost:1313/saikiran_juttu.github.io/tags/visual-inertial-odometry/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://juttu-s.github.io/saikiran_juttu.github.io/tags/visual-inertial-odometry/</link>
+      <atom:link href="https://juttu-s.github.io/saikiran_juttu.github.io/tags/visual-inertial-odometry/index.xml" rel="self" type="application/rss+xml" />
     <description>Visual-Inertial Odometry</description>
     <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 26 Apr 2024 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>http://localhost:1313/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png</url>
+      <url>https://juttu-s.github.io/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png</url>
       <title>Visual-Inertial Odometry</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/tags/visual-inertial-odometry/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/tags/visual-inertial-odometry/</link>
     </image>
     
     <item>
       <title>Kimera VIO on EuRoC and Custom Datasets</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/project/kimera-vio/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/kimera-vio/</link>
       <pubDate>Fri, 26 Apr 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/project/kimera-vio/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/kimera-vio/</guid>
       <description>&lt;p&gt;An evaluation and deployment project rather than an algorithms one. &lt;a href=&#34;https://github.com/MIT-SPARK/Kimera-VIO&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Kimera-VIO&lt;/a&gt; from MIT-SPARK was used as shipped; the work here was getting it running reproducibly, reproducing its published benchmark on EuRoC, and then pointing it at a sequence it had never seen — recorded on an Intel RealSense D455 in an ordinary office — to find out what breaks when you leave the benchmark behind.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;what-kimera-vio-is-doing&#34;&gt;What Kimera-VIO is doing&lt;/h2&gt;
@@ -95,10 +95,10 @@
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;The post-optimisation trajectory recovering the oval path walked during recording&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/kimera-vio/trajectory_hu18271531692901669461.webp 400w,
-               /saikiran_juttu.github.io/project/kimera-vio/trajectory_hu14690658229423064687.webp 760w,
+               /saikiran_juttu.github.io/project/kimera-vio/trajectory_hu581713274263783659.webp 400w,
+               /saikiran_juttu.github.io/project/kimera-vio/trajectory_hu18268300548490970298.webp 760w,
                /saikiran_juttu.github.io/project/kimera-vio/trajectory_hu16662803654171847119.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/kimera-vio/trajectory_hu18271531692901669461.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/kimera-vio/trajectory_hu581713274263783659.webp&#34;
                width=&#34;760&#34;
                height=&#34;576&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;

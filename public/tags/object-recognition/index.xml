@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Object Recognition | Saikiran Juttu | Robotics Portfolio</title>
-    <link>http://localhost:1313/saikiran_juttu.github.io/tags/object-recognition/</link>
-      <atom:link href="http://localhost:1313/saikiran_juttu.github.io/tags/object-recognition/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://juttu-s.github.io/saikiran_juttu.github.io/tags/object-recognition/</link>
+      <atom:link href="https://juttu-s.github.io/saikiran_juttu.github.io/tags/object-recognition/index.xml" rel="self" type="application/rss+xml" />
     <description>Object Recognition</description>
     <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Sat, 30 Mar 2024 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>http://localhost:1313/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png</url>
+      <url>https://juttu-s.github.io/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png</url>
       <title>Object Recognition</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/tags/object-recognition/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/tags/object-recognition/</link>
     </image>
     
     <item>
       <title>Real-Time 2D Object Recognition with Feature Matching</title>
-      <link>http://localhost:1313/saikiran_juttu.github.io/project/object-recognition/</link>
+      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/object-recognition/</link>
       <pubDate>Sat, 30 Mar 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/saikiran_juttu.github.io/project/object-recognition/</guid>
+      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/object-recognition/</guid>
       <description>&lt;p&gt;Recognise objects on a tabletop from a live webcam, using classical computer vision and nothing else — no learned features, no pretrained backbone. Camera overhead, dark objects on a white surface, everything computed per frame in C++.&lt;/p&gt;
 &lt;p&gt;The constraint that made this interesting: most of the pipeline had to be written from scratch. Two of the first four stages were required to be; three ended up that way. The only OpenCV algorithm doing real work is connected-component labelling.&lt;/p&gt;
 &lt;p&gt;
@@ -38,10 +38,10 @@
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;A watch and a pen segmented with oriented bounding boxes, axis-of-least-central-moment arrows, and live feature values overlaid&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/object-recognition/features-annotated_hu1285270646848479672.webp 400w,
-               /saikiran_juttu.github.io/project/object-recognition/features-annotated_hu4246342232475753791.webp 760w,
+               /saikiran_juttu.github.io/project/object-recognition/features-annotated_hu10044729984422953548.webp 400w,
+               /saikiran_juttu.github.io/project/object-recognition/features-annotated_hu2447501379927448302.webp 760w,
                /saikiran_juttu.github.io/project/object-recognition/features-annotated_hu5357358603646478662.webp 1200w&#34;
-               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/object-recognition/features-annotated_hu1285270646848479672.webp&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/object-recognition/features-annotated_hu10044729984422953548.webp&#34;
                width=&#34;640&#34;
                height=&#34;480&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
