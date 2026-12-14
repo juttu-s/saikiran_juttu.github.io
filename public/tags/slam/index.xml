@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>SLAM | Saikiran Juttu | Robotics Portfolio</title>
-    <link>https://juttu-s.github.io/saikiran_juttu.github.io/tags/slam/</link>
-      <atom:link href="https://juttu-s.github.io/saikiran_juttu.github.io/tags/slam/index.xml" rel="self" type="application/rss+xml" />
+    <link>http://localhost:1313/saikiran_juttu.github.io/tags/slam/</link>
+      <atom:link href="http://localhost:1313/saikiran_juttu.github.io/tags/slam/index.xml" rel="self" type="application/rss+xml" />
     <description>SLAM</description>
     <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Thu, 01 May 2025 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://juttu-s.github.io/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png</url>
+      <url>http://localhost:1313/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png</url>
       <title>SLAM</title>
-      <link>https://juttu-s.github.io/saikiran_juttu.github.io/tags/slam/</link>
+      <link>http://localhost:1313/saikiran_juttu.github.io/tags/slam/</link>
     </image>
     
     <item>
       <title>Robotics Engineer Co-op</title>
-      <link>https://juttu-s.github.io/saikiran_juttu.github.io/details/robotics-coop/</link>
+      <link>http://localhost:1313/saikiran_juttu.github.io/details/robotics-coop/</link>
       <pubDate>Thu, 01 May 2025 00:00:00 +0000</pubDate>
-      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/details/robotics-coop/</guid>
+      <guid>http://localhost:1313/saikiran_juttu.github.io/details/robotics-coop/</guid>
       <description>&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;
 &lt;p&gt;Worked at Northeastern University on:&lt;/p&gt;
 &lt;hr&gt;
@@ -41,7 +41,7 @@
 
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/Robot.jpeg&#34; alt=&#34;Scout Mini Rover Setup&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/Robot.jpeg&#34; alt=&#34;Scout Mini Rover Setup&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;/p&gt;
 &lt;h3 id=&#34;slam-implementation&#34;&gt;SLAM Implementation&lt;/h3&gt;
@@ -55,7 +55,7 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
 &lt;/ul&gt;
 &lt;p&gt;&lt;strong&gt;RTAB-Map Demo:&lt;/strong&gt;&lt;/p&gt;
 &lt;video controls width=&#34;100%&#34; muted autoplay loop&gt;
-  &lt;source src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/RTAB_demo.mp4&#34; type=&#34;video/mp4&#34;&gt;
+  &lt;source src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/RTAB_demo.mp4&#34; type=&#34;video/mp4&#34;&gt;
 &lt;/video&gt;
 &lt;p&gt;&lt;strong&gt;LIO-SAM Screenshot:&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;
@@ -76,7 +76,7 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
 
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/lio_sam.png&#34; alt=&#34;LIO-SAM Visualization&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/lio_sam.png&#34; alt=&#34;LIO-SAM Visualization&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;/p&gt;
 &lt;hr&gt;
@@ -100,9 +100,9 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
     
     <item>
       <title>Photo Mosaicking of Low-Contrast Underwater Images</title>
-      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/photo-mosaicking/</link>
+      <link>http://localhost:1313/saikiran_juttu.github.io/project/photo-mosaicking/</link>
       <pubDate>Sat, 05 Oct 2024 00:00:00 +0000</pubDate>
-      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/photo-mosaicking/</guid>
+      <guid>http://localhost:1313/saikiran_juttu.github.io/project/photo-mosaicking/</guid>
       <description>&lt;p&gt;This project implements a full photo mosaicking and optimization pipeline using low-contrast underwater images from the &lt;strong&gt;Skerki Bank Roman shipwreck&lt;/strong&gt; dataset. The approach registers both sequential and non-sequential images using SIFT and RANSAC, computes affine transformations, and optimizes a global trajectory using GTSAM.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;pipeline-breakdown&#34;&gt;Pipeline Breakdown&lt;/h3&gt;
@@ -162,7 +162,7 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
                /saikiran_juttu.github.io/project/photo-mosaicking/plot_before_hu6875028771095386571.webp 400w,
                /saikiran_juttu.github.io/project/photo-mosaicking/plot_before_hu3546410195309766098.webp 760w,
                /saikiran_juttu.github.io/project/photo-mosaicking/plot_before_hu3825931163024726418.webp 1200w&#34;
-               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/photo-mosaicking/plot_before_hu6875028771095386571.webp&#34;
+               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/photo-mosaicking/plot_before_hu6875028771095386571.webp&#34;
                width=&#34;571&#34;
                height=&#34;455&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -197,7 +197,7 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
                /saikiran_juttu.github.io/project/photo-mosaicking/plot_after_hu16779151673749428898.webp 400w,
                /saikiran_juttu.github.io/project/photo-mosaicking/plot_after_hu14280678253068865284.webp 760w,
                /saikiran_juttu.github.io/project/photo-mosaicking/plot_after_hu13790384701387224375.webp 1200w&#34;
-               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/photo-mosaicking/plot_after_hu16779151673749428898.webp&#34;
+               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/photo-mosaicking/plot_after_hu16779151673749428898.webp&#34;
                width=&#34;580&#34;
                height=&#34;455&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -226,8 +226,8 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
 &lt;ul&gt;
 &lt;li&gt;🔗 &lt;a href=&#34;https://github.com/juttu-s/Photo-Mosaicking-of-Low-Contrast-Underwater-Images&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;GitHub Repository&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;📁 &lt;a href=&#34;https://drive.google.com/drive/folders/1AtvT65txGIgAG23NRs3EkvDET036a81O&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Skerki Dataset Reference (Google Drive)&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;📓 &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/files/Part1_and_2.ipynb&#34;&gt;Project Notebook&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;📓 &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/files/Part_3.ipynb&#34;&gt;Extended Analysis&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;📓 &lt;a href=&#34;http://localhost:1313/saikiran_juttu.github.io/files/Part1_and_2.ipynb&#34;&gt;Project Notebook&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;📓 &lt;a href=&#34;http://localhost:1313/saikiran_juttu.github.io/files/Part_3.ipynb&#34;&gt;Extended Analysis&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
@@ -240,9 +240,9 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
     
     <item>
       <title>Kimera VIO on EuRoC and Custom Datasets</title>
-      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/kimera-vio/</link>
+      <link>http://localhost:1313/saikiran_juttu.github.io/project/kimera-vio/</link>
       <pubDate>Fri, 26 Apr 2024 00:00:00 +0000</pubDate>
-      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/kimera-vio/</guid>
+      <guid>http://localhost:1313/saikiran_juttu.github.io/project/kimera-vio/</guid>
       <description>&lt;p&gt;An evaluation and deployment project rather than an algorithms one. &lt;a href=&#34;https://github.com/MIT-SPARK/Kimera-VIO&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Kimera-VIO&lt;/a&gt; from MIT-SPARK was used as shipped; the work here was getting it running reproducibly, reproducing its published benchmark on EuRoC, and then pointing it at a sequence it had never seen — recorded on an Intel RealSense D455 in an ordinary office — to find out what breaks when you leave the benchmark behind.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;what-kimera-vio-is-doing&#34;&gt;What Kimera-VIO is doing&lt;/h2&gt;
@@ -324,7 +324,7 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
                /saikiran_juttu.github.io/project/kimera-vio/trajectory_hu18271531692901669461.webp 400w,
                /saikiran_juttu.github.io/project/kimera-vio/trajectory_hu14690658229423064687.webp 760w,
                /saikiran_juttu.github.io/project/kimera-vio/trajectory_hu16662803654171847119.webp 1200w&#34;
-               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/kimera-vio/trajectory_hu18271531692901669461.webp&#34;
+               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/kimera-vio/trajectory_hu18271531692901669461.webp&#34;
                width=&#34;760&#34;
                height=&#34;576&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -351,9 +351,9 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
     
     <item>
       <title>Semantic Geometric SLAM (SG-SLAM) in Dynamic Scenes</title>
-      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/sg-slam/</link>
+      <link>http://localhost:1313/saikiran_juttu.github.io/project/sg-slam/</link>
       <pubDate>Fri, 19 Apr 2024 00:00:00 +0000</pubDate>
-      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/sg-slam/</guid>
+      <guid>http://localhost:1313/saikiran_juttu.github.io/project/sg-slam/</guid>
       <description>&lt;p&gt;Feature-based visual SLAM assumes the world holds still. It doesn&amp;rsquo;t. When someone walks through the frame, their features get matched across keyframes like any other, and the optimiser dutifully fits a camera trajectory to a person who was never part of the scene geometry. On the TUM &lt;code&gt;fr3/walking_*&lt;/code&gt; sequences this is not a marginal degradation — ORB-SLAM2&amp;rsquo;s absolute trajectory error goes to roughly half a metre.&lt;/p&gt;
 &lt;p&gt;This project reimplements &lt;strong&gt;SG-SLAM&lt;/strong&gt; (&lt;a href=&#34;https://ieeexplore.ieee.org/document/10018238&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Cheng, Sun, Zhang &amp;amp; Zhang, &lt;em&gt;IEEE TIM&lt;/em&gt; vol. 72, 2023&lt;/a&gt;), which addresses this by adding two parallel threads to ORB-SLAM2 — one for object detection, one for semantic mapping — and a feature-rejection stage in the tracking thread that consults both geometry and semantics before deciding what to keep.&lt;/p&gt;
 &lt;p&gt;
@@ -378,7 +378,7 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
                /saikiran_juttu.github.io/project/sg-slam/system_hu9625658651780549619.webp 400w,
                /saikiran_juttu.github.io/project/sg-slam/system_hu10093939004686469362.webp 760w,
                /saikiran_juttu.github.io/project/sg-slam/system_hu15078296984376168334.webp 1200w&#34;
-               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/sg-slam/system_hu9625658651780549619.webp&#34;
+               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/sg-slam/system_hu9625658651780549619.webp&#34;
                width=&#34;760&#34;
                height=&#34;422&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -442,7 +442,7 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
                /saikiran_juttu.github.io/project/sg-slam/detection_hu9192830305904395551.webp 400w,
                /saikiran_juttu.github.io/project/sg-slam/detection_hu10414967818364573976.webp 760w,
                /saikiran_juttu.github.io/project/sg-slam/detection_hu7677053416326043211.webp 1200w&#34;
-               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/sg-slam/detection_hu9192830305904395551.webp&#34;
+               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/sg-slam/detection_hu9192830305904395551.webp&#34;
                width=&#34;368&#34;
                height=&#34;226&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -473,7 +473,7 @@ In C++/Python with Nav2 for improved localization in GPS-denied environments.&lt
                /saikiran_juttu.github.io/project/sg-slam/semantic-map_hu10489737656378413939.webp 400w,
                /saikiran_juttu.github.io/project/sg-slam/semantic-map_hu13843709679552535452.webp 760w,
                /saikiran_juttu.github.io/project/sg-slam/semantic-map_hu13383796692928516754.webp 1200w&#34;
-               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/sg-slam/semantic-map_hu10489737656378413939.webp&#34;
+               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/sg-slam/semantic-map_hu10489737656378413939.webp&#34;
                width=&#34;368&#34;
                height=&#34;233&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;

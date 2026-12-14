@@ -26,7 +26,7 @@ A complete autonomy stack running on an **AgileX Scout Mini** with a **Jetson AG
 
 The part I care most about is the safety layer, because it is the one component where being wrong has a physical consequence. Everything else in the stack is arranged around the constraint that **one node owns `/cmd_vel` and nothing else is allowed to write to it**.
 
-![Stack architecture: sensors feeding the detector, the safety monitor as sole cmd_vel publisher, and the navigation path](featured.png)
+![Stack architecture: sensors feeding the detector, the safety monitor as sole cmd_vel publisher, and the navigation path](architecture.png)
 
 ---
 

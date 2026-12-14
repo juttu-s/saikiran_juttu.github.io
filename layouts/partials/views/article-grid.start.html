@@ -1,0 +1,13 @@
+{{/* Overrides the theme partial of the same name.
+
+     Upstream always emits `md:grid-cols-{{ .config.columns }}`, even when the
+     collection holds fewer items than that. A section with one item therefore
+     got a third of an already-narrowed 500px container — a ~150px card with a
+     title wrapped over six lines. Clamp the column count to the item count so a
+     short section fills its row instead. */}}
+{{ $columns := .config.columns | default 2 }}
+{{ $len := .config.len | default 2 }}
+{{ $columns = cond (lt $len $columns) $len $columns }}
+{{/* NOTE: dynamic `md:grid-cols-{{$columns}}` class requires Tailwind exception */}}
+<div class="container px-8 mx-auto xl:px-5 py-5 lg:py-8 {{ if eq $len 1 }}max-w-[500px] justify-center{{else}}max-w-screen-lg {{end}}">
+  <div class="grid gap-10 md:grid-cols-{{$columns}} lg:gap-10">

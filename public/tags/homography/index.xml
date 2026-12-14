@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Homography | Saikiran Juttu | Robotics Portfolio</title>
-    <link>https://juttu-s.github.io/saikiran_juttu.github.io/tags/homography/</link>
-      <atom:link href="https://juttu-s.github.io/saikiran_juttu.github.io/tags/homography/index.xml" rel="self" type="application/rss+xml" />
+    <link>http://localhost:1313/saikiran_juttu.github.io/tags/homography/</link>
+      <atom:link href="http://localhost:1313/saikiran_juttu.github.io/tags/homography/index.xml" rel="self" type="application/rss+xml" />
     <description>Homography</description>
     <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 18 Mar 2024 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://juttu-s.github.io/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png</url>
+      <url>http://localhost:1313/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png</url>
       <title>Homography</title>
-      <link>https://juttu-s.github.io/saikiran_juttu.github.io/tags/homography/</link>
+      <link>http://localhost:1313/saikiran_juttu.github.io/tags/homography/</link>
     </image>
     
     <item>
       <title>Camera Calibration and Augmented Reality</title>
-      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/calibration/</link>
+      <link>http://localhost:1313/saikiran_juttu.github.io/project/calibration/</link>
       <pubDate>Mon, 18 Mar 2024 00:00:00 +0000</pubDate>
-      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/calibration/</guid>
+      <guid>http://localhost:1313/saikiran_juttu.github.io/project/calibration/</guid>
       <description>&lt;p&gt;Everything in marker-based AR rests on one number: how well you know the camera. This project works through that chain end to end in C++/OpenCV — detect a calibration target, solve for intrinsics, recover live pose, and project virtual geometry that stays locked to the target as the camera moves.&lt;/p&gt;
 &lt;p&gt;
 
@@ -40,7 +40,7 @@
                /saikiran_juttu.github.io/project/calibration/virtual-object_hu5133569573855807652.webp 400w,
                /saikiran_juttu.github.io/project/calibration/virtual-object_hu6246078329211090082.webp 760w,
                /saikiran_juttu.github.io/project/calibration/virtual-object_hu6792843897147638943.webp 1200w&#34;
-               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/calibration/virtual-object_hu5133569573855807652.webp&#34;
+               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/calibration/virtual-object_hu5133569573855807652.webp&#34;
                width=&#34;474&#34;
                height=&#34;411&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -108,7 +108,7 @@ $$K = \begin{bmatrix} 611.41 &amp; 0 &amp; 311.84 \\ 0 &amp; 613.70 &amp; 236.82
                /saikiran_juttu.github.io/project/calibration/projected-axes_hu14538787005341851264.webp 400w,
                /saikiran_juttu.github.io/project/calibration/projected-axes_hu3207897690070648796.webp 760w,
                /saikiran_juttu.github.io/project/calibration/projected-axes_hu17627915606788624727.webp 1200w&#34;
-               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/calibration/projected-axes_hu14538787005341851264.webp&#34;
+               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/calibration/projected-axes_hu14538787005341851264.webp&#34;
                width=&#34;633&#34;
                height=&#34;388&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -141,7 +141,7 @@ $$K = \begin{bmatrix} 611.41 &amp; 0 &amp; 311.84 \\ 0 &amp; 613.70 &amp; 236.82
                /saikiran_juttu.github.io/project/calibration/target-overlay_hu10769559096996454137.webp 400w,
                /saikiran_juttu.github.io/project/calibration/target-overlay_hu16920568668342420622.webp 760w,
                /saikiran_juttu.github.io/project/calibration/target-overlay_hu14363001692669884525.webp 1200w&#34;
-               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/calibration/target-overlay_hu10769559096996454137.webp&#34;
+               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/calibration/target-overlay_hu10769559096996454137.webp&#34;
                width=&#34;491&#34;
                height=&#34;395&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -171,7 +171,7 @@ $$K = \begin{bmatrix} 611.41 &amp; 0 &amp; 311.84 \\ 0 &amp; 613.70 &amp; 236.82
                /saikiran_juttu.github.io/project/calibration/multi-board_hu16617972295414141342.webp 400w,
                /saikiran_juttu.github.io/project/calibration/multi-board_hu10299970603627648674.webp 760w,
                /saikiran_juttu.github.io/project/calibration/multi-board_hu7114270305068571192.webp 1200w&#34;
-               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/calibration/multi-board_hu16617972295414141342.webp&#34;
+               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/calibration/multi-board_hu16617972295414141342.webp&#34;
                width=&#34;656&#34;
                height=&#34;445&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;

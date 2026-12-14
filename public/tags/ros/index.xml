@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>ROS | Saikiran Juttu | Robotics Portfolio</title>
-    <link>https://juttu-s.github.io/saikiran_juttu.github.io/tags/ros/</link>
-      <atom:link href="https://juttu-s.github.io/saikiran_juttu.github.io/tags/ros/index.xml" rel="self" type="application/rss+xml" />
+    <link>http://localhost:1313/saikiran_juttu.github.io/tags/ros/</link>
+      <atom:link href="http://localhost:1313/saikiran_juttu.github.io/tags/ros/index.xml" rel="self" type="application/rss+xml" />
     <description>ROS</description>
     <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 20 Nov 2026 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://juttu-s.github.io/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png</url>
+      <url>http://localhost:1313/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png</url>
       <title>ROS</title>
-      <link>https://juttu-s.github.io/saikiran_juttu.github.io/tags/ros/</link>
+      <link>http://localhost:1313/saikiran_juttu.github.io/tags/ros/</link>
     </image>
     
     <item>
       <title>Scout Mini — Perception, Safety and Navigation on Real Hardware</title>
-      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/</link>
+      <link>http://localhost:1313/saikiran_juttu.github.io/project/scout-mini-autonomy/</link>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/</guid>
+      <guid>http://localhost:1313/saikiran_juttu.github.io/project/scout-mini-autonomy/</guid>
       <description>&lt;p&gt;A complete autonomy stack running on an &lt;strong&gt;AgileX Scout Mini&lt;/strong&gt; with a &lt;strong&gt;Jetson AGX Orin&lt;/strong&gt;, a &lt;strong&gt;RealSense D455&lt;/strong&gt; and a &lt;strong&gt;Livox MID360&lt;/strong&gt; — perception, a safety monitor, lidar-map navigation, a SLAM comparison harness, and the Docker and CI machinery that gets a tested release onto the robot.&lt;/p&gt;
 &lt;p&gt;The part I care most about is the safety layer, because it is the one component where being wrong has a physical consequence. Everything else in the stack is arranged around the constraint that &lt;strong&gt;one node owns &lt;code&gt;/cmd_vel&lt;/code&gt; and nothing else is allowed to write to it&lt;/strong&gt;.&lt;/p&gt;
 &lt;p&gt;
@@ -38,10 +38,10 @@
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Stack architecture: sensors feeding the detector, the safety monitor as sole cmd_vel publisher, and the navigation path&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/scout-mini-autonomy/featured_hu10628383795038624846.webp 400w,
-               /saikiran_juttu.github.io/project/scout-mini-autonomy/featured_hu16365770676934043983.webp 760w,
-               /saikiran_juttu.github.io/project/scout-mini-autonomy/featured_hu10956724015633259319.webp 1200w&#34;
-               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/featured_hu10628383795038624846.webp&#34;
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu10628383795038624846.webp 400w,
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu16365770676934043983.webp 760w,
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu10956724015633259319.webp 1200w&#34;
+               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/architecture_hu10628383795038624846.webp&#34;
                width=&#34;760&#34;
                height=&#34;443&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -201,21 +201,21 @@ $$d_{stop} = d_0 + v \cdot t_{reaction} + \frac{v^2}{2a_{decel}}$$&lt;p&gt;At 0.
     
     <item>
       <title>Energy-Aware Collaborative Exploration for a UAV–UGV Team</title>
-      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/uav-ugv-collaborative-exploration/</link>
+      <link>http://localhost:1313/saikiran_juttu.github.io/project/uav-ugv-collaborative-exploration/</link>
       <pubDate>Sun, 01 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/uav-ugv-collaborative-exploration/</guid>
+      <guid>http://localhost:1313/saikiran_juttu.github.io/project/uav-ugv-collaborative-exploration/</guid>
       <description>&lt;p&gt;Research with the Multi-Agent Robotics and Autonomy Lab, Northeastern University —
 C. I. Er, S. Juttu, Y. Yazıcıoğlu, &lt;a href=&#34;https://arxiv.org/abs/2603.22507&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;arXiv:2603.22507&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;The full write-up — problem, planner, coordinator, shared mapping and a hardware run —
-is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/details/grad-research-assistant/&#34;&gt;Graduate Research Assistant&lt;/a&gt; page.&lt;/p&gt;
+is on the &lt;a href=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/details/grad-research-assistant/&#34;&gt;Graduate Research Assistant&lt;/a&gt; page.&lt;/p&gt;
 </description>
     </item>
     
     <item>
       <title>Kimera VIO on EuRoC and Custom Datasets</title>
-      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/kimera-vio/</link>
+      <link>http://localhost:1313/saikiran_juttu.github.io/project/kimera-vio/</link>
       <pubDate>Fri, 26 Apr 2024 00:00:00 +0000</pubDate>
-      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/kimera-vio/</guid>
+      <guid>http://localhost:1313/saikiran_juttu.github.io/project/kimera-vio/</guid>
       <description>&lt;p&gt;An evaluation and deployment project rather than an algorithms one. &lt;a href=&#34;https://github.com/MIT-SPARK/Kimera-VIO&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Kimera-VIO&lt;/a&gt; from MIT-SPARK was used as shipped; the work here was getting it running reproducibly, reproducing its published benchmark on EuRoC, and then pointing it at a sequence it had never seen — recorded on an Intel RealSense D455 in an ordinary office — to find out what breaks when you leave the benchmark behind.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;what-kimera-vio-is-doing&#34;&gt;What Kimera-VIO is doing&lt;/h2&gt;
@@ -297,7 +297,7 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
                /saikiran_juttu.github.io/project/kimera-vio/trajectory_hu18271531692901669461.webp 400w,
                /saikiran_juttu.github.io/project/kimera-vio/trajectory_hu14690658229423064687.webp 760w,
                /saikiran_juttu.github.io/project/kimera-vio/trajectory_hu16662803654171847119.webp 1200w&#34;
-               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/kimera-vio/trajectory_hu18271531692901669461.webp&#34;
+               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/kimera-vio/trajectory_hu18271531692901669461.webp&#34;
                width=&#34;760&#34;
                height=&#34;576&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -324,9 +324,9 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
     
     <item>
       <title>Semantic Geometric SLAM (SG-SLAM) in Dynamic Scenes</title>
-      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/sg-slam/</link>
+      <link>http://localhost:1313/saikiran_juttu.github.io/project/sg-slam/</link>
       <pubDate>Fri, 19 Apr 2024 00:00:00 +0000</pubDate>
-      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/sg-slam/</guid>
+      <guid>http://localhost:1313/saikiran_juttu.github.io/project/sg-slam/</guid>
       <description>&lt;p&gt;Feature-based visual SLAM assumes the world holds still. It doesn&amp;rsquo;t. When someone walks through the frame, their features get matched across keyframes like any other, and the optimiser dutifully fits a camera trajectory to a person who was never part of the scene geometry. On the TUM &lt;code&gt;fr3/walking_*&lt;/code&gt; sequences this is not a marginal degradation — ORB-SLAM2&amp;rsquo;s absolute trajectory error goes to roughly half a metre.&lt;/p&gt;
 &lt;p&gt;This project reimplements &lt;strong&gt;SG-SLAM&lt;/strong&gt; (&lt;a href=&#34;https://ieeexplore.ieee.org/document/10018238&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Cheng, Sun, Zhang &amp;amp; Zhang, &lt;em&gt;IEEE TIM&lt;/em&gt; vol. 72, 2023&lt;/a&gt;), which addresses this by adding two parallel threads to ORB-SLAM2 — one for object detection, one for semantic mapping — and a feature-rejection stage in the tracking thread that consults both geometry and semantics before deciding what to keep.&lt;/p&gt;
 &lt;p&gt;
@@ -351,7 +351,7 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
                /saikiran_juttu.github.io/project/sg-slam/system_hu9625658651780549619.webp 400w,
                /saikiran_juttu.github.io/project/sg-slam/system_hu10093939004686469362.webp 760w,
                /saikiran_juttu.github.io/project/sg-slam/system_hu15078296984376168334.webp 1200w&#34;
-               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/sg-slam/system_hu9625658651780549619.webp&#34;
+               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/sg-slam/system_hu9625658651780549619.webp&#34;
                width=&#34;760&#34;
                height=&#34;422&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -415,7 +415,7 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
                /saikiran_juttu.github.io/project/sg-slam/detection_hu9192830305904395551.webp 400w,
                /saikiran_juttu.github.io/project/sg-slam/detection_hu10414967818364573976.webp 760w,
                /saikiran_juttu.github.io/project/sg-slam/detection_hu7677053416326043211.webp 1200w&#34;
-               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/sg-slam/detection_hu9192830305904395551.webp&#34;
+               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/sg-slam/detection_hu9192830305904395551.webp&#34;
                width=&#34;368&#34;
                height=&#34;226&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -446,7 +446,7 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
                /saikiran_juttu.github.io/project/sg-slam/semantic-map_hu10489737656378413939.webp 400w,
                /saikiran_juttu.github.io/project/sg-slam/semantic-map_hu13843709679552535452.webp 760w,
                /saikiran_juttu.github.io/project/sg-slam/semantic-map_hu13383796692928516754.webp 1200w&#34;
-               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/sg-slam/semantic-map_hu10489737656378413939.webp&#34;
+               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/sg-slam/semantic-map_hu10489737656378413939.webp&#34;
                width=&#34;368&#34;
                height=&#34;233&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -525,9 +525,9 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
     
     <item>
       <title>Dead Reckoning with IMU &amp; GPS in Vehicle Navigation</title>
-      <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/dead-reckoning/</link>
+      <link>http://localhost:1313/saikiran_juttu.github.io/project/dead-reckoning/</link>
       <pubDate>Tue, 09 Apr 2024 00:00:00 +0000</pubDate>
-      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/dead-reckoning/</guid>
+      <guid>http://localhost:1313/saikiran_juttu.github.io/project/dead-reckoning/</guid>
       <description>&lt;p&gt;Take away the GPS fix and a vehicle has to work out where it is from acceleration and rotation alone. This project does that end to end on real data — instrument a car, calibrate the magnetometer properly, fuse a heading estimate, integrate forward velocity, and reconstruct the trajectory — then compares the result against GPS to find out how long dead reckoning actually survives.&lt;/p&gt;
 &lt;p&gt;The short answer: &lt;strong&gt;about three minutes.&lt;/strong&gt; After that it is off by the length of a city block.&lt;/p&gt;
 &lt;p&gt;Coursework for &lt;strong&gt;EECE5554: Robotics Sensing and Navigation&lt;/strong&gt; at Northeastern.&lt;/p&gt;
@@ -564,7 +564,7 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
                /saikiran_juttu.github.io/project/dead-reckoning/magnetometer-calibration_hu6564607695943048432.webp 400w,
                /saikiran_juttu.github.io/project/dead-reckoning/magnetometer-calibration_hu4157646788420770913.webp 760w,
                /saikiran_juttu.github.io/project/dead-reckoning/magnetometer-calibration_hu17823870522234568360.webp 1200w&#34;
-               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/dead-reckoning/magnetometer-calibration_hu6564607695943048432.webp&#34;
+               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/dead-reckoning/magnetometer-calibration_hu6564607695943048432.webp&#34;
                width=&#34;760&#34;
                height=&#34;573&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -606,7 +606,7 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
                /saikiran_juttu.github.io/project/dead-reckoning/heading-fusion_hu16052623581733354419.webp 400w,
                /saikiran_juttu.github.io/project/dead-reckoning/heading-fusion_hu9034352427183490476.webp 760w,
                /saikiran_juttu.github.io/project/dead-reckoning/heading-fusion_hu864362406907695216.webp 1200w&#34;
-               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/dead-reckoning/heading-fusion_hu16052623581733354419.webp&#34;
+               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/dead-reckoning/heading-fusion_hu16052623581733354419.webp&#34;
                width=&#34;760&#34;
                height=&#34;372&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -639,7 +639,7 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
                /saikiran_juttu.github.io/project/dead-reckoning/forward-velocity_hu6766549600153078957.webp 400w,
                /saikiran_juttu.github.io/project/dead-reckoning/forward-velocity_hu2268536860800196880.webp 760w,
                /saikiran_juttu.github.io/project/dead-reckoning/forward-velocity_hu229241971526026250.webp 1200w&#34;
-               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/dead-reckoning/forward-velocity_hu6766549600153078957.webp&#34;
+               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/dead-reckoning/forward-velocity_hu6766549600153078957.webp&#34;
                width=&#34;760&#34;
                height=&#34;398&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -672,7 +672,7 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
                /saikiran_juttu.github.io/project/dead-reckoning/trajectories_hu12573546119952805973.webp 400w,
                /saikiran_juttu.github.io/project/dead-reckoning/trajectories_hu11079378006867108752.webp 760w,
                /saikiran_juttu.github.io/project/dead-reckoning/trajectories_hu14489892853533858604.webp 1200w&#34;
-               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/dead-reckoning/trajectories_hu12573546119952805973.webp&#34;
+               src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/project/dead-reckoning/trajectories_hu12573546119952805973.webp&#34;
                width=&#34;760&#34;
                height=&#34;347&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -695,9 +695,9 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
     
     <item>
       <title>Graduate Research Assistant</title>
-      <link>https://juttu-s.github.io/saikiran_juttu.github.io/details/grad-research-assistant/</link>
+      <link>http://localhost:1313/saikiran_juttu.github.io/details/grad-research-assistant/</link>
       <pubDate>Mon, 01 Apr 2024 00:00:00 +0000</pubDate>
-      <guid>https://juttu-s.github.io/saikiran_juttu.github.io/details/grad-research-assistant/</guid>
+      <guid>http://localhost:1313/saikiran_juttu.github.io/details/grad-research-assistant/</guid>
       <description>&lt;h2 id=&#34;energy-aware-collaborative-exploration-for-a-uavugv-team&#34;&gt;Energy-Aware Collaborative Exploration for a UAV–UGV Team&lt;/h2&gt;
 &lt;p&gt;Multi-Agent Robotics and Autonomy Lab, Northeastern University.&lt;/p&gt;
 &lt;blockquote&gt;
@@ -706,7 +706,7 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
 &lt;a href=&#34;https://github.com/juttu-s/uav-ugv-collaborative-exploration&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;code&lt;/a&gt;&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;video controls width=&#34;100%&#34; muted autoplay loop&gt;
-  &lt;source src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/uav_ugv_exploration.mp4&#34; type=&#34;video/mp4&#34;&gt;
+  &lt;source src=&#34;http://localhost:1313/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/uav_ugv_exploration.mp4&#34; type=&#34;video/mp4&#34;&gt;
 &lt;/video&gt;
 &lt;p&gt;&lt;em&gt;Hardware run at 10× speed, terminating once the team passes 95% coverage. The
 &lt;a href=&#34;https://github.com/juttu-s/uav-ugv-collaborative-exploration/releases/latest&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;full-resolution video&lt;/a&gt;
