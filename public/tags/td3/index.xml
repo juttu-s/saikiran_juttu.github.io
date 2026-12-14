@@ -107,7 +107,7 @@
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Figure: Lap 1 and Lap 2 performance comparison — TD3 has tighter trajectories and better cornering speed than DDPG.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Figure: Lap 1 and Lap 2 performance comparison. TD3 has tighter trajectories and better cornering speed than DDPG.&lt;/em&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;sac-with-action-mapping-am&#34;&gt;SAC with Action Mapping (AM)&lt;/h3&gt;
 &lt;ul&gt;
@@ -149,7 +149,7 @@
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Figure: SAC Lap 1 — Left: high speed, low stability; Right: better track alignment, very low velocity.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Figure: SAC Lap 1, Left: high speed, low stability; Right: better track alignment, very low velocity.&lt;/em&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;key-comparison-table&#34;&gt;Key Comparison Table&lt;/h2&gt;
 &lt;table&gt;
@@ -196,7 +196,7 @@
 &lt;li&gt;🔗 &lt;a href=&#34;https://github.com/s-bray/CS5180-Final_Project&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;GitHub Repo&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;hr&gt;
-&lt;p&gt;This project demonstrates how &lt;strong&gt;Action Mapping serves as a universal safety wrapper&lt;/strong&gt; that can be applied across different DRL algorithms. Our experiments showed that DDPG performs competitively against TD3 in constrained driving, while SAC struggled to converge due to reward instability — emphasizing the importance of choosing the right policy architecture for safety-critical RL tasks.&lt;/p&gt;
+&lt;p&gt;This project demonstrates how &lt;strong&gt;Action Mapping serves as a universal safety wrapper&lt;/strong&gt; that can be applied across different DRL algorithms. Our experiments showed that DDPG performs competitively against TD3 in constrained driving, while SAC struggled to converge due to reward instability, emphasizing the importance of choosing the right policy architecture for safety-critical RL tasks.&lt;/p&gt;
 </description>
     </item>
     

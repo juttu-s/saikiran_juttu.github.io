@@ -1,6 +1,6 @@
 ---
-title: "Brakes & Testing Head — BAJA SAE Off-Road Racing"
-summary: "Full lifecycle mechanical design — from CAD & FEA to prototyping, testing, and fabrication of high-performance ATV brake systems for national & international competitions."
+title: "Brakes & Testing Head, BAJA SAE Off-Road Racing"
+summary: "Full lifecycle mechanical design: from CAD & FEA to prototyping, testing, and fabrication of high-performance ATV brake systems for national & international competitions."
 date: 2019-01-15
 tags: ["Mechanical Design", "FEA", "Braking System", "Catia", "ANSYS", "Prototyping", "SAE", "DFM", "Thermal Analysis", "Structural Mechanics"]
 image:
@@ -11,7 +11,7 @@ image:
 ## Overview
 
 **Role:** Brakes and Testing Head  
-**Team:** Off-Road Racing Team — NIT Jalandhar  
+**Team:** Off-Road Racing Team, NIT Jalandhar  
 **Duration:** Jan 2017 – May 2019  
 
 - Led end-to-end development of high-performance ATV brake systems.  
@@ -56,10 +56,10 @@ Developed and validated a custom **floating brake caliper** to suit the geometry
 - Used vented profiles to reduce thermal hotspots and fade.  
 
 ![Rear Rotor Thermal](/saikiran_juttu.github.io/uploads/rear_rotor_thermal.jpg)  
-*Rear Rotor — Thermal Simulation *
+*Rear Rotor, Thermal Simulation *
 
 ![Rear Rotor Stress](/saikiran_juttu.github.io/uploads/rear_rotor.jpg)  
-*Rear Rotor — Static Structural FEA *
+*Rear Rotor, Static Structural FEA *
 
 ---
 
@@ -69,10 +69,10 @@ Developed and validated a custom **floating brake caliper** to suit the geometry
 - Optimized spoke pattern for mechanical integrity with minimal mass.  
 
 ![Front Rotor Thermal](/saikiran_juttu.github.io/uploads/front_rotor_thermal.jpg)  
-*Front Rotor — Thermal Analysis*
+*Front Rotor, Thermal Analysis*
 
 ![Front Rotor Stress](/saikiran_juttu.github.io/uploads/Front_rotor.jpg)  
-*Front Rotor — Structural Stress Analysis*
+*Front Rotor, Structural Stress Analysis*
 
 ---
 
@@ -82,16 +82,16 @@ Developed and validated a custom **floating brake caliper** to suit the geometry
 - Validated force distribution using **FEA** and real-time **load cell logging**.  
 
 ![Brake Pedal ANSYS](/saikiran_juttu.github.io/uploads/Brake_pedal_ansys.png)  
-*Brake Pedal — Stress Zones*
+*Brake Pedal, Stress Zones*
 
 ![Pedal Mounting](/saikiran_juttu.github.io/uploads/pedal_mounting.png)  
-*Custom Bracket — Pedal Mount Geometry*
+*Custom Bracket: Pedal Mount Geometry*
 
 ---
 
 ## Prototyping, Fabrication & Machining
 
-- Designed parts for **machinability and DFM** — ensured tolerances for **hydraulic caliper** alignment.  
+- Designed parts for **machinability and DFM**, ensured tolerances for **hydraulic caliper** alignment.  
 - Utilized **CNC**, **lathe**, and conventional machining techniques for part manufacturing.  
 - Fabricated and tested prototypes under simulated track conditions.  
 - Assembled and field-tested brake components on the **actual ATV chassis**.  

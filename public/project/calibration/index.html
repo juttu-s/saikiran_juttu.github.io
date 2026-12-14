@@ -41,7 +41,7 @@
   
     
   
-  <meta name="description" content="Calibrated two cameras to sub-pixel reprojection error, estimated live pose with solvePnP, and rendered virtual geometry onto a chessboard — then warped an image over the board so the marker stopped looking like a marker." />
+  <meta name="description" content="Calibrated two cameras to sub-pixel reprojection error, estimated live pose with solvePnP, and rendered virtual geometry onto a chessboard, then warped an image over the board so the marker stopped looking like a marker." />
 
   
   <link rel="alternate" hreflang="en-us" href="https://juttu-s.github.io/saikiran_juttu.github.io/project/calibration/" />
@@ -185,7 +185,7 @@
   <meta property="og:site_name" content="Saikiran Juttu | Robotics Portfolio" />
   <meta property="og:url" content="https://juttu-s.github.io/saikiran_juttu.github.io/project/calibration/" />
   <meta property="og:title" content="Camera Calibration and Augmented Reality | Saikiran Juttu | Robotics Portfolio" />
-  <meta property="og:description" content="Calibrated two cameras to sub-pixel reprojection error, estimated live pose with solvePnP, and rendered virtual geometry onto a chessboard — then warped an image over the board so the marker stopped looking like a marker." /><meta property="og:image" content="https://juttu-s.github.io/saikiran_juttu.github.io/project/calibration/featured.png" />
+  <meta property="og:description" content="Calibrated two cameras to sub-pixel reprojection error, estimated live pose with solvePnP, and rendered virtual geometry onto a chessboard, then warped an image over the board so the marker stopped looking like a marker." /><meta property="og:image" content="https://juttu-s.github.io/saikiran_juttu.github.io/project/calibration/featured.png" />
     <meta property="twitter:image" content="https://juttu-s.github.io/saikiran_juttu.github.io/project/calibration/featured.png" /><meta property="og:locale" content="en-us" />
   
     
@@ -240,7 +240,7 @@
       "url": "https://juttu-s.github.io/saikiran_juttu.github.io/media/icon_hu17980401698969639728.png"
     }
   },
-  "description": "Calibrated two cameras to sub-pixel reprojection error, estimated live pose with solvePnP, and rendered virtual geometry onto a chessboard — then warped an image over the board so the marker stopped looking like a marker."
+  "description": "Calibrated two cameras to sub-pixel reprojection error, estimated live pose with solvePnP, and rendered virtual geometry onto a chessboard, then warped an image over the board so the marker stopped looking like a marker."
 }
 </script>
 
@@ -1069,7 +1069,7 @@
       text-gray-500 hover:bg-gray-100 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-primary-800 dark:hover:text-gray-50"
     href="/saikiran_juttu.github.io/project/scout-mini-autonomy/"
     
-  >Scout Mini — Perception, Safety and Navigation on Real Hardware
+  >Scout Mini: Perception, Safety and Navigation on Real Hardware
     </a>
               
             </li><li class="flex flex-col "><a
@@ -1077,7 +1077,7 @@
       text-gray-500 hover:bg-gray-100 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-primary-800 dark:hover:text-gray-50"
     href="/saikiran_juttu.github.io/project/vla-libero-bench/"
     
-  >Debugging OpenVLA on LIBERO — From 0% to 99% Success
+  >Debugging OpenVLA on LIBERO, From 0% to 99% Success
     </a>
               
             </li><li class="flex flex-col "><a
@@ -1260,7 +1260,7 @@
       text-gray-500 hover:bg-gray-100 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-primary-800 dark:hover:text-gray-50"
     href="/saikiran_juttu.github.io/details/teaching-assistant/"
     
-  >Teaching Assistant — Robot Mechanics &amp; Control
+  >Teaching Assistant, Robot Mechanics &amp; Control
     </a>
               
             </li><li class="flex flex-col "><a
@@ -1276,7 +1276,7 @@
       text-gray-500 hover:bg-gray-100 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-primary-800 dark:hover:text-gray-50"
     href="/saikiran_juttu.github.io/details/brakes_testing_head/"
     
-  >Brakes &amp; Testing Head — BAJA SAE Off-Road Racing
+  >Brakes &amp; Testing Head, BAJA SAE Off-Road Racing
     </a>
               
             </li></ul>
@@ -1444,7 +1444,7 @@
       
 
       <div class="prose prose-slate lg:prose-xl dark:prose-invert">
-        <p>Everything in marker-based AR rests on one number: how well you know the camera. This project works through that chain end to end in C++/OpenCV — detect a calibration target, solve for intrinsics, recover live pose, and project virtual geometry that stays locked to the target as the camera moves.</p>
+        <p>Everything in marker-based AR rests on one number: how well you know the camera. This project works through that chain end to end in C++/OpenCV: detect a calibration target, solve for intrinsics, recover live pose, and project virtual geometry that stays locked to the target as the camera moves.</p>
 <p>
 
 
@@ -1476,7 +1476,7 @@
 <em>The virtual object holding its pose against the board.</em></p>
 <hr>
 <h2 id="calibration">Calibration</h2>
-<p>A <strong>9×6 chessboard giving 54 interior corners</strong>, detected on a live stream with sub-pixel refinement. Pressing <code>s</code> banks the current frame&rsquo;s corner locations along with their corresponding 3-D world points; <code>cv::calibrateCamera</code> then solves for intrinsics and distortion. Fewer than five frames and it refuses — the parameters aren&rsquo;t determined.</p>
+<p>A <strong>9×6 chessboard giving 54 interior corners</strong>, detected on a live stream with sub-pixel refinement. Pressing <code>s</code> banks the current frame&rsquo;s corner locations along with their corresponding 3-D world points; <code>cv::calibrateCamera</code> then solves for intrinsics and distortion. Fewer than five frames and it refuses, the parameters aren&rsquo;t determined.</p>
 <p>Recovered intrinsics for the laptop camera, from an initial guess of nothing more than a principal point at the image centre:</p>
 $$K = \begin{bmatrix} 611.41 & 0 & 311.84 \\ 0 & 613.70 & 236.82 \\ 0 & 0 & 1 \end{bmatrix}$$<p><strong>Final reprojection error: 0.545 px.</strong> Intrinsics and distortion coefficients are written out as OpenCV YAML so later runs skip calibration entirely.</p>
 <h3 id="two-cameras-one-surprise">Two cameras, one surprise</h3>
@@ -1505,9 +1505,9 @@ $$K = \begin{bmatrix} 611.41 & 0 & 311.84 \\ 0 & 613.70 & 236.82 \\ 0 & 0 & 1 \e
       </tr>
   </tbody>
 </table>
-<p>The webcam calibrates about <strong>3.6× better</strong> — and the interesting part is that it does so while having <em>substantially larger</em> distortion coefficients (k1 = −0.446 against −0.215, k3 = −4.44 against −1.76). More distortion, better fit. Those aren&rsquo;t contradictory: the reprojection error measures how well the <em>model</em> explains the observations, not how mild the lens is. A strongly distorted lens whose distortion is well-described by the radial polynomial will beat a milder lens whose residual behaviour the model can&rsquo;t represent. Cheap wide optics can calibrate beautifully; the question is whether the model matches the physics.</p>
+<p>The webcam calibrates about <strong>3.6× better</strong>, and the interesting part is that it does so while having <em>substantially larger</em> distortion coefficients (k1 = −0.446 against −0.215, k3 = −4.44 against −1.76). More distortion, better fit. Those aren&rsquo;t contradictory: the reprojection error measures how well the <em>model</em> explains the observations, not how mild the lens is. A strongly distorted lens whose distortion is well-described by the radial polynomial will beat a milder lens whose residual behaviour the model can&rsquo;t represent. Cheap wide optics can calibrate beautifully; the question is whether the model matches the physics.</p>
 <h2 id="pose">Pose</h2>
-<p>With intrinsics fixed, <code>solvePnP</code> returns rotation and translation per frame. The sanity check is nicer than eyeballing an overlay — translate the camera to the right and watch the numbers:</p>
+<p>With intrinsics fixed, <code>solvePnP</code> returns rotation and translation per frame. The sanity check is nicer than eyeballing an overlay, translate the camera to the right and watch the numbers:</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-text" data-lang="text"><span class="line"><span class="cl">tvec  [7.378, 6.753, 40.531]
 </span></span><span class="line"><span class="cl">tvec  [7.627, 6.719, 40.485]
 </span></span><span class="line"><span class="cl">tvec  [7.759, 6.711, 40.504]
@@ -1542,10 +1542,10 @@ $$K = \begin{bmatrix} 611.41 & 0 & 311.84 \\ 0 & 613.70 & 236.82 \\ 0 & 0 & 1 \e
   </div></figure>
 
 <em>Detected corners and the projected 3-D axes at the board origin.</em></p>
-<p><code>cv::projectPoints</code> then puts 3-D world points back onto the image plane — the board corners, RGB axes at the origin, and a virtual object defined as <strong>15 points forming an inverted C</strong>, connected by lines drawn between their projections.</p>
+<p><code>cv::projectPoints</code> then puts 3-D world points back onto the image plane, the board corners, RGB axes at the origin, and a virtual object defined as <strong>15 points forming an inverted C</strong>, connected by lines drawn between their projections.</p>
 <hr>
 <h2 id="extensions">Extensions</h2>
-<p><strong>Making the marker stop looking like a marker.</strong> The strongest result here: find the board&rsquo;s four extreme corners, warp an arbitrary image into that quadrilateral, and render the virtual object on top of the warped result. The chessboard is still doing all the pose work underneath, but it&rsquo;s no longer visible — which is the difference between a calibration demo and something you&rsquo;d actually want in a scene.</p>
+<p><strong>Making the marker stop looking like a marker.</strong> The strongest result here: find the board&rsquo;s four extreme corners, warp an arbitrary image into that quadrilateral, and render the virtual object on top of the warped result. The chessboard is still doing all the pose work underneath, but it&rsquo;s no longer visible, which is the difference between a calibration demo and something you&rsquo;d actually want in a scene.</p>
 <p>
 
 
@@ -1575,7 +1575,7 @@ $$K = \begin{bmatrix} 611.41 & 0 & 311.84 \\ 0 & 613.70 & 236.82 \\ 0 & 0 & 1 \e
   </div></figure>
 
 <em>The board&rsquo;s squares fully replaced, virtual geometry still tracking correctly.</em></p>
-<p><strong>Two boards at once.</strong> A (9,6) and a (6,6) board handled in a single frame, each solved for pose independently and each rendered with its own coloured pyramid. It degrades gracefully — remove one board and the other keeps tracking.</p>
+<p><strong>Two boards at once.</strong> A (9,6) and a (6,6) board handled in a single frame, each solved for pose independently and each rendered with its own coloured pyramid. It degrades gracefully, remove one board and the other keeps tracking.</p>
 <p>
 
 
@@ -1608,9 +1608,9 @@ $$K = \begin{bmatrix} 611.41 & 0 & 311.84 \\ 0 & 613.70 & 236.82 \\ 0 & 0 & 1 \e
 <p><strong>Pre-recorded video mode.</strong> Pressing <code>p</code> runs the whole pipeline over recorded footage instead of the live feed, inserting virtual objects into video after the fact.</p>
 <h2 id="toward-markerless">Toward markerless</h2>
 <p><code>cv::cornerHarris</code> was added to explore features that don&rsquo;t require a known target, swept over threshold, block size, aperture size and the Harris free parameter <em>k</em>. Raising the threshold from 150 to 200 visibly thins the detections, dropping the finer corners first.</p>
-<p>Detection is where this stopped, and it&rsquo;s worth being precise about that: <strong>the markerless pipeline was designed, not built.</strong> Going from Harris corners to a pose estimate needs frame-to-frame correspondence — SIFT or SURF descriptors matched across frames, then a transformation recovered from the matches, then projection using that pose. That&rsquo;s the natural continuation and it isn&rsquo;t implemented here.</p>
+<p>Detection is where this stopped, and it&rsquo;s worth being precise about that: <strong>the markerless pipeline was designed, not built.</strong> Going from Harris corners to a pose estimate needs frame-to-frame correspondence, SIFT or SURF descriptors matched across frames, then a transformation recovered from the matches, then projection using that pose. That&rsquo;s the natural continuation and it isn&rsquo;t implemented here.</p>
 <h2 id="a-note-on-the-target">A note on the target</h2>
-<p>The chessboard in these figures is being <strong>displayed on a phone screen</strong> rather than printed. Convenient, and it never creases — but it&rsquo;s a glossy emissive surface, which introduces specular highlights and probably accounts for some of the laptop camera&rsquo;s worse reprojection error. A matte printed target on rigid backing is the better choice if the calibration itself is what matters.</p>
+<p>The chessboard in these figures is being <strong>displayed on a phone screen</strong> rather than printed. Convenient, and it never creases, but it&rsquo;s a glossy emissive surface, which introduces specular highlights and probably accounts for some of the laptop camera&rsquo;s worse reprojection error. A matte printed target on rigid backing is the better choice if the calibration itself is what matters.</p>
 <h2 id="stack">Stack</h2>
 <p>C++, OpenCV 4, CMake, on Windows and Ubuntu. <code>calibrateCamera</code>, <code>solvePnP</code>, <code>projectPoints</code>, <code>cornerHarris</code>; intrinsics persisted as OpenCV YAML. Two cameras: a laptop integrated camera and an external USB webcam.</p>
 

@@ -185,7 +185,7 @@
   
   <meta property="og:site_name" content="Saikiran Juttu | Robotics Portfolio" />
   <meta property="og:url" content="https://juttu-s.github.io/saikiran_juttu.github.io/details/teaching-assistant/" />
-  <meta property="og:title" content="Teaching Assistant — Robot Mechanics &amp; Control | Saikiran Juttu | Robotics Portfolio" />
+  <meta property="og:title" content="Teaching Assistant, Robot Mechanics &amp; Control | Saikiran Juttu | Robotics Portfolio" />
   <meta property="og:description" content="A sim-to-real teaching lab for the PincherX-100: analytical IK, ArUco pose estimation, Dynamixel PID, and a safety gate students must clear in simulation before touching hardware." /><meta property="og:image" content="https://juttu-s.github.io/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png" />
     <meta property="twitter:image" content="https://juttu-s.github.io/saikiran_juttu.github.io/media/icon_hu7729264130191091259.png" /><meta property="og:locale" content="en-us" />
   
@@ -205,7 +205,7 @@
   
 
 
-  <title>Teaching Assistant — Robot Mechanics &amp; Control | Saikiran Juttu | Robotics Portfolio</title>
+  <title>Teaching Assistant, Robot Mechanics &amp; Control | Saikiran Juttu | Robotics Portfolio</title>
 
   
   
@@ -1025,7 +1025,7 @@
       text-gray-500 hover:bg-gray-100 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-primary-800 dark:hover:text-gray-50"
     href="/saikiran_juttu.github.io/project/scout-mini-autonomy/"
     
-  >Scout Mini — Perception, Safety and Navigation on Real Hardware
+  >Scout Mini: Perception, Safety and Navigation on Real Hardware
     </a>
               
             </li><li class="flex flex-col "><a
@@ -1033,7 +1033,7 @@
       text-gray-500 hover:bg-gray-100 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-primary-800 dark:hover:text-gray-50"
     href="/saikiran_juttu.github.io/project/vla-libero-bench/"
     
-  >Debugging OpenVLA on LIBERO — From 0% to 99% Success
+  >Debugging OpenVLA on LIBERO, From 0% to 99% Success
     </a>
               
             </li><li class="flex flex-col "><a
@@ -1177,7 +1177,7 @@
       sidebar-active-item bg-primary-100 font-semibold text-primary-800 dark:bg-primary-300 dark:text-primary-900"
     href="/saikiran_juttu.github.io/details/teaching-assistant/"
     
-  >Teaching Assistant — Robot Mechanics &amp; Control
+  >Teaching Assistant, Robot Mechanics &amp; Control
     </a>
   
     <ul class="hb-sidebar-mobile-toc"><li>
@@ -1238,7 +1238,7 @@
       text-gray-500 hover:bg-gray-100 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-primary-800 dark:hover:text-gray-50"
     href="/saikiran_juttu.github.io/details/brakes_testing_head/"
     
-  >Brakes &amp; Testing Head — BAJA SAE Off-Road Racing
+  >Brakes &amp; Testing Head, BAJA SAE Off-Road Racing
     </a>
               
             </li></ul>
@@ -1330,7 +1330,7 @@
 
       
 
-      <h1 class="mt-2 text-4xl font-bold tracking-tight text-slate-900 dark:text-slate-100">Teaching Assistant — Robot Mechanics &amp; Control</h1>
+      <h1 class="mt-2 text-4xl font-bold tracking-tight text-slate-900 dark:text-slate-100">Teaching Assistant, Robot Mechanics &amp; Control</h1>
 
       <div class="mt-4 mb-16">
       <div class="text-gray-500 dark:text-gray-300 text-sm flex items-center flex-wrap gap-y-2"><span class="mr-1">Sep 1, 2024</span>
@@ -1366,7 +1366,7 @@
       <div class="prose prose-slate lg:prose-xl dark:prose-invert">
         <h2 id="the-lab">The lab</h2>
 <p>Northeastern, Sep 2024 – Apr 2025. A MathWorks-funded, cost-optimised robotics
-curriculum built around the <strong>PincherX-100</strong> — a four-DOF arm with Dynamixel
+curriculum built around the <strong>PincherX-100</strong>, a four-DOF arm with Dynamixel
 servos, cheap enough to put a cell in front of every student group.</p>
 <p>
 
@@ -1398,14 +1398,14 @@ in simulation first, and the same student code moves to hardware unchanged.</p>
 <hr>
 <h2 id="analytical-ik">Analytical IK</h2>
 <p>Rather than hand students a numerical solver, the arm&rsquo;s kinematics are solved
-in closed form — the geometry is simple enough that it&rsquo;s tractable by hand,
+in closed form: the geometry is simple enough that it&rsquo;s tractable by hand,
 which is the point of the exercise.</p>
 <p>Strip the fixed wrist-to-end-effector transform off the target pose, then:</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-matlab" data-lang="matlab"><span class="line"><span class="cl"><span class="n">theta1</span> <span class="p">=</span> <span class="nb">atan2</span><span class="p">(</span><span class="n">y4</span><span class="p">,</span> <span class="n">x4</span><span class="p">);</span>                                  <span class="c">% waist, from the base projection</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="n">D</span> <span class="p">=</span> <span class="p">(</span><span class="n">r</span>^<span class="mi">2</span> <span class="o">+</span> <span class="n">z_eff</span>^<span class="mi">2</span> <span class="o">-</span> <span class="n">L2</span>^<span class="mi">2</span> <span class="o">-</span> <span class="n">L3</span>^<span class="mi">2</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="n">L2</span> <span class="o">*</span> <span class="n">L3</span><span class="p">);</span>       <span class="c">% law of cosines</span>
 </span></span><span class="line"><span class="cl"><span class="k">if</span> <span class="nb">abs</span><span class="p">(</span><span class="n">D</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">1</span>
-</span></span><span class="line"><span class="cl">    <span class="n">error</span><span class="p">(</span><span class="s">&#39;Target is out of reach — no IK solution.&#39;</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">    <span class="n">error</span><span class="p">(</span><span class="s">&#39;Target is out of reach, no IK solution.&#39;</span><span class="p">);</span>
 </span></span><span class="line"><span class="cl"><span class="k">end</span>
 </span></span><span class="line"><span class="cl"><span class="n">theta3</span> <span class="p">=</span> <span class="nb">atan2</span><span class="p">(</span><span class="nb">sqrt</span><span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">D</span>^<span class="mi">2</span><span class="p">),</span> <span class="n">D</span><span class="p">);</span>                        <span class="c">% elbow-up branch</span>
 </span></span><span class="line"><span class="cl">
@@ -1418,19 +1418,18 @@ which is the point of the exercise.</p>
 </span></span></code></pre></div><p>Link lengths <code>L2 = 0.1059</code>, <code>L3 = 0.1</code>, shoulder height <code>0.0931</code> m. Two things
 worth noting pedagogically: the <code>abs(D) &gt; 1</code> check means an unreachable target
 fails loudly with a message rather than returning a complex angle that silently
-becomes garbage downstream, and the elbow-up branch is selected explicitly —
-students have to decide which of the two solutions they want rather than
+becomes garbage downstream, and the elbow-up branch is selected explicitly. Students have to decide which of the two solutions they want rather than
 discovering the arm occasionally folds the other way.</p>
 <h2 id="the-safety-gate">The safety gate</h2>
 <p>This is the piece that makes remote hardware execution viable. Every commanded
 configuration goes through <code>set_joint_pos</code>, which refuses it on two grounds:</p>
 <ul>
-<li><strong>Joint limits</strong> — each of the four angles checked against the URDF&rsquo;s range.</li>
-<li><strong>Table collision</strong> — forward kinematics is run to <code>px100/ee_gripper_link</code> and
+<li><strong>Joint limits</strong>, each of the four angles checked against the URDF&rsquo;s range.</li>
+<li><strong>Table collision</strong>: forward kinematics is run to <code>px100/ee_gripper_link</code> and
 the resulting world-frame <em>z</em> is compared against a floor threshold.</li>
 </ul>
 <p>The second check is the important one. Joint limits alone don&rsquo;t protect
-anything — every individual joint can be in range while the arm as a whole is
+anything: every individual joint can be in range while the arm as a whole is
 below the table. Running FK on the commanded pose before sending it to the
 servos catches the combination, and it means a student&rsquo;s broken IK produces a
 refusal instead of a repair ticket.</p>
@@ -1464,7 +1463,7 @@ intrinsics measured for the cell:</p>
       </tr>
   </tbody>
 </table>
-<p>Markers are assigned by role — ID 0 is the base frame, ID 1 sits on the object
+<p>Markers are assigned by role: ID 0 is the base frame, ID 1 sits on the object
 to pick, IDs 2–5 are candidate drop locations. The base marker is what makes
 the whole thing work: detections arrive in camera coordinates, and composing
 through the base tag puts the target in the robot&rsquo;s frame without anyone
@@ -1474,8 +1473,8 @@ object without occluding it.</p>
 <p>Combined with the IK above, the cell reaches <strong>±2.5 mm</strong> end-effector precision.</p>
 <h2 id="motor-control">Motor control</h2>
 <p>Students also get underneath the position controller. <code>set_dynamixel_pid</code> writes
-straight to the Dynamixel control table — addresses 80, 82 and 84 for the D, I
-and P gains — and <code>pid_checking.m</code> is a step-response harness: command the waist
+straight to the Dynamixel control table: addresses 80, 82 and 84 for the D, I
+and P gains, and <code>pid_checking.m</code> is a step-response harness: command the waist
 joint from 0 to 1 rad, log actual position against time, change a gain, run it
 again.</p>
 <p>Reading an encoder trace that overshoots and oscillates, then watching it settle
@@ -1516,7 +1515,7 @@ control is similarly concrete: open and closed are literally encoder counts
   </tbody>
 </table>
 <p>Both drive the same <code>ikpincher100</code>, the same <code>set_joint_pos</code> safety gate, and
-the same URDF — <code>px100.urdf</code> with eight STL meshes, imported through
+the same URDF, <code>px100.urdf</code> with eight STL meshes, imported through
 <code>importrobot</code> for simulation and shipped alongside a Simscape model
 (<code>px100_simple.slx</code>) for the dynamics exercises. The simulation path adds
 approach waypoints above the pick and drop poses, so students meet the idea
@@ -1618,7 +1617,7 @@ eats the first hour of every lab session.</p>
   <a
     target="_blank" rel="noopener"
     class="m-1 rounded-md bg-neutral-300 p-1.5 text-neutral-700 hover:bg-primary-500 hover:text-neutral-300 dark:bg-neutral-700 dark:text-neutral-300 dark:hover:bg-primary-400 dark:hover:text-neutral-800"
-    href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fjuttu-s.github.io%2Fsaikiran_juttu.github.io%2Fdetails%2Fteaching-assistant%2F&amp;text=Teaching&#43;Assistant&#43;%E2%80%94&#43;Robot&#43;Mechanics&#43;%26&#43;Control"
+    href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fjuttu-s.github.io%2Fsaikiran_juttu.github.io%2Fdetails%2Fteaching-assistant%2F&amp;text=Teaching&#43;Assistant%2C&#43;Robot&#43;Mechanics&#43;%26&#43;Control"
     title="X"
     aria-label="X"
     id="share-link-x"
@@ -1636,7 +1635,7 @@ eats the first hour of every lab session.</p>
   <a
     target="_blank" rel="noopener"
     class="m-1 rounded-md bg-neutral-300 p-1.5 text-neutral-700 hover:bg-primary-500 hover:text-neutral-300 dark:bg-neutral-700 dark:text-neutral-300 dark:hover:bg-primary-400 dark:hover:text-neutral-800"
-    href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fjuttu-s.github.io%2Fsaikiran_juttu.github.io%2Fdetails%2Fteaching-assistant%2F&amp;t=Teaching&#43;Assistant&#43;%E2%80%94&#43;Robot&#43;Mechanics&#43;%26&#43;Control"
+    href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fjuttu-s.github.io%2Fsaikiran_juttu.github.io%2Fdetails%2Fteaching-assistant%2F&amp;t=Teaching&#43;Assistant%2C&#43;Robot&#43;Mechanics&#43;%26&#43;Control"
     title="Facebook"
     aria-label="Facebook"
     id="share-link-facebook"
@@ -1656,7 +1655,7 @@ eats the first hour of every lab session.</p>
   <a
     target="_blank" rel="noopener"
     class="m-1 rounded-md bg-neutral-300 p-1.5 text-neutral-700 hover:bg-primary-500 hover:text-neutral-300 dark:bg-neutral-700 dark:text-neutral-300 dark:hover:bg-primary-400 dark:hover:text-neutral-800"
-    href="mailto:?subject=Teaching%20Assistant%20%E2%80%94%20Robot%20Mechanics%20%26%20Control&amp;body=https%3A%2F%2Fjuttu-s.github.io%2Fsaikiran_juttu.github.io%2Fdetails%2Fteaching-assistant%2F"
+    href="mailto:?subject=Teaching%20Assistant%2C%20Robot%20Mechanics%20%26%20Control&amp;body=https%3A%2F%2Fjuttu-s.github.io%2Fsaikiran_juttu.github.io%2Fdetails%2Fteaching-assistant%2F"
     title="Email"
     aria-label="Email"
     id="share-link-email"
@@ -1674,7 +1673,7 @@ eats the first hour of every lab session.</p>
   <a
     target="_blank" rel="noopener"
     class="m-1 rounded-md bg-neutral-300 p-1.5 text-neutral-700 hover:bg-primary-500 hover:text-neutral-300 dark:bg-neutral-700 dark:text-neutral-300 dark:hover:bg-primary-400 dark:hover:text-neutral-800"
-    href="https://www.linkedin.com/shareArticle?url=https%3A%2F%2Fjuttu-s.github.io%2Fsaikiran_juttu.github.io%2Fdetails%2Fteaching-assistant%2F&amp;title=Teaching&#43;Assistant&#43;%E2%80%94&#43;Robot&#43;Mechanics&#43;%26&#43;Control"
+    href="https://www.linkedin.com/shareArticle?url=https%3A%2F%2Fjuttu-s.github.io%2Fsaikiran_juttu.github.io%2Fdetails%2Fteaching-assistant%2F&amp;title=Teaching&#43;Assistant%2C&#43;Robot&#43;Mechanics&#43;%26&#43;Control"
     title="LinkedIn"
     aria-label="LinkedIn"
     id="share-link-linkedin"
@@ -1692,7 +1691,7 @@ eats the first hour of every lab session.</p>
   <a
     target="_blank" rel="noopener"
     class="m-1 rounded-md bg-neutral-300 p-1.5 text-neutral-700 hover:bg-primary-500 hover:text-neutral-300 dark:bg-neutral-700 dark:text-neutral-300 dark:hover:bg-primary-400 dark:hover:text-neutral-800"
-    href="whatsapp://send?text=Teaching&#43;Assistant&#43;%E2%80%94&#43;Robot&#43;Mechanics&#43;%26&#43;Control%20https%3A%2F%2Fjuttu-s.github.io%2Fsaikiran_juttu.github.io%2Fdetails%2Fteaching-assistant%2F"
+    href="whatsapp://send?text=Teaching&#43;Assistant%2C&#43;Robot&#43;Mechanics&#43;%26&#43;Control%20https%3A%2F%2Fjuttu-s.github.io%2Fsaikiran_juttu.github.io%2Fdetails%2Fteaching-assistant%2F"
     title="WhatsApp"
     aria-label="WhatsApp"
     id="share-link-whatsapp"

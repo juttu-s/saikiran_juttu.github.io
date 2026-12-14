@@ -21,8 +21,8 @@ publishDate: '2026-03-01T00:00:00Z'
 publication_types: ['paper-conference']
 
 # Publication name and optional abbreviated publication name.
-publication: 'Submitted to *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*, 2026'
-publication_short: 'Submitted to *IROS 2026*'
+publication: 'Accepted at the *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*, 2026'
+publication_short: 'Accepted at *IROS 2026*'
 
 abstract: We present an energy-aware collaborative exploration framework for a UAV–UGV team operating in unknown environments, where the UAV's energy constraint is modeled as a maximum flight-time limit. The UAV executes a sequence of energy-bounded exploration tours, while the UGV simultaneously explores on the ground and serves as a mobile charging station. Rendezvous is enforced under a shared time budget so that the vehicles meet at the end of each tour before the UAV reaches its flight-time limit. We construct a sparsely coupled air–ground roadmap using a density-aware layered probabilistic roadmap (PRM) and formulate tour selection over the roadmap as coupled orienteering problems (OPs) to maximize information gain subject to the rendezvous constraint. The resulting tours are constructed over collision-validated roadmap edges. We validate our method through simulation studies, benchmark comparisons, and real-world experiments.
 
@@ -64,4 +64,4 @@ image:
 projects: []
 ---
 
-This work was submitted to **IEEE/RSJ IROS 2026**. It proposes a **density-aware layered PRM** and a **coupled orienteering formulation** for **energy-bounded UAV–UGV collaborative exploration** with rendezvous constraints, validated through both simulation benchmarks and real-world experiments.
+This work was accepted at **IEEE/RSJ IROS 2026**. It proposes a **density-aware layered PRM** and a **coupled orienteering formulation** for **energy-bounded UAV–UGV collaborative exploration** with rendezvous constraints, validated through both simulation benchmarks and real-world experiments.

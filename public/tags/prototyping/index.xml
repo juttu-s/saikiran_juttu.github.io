@@ -13,13 +13,13 @@
     </image>
     
     <item>
-      <title>Brakes &amp; Testing Head — BAJA SAE Off-Road Racing</title>
+      <title>Brakes &amp; Testing Head, BAJA SAE Off-Road Racing</title>
       <link>https://juttu-s.github.io/saikiran_juttu.github.io/details/brakes_testing_head/</link>
       <pubDate>Tue, 15 Jan 2019 00:00:00 +0000</pubDate>
       <guid>https://juttu-s.github.io/saikiran_juttu.github.io/details/brakes_testing_head/</guid>
       <description>&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;Role:&lt;/strong&gt; Brakes and Testing Head&lt;br&gt;
-&lt;strong&gt;Team:&lt;/strong&gt; Off-Road Racing Team — NIT Jalandhar&lt;br&gt;
+&lt;strong&gt;Team:&lt;/strong&gt; Off-Road Racing Team, NIT Jalandhar&lt;br&gt;
 &lt;strong&gt;Duration:&lt;/strong&gt; Jan 2017 – May 2019&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Led end-to-end development of high-performance ATV brake systems.&lt;/li&gt;
@@ -137,7 +137,7 @@
     &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/rear_rotor_thermal.jpg&#34; alt=&#34;Rear Rotor Thermal&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;br&gt;
-*Rear Rotor — Thermal Simulation *&lt;/p&gt;
+*Rear Rotor, Thermal Simulation *&lt;/p&gt;
 &lt;p&gt;
 
 
@@ -159,7 +159,7 @@
     &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/rear_rotor.jpg&#34; alt=&#34;Rear Rotor Stress&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;br&gt;
-*Rear Rotor — Static Structural FEA *&lt;/p&gt;
+*Rear Rotor, Static Structural FEA *&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;front-brake-rotor&#34;&gt;Front Brake Rotor&lt;/h3&gt;
 &lt;ul&gt;
@@ -187,7 +187,7 @@
     &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/front_rotor_thermal.jpg&#34; alt=&#34;Front Rotor Thermal&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;br&gt;
-&lt;em&gt;Front Rotor — Thermal Analysis&lt;/em&gt;&lt;/p&gt;
+&lt;em&gt;Front Rotor, Thermal Analysis&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;
 
 
@@ -209,7 +209,7 @@
     &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/Front_rotor.jpg&#34; alt=&#34;Front Rotor Stress&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;br&gt;
-&lt;em&gt;Front Rotor — Structural Stress Analysis&lt;/em&gt;&lt;/p&gt;
+&lt;em&gt;Front Rotor, Structural Stress Analysis&lt;/em&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;brake-pedal-design--validation&#34;&gt;Brake Pedal Design &amp;amp; Validation&lt;/h2&gt;
 &lt;ul&gt;
@@ -237,7 +237,7 @@
     &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/Brake_pedal_ansys.png&#34; alt=&#34;Brake Pedal ANSYS&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;br&gt;
-&lt;em&gt;Brake Pedal — Stress Zones&lt;/em&gt;&lt;/p&gt;
+&lt;em&gt;Brake Pedal, Stress Zones&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;
 
 
@@ -259,11 +259,11 @@
     &lt;div class=&#34;w-100&#34; &gt;&lt;img src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/uploads/pedal_mounting.png&#34; alt=&#34;Pedal Mounting&#34; loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 &lt;br&gt;
-&lt;em&gt;Custom Bracket — Pedal Mount Geometry&lt;/em&gt;&lt;/p&gt;
+&lt;em&gt;Custom Bracket: Pedal Mount Geometry&lt;/em&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;prototyping-fabrication--machining&#34;&gt;Prototyping, Fabrication &amp;amp; Machining&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;Designed parts for &lt;strong&gt;machinability and DFM&lt;/strong&gt; — ensured tolerances for &lt;strong&gt;hydraulic caliper&lt;/strong&gt; alignment.&lt;/li&gt;
+&lt;li&gt;Designed parts for &lt;strong&gt;machinability and DFM&lt;/strong&gt;, ensured tolerances for &lt;strong&gt;hydraulic caliper&lt;/strong&gt; alignment.&lt;/li&gt;
 &lt;li&gt;Utilized &lt;strong&gt;CNC&lt;/strong&gt;, &lt;strong&gt;lathe&lt;/strong&gt;, and conventional machining techniques for part manufacturing.&lt;/li&gt;
 &lt;li&gt;Fabricated and tested prototypes under simulated track conditions.&lt;/li&gt;
 &lt;li&gt;Assembled and field-tested brake components on the &lt;strong&gt;actual ATV chassis&lt;/strong&gt;.&lt;/li&gt;

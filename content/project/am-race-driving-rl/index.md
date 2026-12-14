@@ -87,7 +87,7 @@ Below is a side-by-side comparison of **TD3** (left) and **DDPG** (right) for bo
 
 ![TD3 vs DDPG Lap 1 & 2](TD3_DDPG.png)
 
-*Figure: Lap 1 and Lap 2 performance comparison — TD3 has tighter trajectories and better cornering speed than DDPG.*
+*Figure: Lap 1 and Lap 2 performance comparison. TD3 has tighter trajectories and better cornering speed than DDPG.*
 
 ---
 
@@ -102,7 +102,7 @@ Below is a side-by-side comparison of **TD3** (left) and **DDPG** (right) for bo
 
 ![SAC Lap 1 Intermediate Failures](SAC.png)
 
-*Figure: SAC Lap 1 — Left: high speed, low stability; Right: better track alignment, very low velocity.*
+*Figure: SAC Lap 1, Left: high speed, low stability; Right: better track alignment, very low velocity.*
 
 ---
 
@@ -124,4 +124,4 @@ Below is a side-by-side comparison of **TD3** (left) and **DDPG** (right) for bo
 
 ---
 
-This project demonstrates how **Action Mapping serves as a universal safety wrapper** that can be applied across different DRL algorithms. Our experiments showed that DDPG performs competitively against TD3 in constrained driving, while SAC struggled to converge due to reward instability — emphasizing the importance of choosing the right policy architecture for safety-critical RL tasks.
+This project demonstrates how **Action Mapping serves as a universal safety wrapper** that can be applied across different DRL algorithms. Our experiments showed that DDPG performs competitively against TD3 in constrained driving, while SAC struggled to converge due to reward instability, emphasizing the importance of choosing the right policy architecture for safety-critical RL tasks.

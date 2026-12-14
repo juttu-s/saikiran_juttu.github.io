@@ -10,7 +10,7 @@ sections:
   - block: collection
     content:
       title: Multi-Robot Planning
-      text: Energy-aware collaborative exploration for a heterogeneous UAV–UGV team — research with the Multi-Agent Robotics and Autonomy Lab at Northeastern.
+      text: Energy-aware collaborative exploration for a heterogeneous UAV–UGV team, research with the Multi-Agent Robotics and Autonomy Lab at Northeastern.
       count: 0
       filters:
         folders:
@@ -24,7 +24,7 @@ sections:
   - block: collection
     content:
       title: Robot Autonomy and Deployment
-      text: A full ROS stack on an AgileX Scout Mini — GPU perception, a speed-and-separation safety monitor, lidar-map navigation, and the containerised release pipeline that puts it on the robot.
+      text: 'A full ROS stack on an AgileX Scout Mini: GPU perception, a speed-and-separation safety monitor, lidar-map navigation, and the containerised release pipeline that puts it on the robot.'
       count: 0
       filters:
         folders:
@@ -38,7 +38,7 @@ sections:
   - block: collection
     content:
       title: SLAM & Visual-Inertial Odometry
-      text: Semantic and geometric SLAM, visual-inertial state estimation, and IMU/GNSS fusion — built in C++ and evaluated on benchmark and self-collected datasets.
+      text: Semantic and geometric SLAM, visual-inertial state estimation, and IMU/GNSS fusion, built in C++ and evaluated on benchmark and self-collected datasets.
       count: 0
       filters:
         folders:
@@ -52,7 +52,7 @@ sections:
   - block: collection
     content:
       title: 3D Reconstruction & Calibration
-      text: Structure from motion, pose-graph optimization with GTSAM, and camera calibration — the geometry underneath the SLAM work above.
+      text: Structure from motion, pose-graph optimization with GTSAM, and camera calibration, the geometry underneath the SLAM work above.
       count: 0
       filters:
         folders:

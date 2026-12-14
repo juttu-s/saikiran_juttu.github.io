@@ -41,7 +41,7 @@
   
     
   
-  <meta name="description" content="Deployed Kimera-VIO in a reproducible Docker environment, reproduced its EuRoC V1 benchmark, then ran it on a self-collected RealSense D455 indoor sequence — where starting the camera at rest turned out to matter more than any parameter." />
+  <meta name="description" content="Deployed Kimera-VIO in a reproducible Docker environment, reproduced its EuRoC V1 benchmark, then ran it on a self-collected RealSense D455 indoor sequence, where starting the camera at rest turned out to matter more than any parameter." />
 
   
   <link rel="alternate" hreflang="en-us" href="https://juttu-s.github.io/saikiran_juttu.github.io/project/kimera-vio/" />
@@ -185,7 +185,7 @@
   <meta property="og:site_name" content="Saikiran Juttu | Robotics Portfolio" />
   <meta property="og:url" content="https://juttu-s.github.io/saikiran_juttu.github.io/project/kimera-vio/" />
   <meta property="og:title" content="Kimera VIO on EuRoC and Custom Datasets | Saikiran Juttu | Robotics Portfolio" />
-  <meta property="og:description" content="Deployed Kimera-VIO in a reproducible Docker environment, reproduced its EuRoC V1 benchmark, then ran it on a self-collected RealSense D455 indoor sequence — where starting the camera at rest turned out to matter more than any parameter." /><meta property="og:image" content="https://juttu-s.github.io/saikiran_juttu.github.io/project/kimera-vio/featured.png" />
+  <meta property="og:description" content="Deployed Kimera-VIO in a reproducible Docker environment, reproduced its EuRoC V1 benchmark, then ran it on a self-collected RealSense D455 indoor sequence, where starting the camera at rest turned out to matter more than any parameter." /><meta property="og:image" content="https://juttu-s.github.io/saikiran_juttu.github.io/project/kimera-vio/featured.png" />
     <meta property="twitter:image" content="https://juttu-s.github.io/saikiran_juttu.github.io/project/kimera-vio/featured.png" /><meta property="og:locale" content="en-us" />
   
     
@@ -240,7 +240,7 @@
       "url": "https://juttu-s.github.io/saikiran_juttu.github.io/media/icon_hu17980401698969639728.png"
     }
   },
-  "description": "Deployed Kimera-VIO in a reproducible Docker environment, reproduced its EuRoC V1 benchmark, then ran it on a self-collected RealSense D455 indoor sequence — where starting the camera at rest turned out to matter more than any parameter."
+  "description": "Deployed Kimera-VIO in a reproducible Docker environment, reproduced its EuRoC V1 benchmark, then ran it on a self-collected RealSense D455 indoor sequence, where starting the camera at rest turned out to matter more than any parameter."
 }
 </script>
 
@@ -1069,7 +1069,7 @@
       text-gray-500 hover:bg-gray-100 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-primary-800 dark:hover:text-gray-50"
     href="/saikiran_juttu.github.io/project/scout-mini-autonomy/"
     
-  >Scout Mini — Perception, Safety and Navigation on Real Hardware
+  >Scout Mini: Perception, Safety and Navigation on Real Hardware
     </a>
               
             </li><li class="flex flex-col "><a
@@ -1077,7 +1077,7 @@
       text-gray-500 hover:bg-gray-100 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-primary-800 dark:hover:text-gray-50"
     href="/saikiran_juttu.github.io/project/vla-libero-bench/"
     
-  >Debugging OpenVLA on LIBERO — From 0% to 99% Success
+  >Debugging OpenVLA on LIBERO, From 0% to 99% Success
     </a>
               
             </li><li class="flex flex-col "><a
@@ -1260,7 +1260,7 @@
       text-gray-500 hover:bg-gray-100 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-primary-800 dark:hover:text-gray-50"
     href="/saikiran_juttu.github.io/details/teaching-assistant/"
     
-  >Teaching Assistant — Robot Mechanics &amp; Control
+  >Teaching Assistant, Robot Mechanics &amp; Control
     </a>
               
             </li><li class="flex flex-col "><a
@@ -1276,7 +1276,7 @@
       text-gray-500 hover:bg-gray-100 hover:text-gray-900 dark:text-gray-300 dark:hover:bg-primary-800 dark:hover:text-gray-50"
     href="/saikiran_juttu.github.io/details/brakes_testing_head/"
     
-  >Brakes &amp; Testing Head — BAJA SAE Off-Road Racing
+  >Brakes &amp; Testing Head, BAJA SAE Off-Road Racing
     </a>
               
             </li></ul>
@@ -1444,7 +1444,7 @@
       
 
       <div class="prose prose-slate lg:prose-xl dark:prose-invert">
-        <p>An evaluation and deployment project rather than an algorithms one. <a href="https://github.com/MIT-SPARK/Kimera-VIO" target="_blank" rel="noopener">Kimera-VIO</a> from MIT-SPARK was used as shipped; the work here was getting it running reproducibly, reproducing its published benchmark on EuRoC, and then pointing it at a sequence it had never seen — recorded on an Intel RealSense D455 in an ordinary office — to find out what breaks when you leave the benchmark behind.</p>
+        <p>An evaluation and deployment project rather than an algorithms one. <a href="https://github.com/MIT-SPARK/Kimera-VIO" target="_blank" rel="noopener">Kimera-VIO</a> from MIT-SPARK was used as shipped; the work here was getting it running reproducibly, reproducing its published benchmark on EuRoC, and then pointing it at a sequence it had never seen, recorded on an Intel RealSense D455 in an ordinary office, to find out what breaks when you leave the benchmark behind.</p>
 <hr>
 <h2 id="what-kimera-vio-is-doing">What Kimera-VIO is doing</h2>
 <p>Worth stating, because the interesting failure later only makes sense against it.</p>
@@ -1452,7 +1452,7 @@
 <p><strong>Back end.</strong> A factor graph over position, orientation and velocity, with IMU factors and visual reprojection factors as edges, optimised incrementally by <strong>iSAM2</strong> in GTSAM. Robust losses (Huber, Cauchy) absorb the outliers that survive the front end. Output is a pose trajectory, velocity estimates and a sparse landmark map.</p>
 <p><strong>Loop closure.</strong> Kimera-RPGO detects loops and runs robust pose-graph optimisation over them to produce a globally consistent trajectory.</p>
 <h2 id="reproducibility">Reproducibility</h2>
-<p>The deliverable that mattered most was a <strong>saved Docker image</strong> with Kimera-VIO, ROS and every dependency preinstalled — distributed as a tarball so the whole pipeline comes up in three commands:</p>
+<p>The deliverable that mattered most was a <strong>saved Docker image</strong> with Kimera-VIO, ROS and every dependency preinstalled, distributed as a tarball so the whole pipeline comes up in three commands:</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">docker load -i kimera-vio.tar
 </span></span><span class="line"><span class="cl">docker run -it kimera-vio
 </span></span><span class="line"><span class="cl">python3 visual.py data_pgo.csv     <span class="c1"># inside the container</span>
@@ -1460,7 +1460,7 @@
 <p>Stereo image pairs and IMU streams were synchronised and fed in through ROS.</p>
 <hr>
 <h2 id="euroc-benchmark">EuRoC benchmark</h2>
-<p>Run on the <strong>EuRoC MAV</strong> Vicon Room 1 sequences — <code>V1_01</code>, <code>V1_02</code> and <code>V1_03</code>, spanning easy, medium and difficult, with motion-capture ground truth. That&rsquo;s three of the dataset&rsquo;s eleven sequences; the Machine Hall and Vicon Room 2 sets weren&rsquo;t covered.</p>
+<p>Run on the <strong>EuRoC MAV</strong> Vicon Room 1 sequences: <code>V1_01</code>, <code>V1_02</code> and <code>V1_03</code>, spanning easy, medium and difficult, with motion-capture ground truth. That&rsquo;s three of the dataset&rsquo;s eleven sequences; the Machine Hall and Vicon Room 2 sets weren&rsquo;t covered.</p>
 <p>ATE RMSE in metres, reproducing the published comparison across VIO pipelines:</p>
 <table>
   <thead>
@@ -1500,7 +1500,7 @@
       </tr>
   </tbody>
 </table>
-<p>The pattern worth noting is the third row. Every other pipeline degrades on <code>V1_03</code> — the difficult sequence, with faster and more aggressive motion — while Kimera-VIO holds at 0.07 m. Aggressive motion is <em>good</em> for a visual-inertial system: it excites the IMU, which is what makes scale and gravity direction observable in the first place. Getting parameters into the range where that benchmark reproduces meant tuning IMU noise models, feature thresholds and optimiser tolerances. Throughput came out around <strong>25 FPS</strong>.</p>
+<p>The pattern worth noting is the third row. Every other pipeline degrades on <code>V1_03</code>, the difficult sequence, with faster and more aggressive motion, while Kimera-VIO holds at 0.07 m. Aggressive motion is <em>good</em> for a visual-inertial system: it excites the IMU, which is what makes scale and gravity direction observable in the first place. Getting parameters into the range where that benchmark reproduces meant tuning IMU noise models, feature thresholds and optimiser tolerances. Throughput came out around <strong>25 FPS</strong>.</p>
 <h2 id="custom-dataset">Custom dataset</h2>
 <p>Recorded with a <strong>RealSense D455</strong> in a room of desks, monitors and the usual office clutter, walking an approximately oval path back to the starting point.</p>
 <p>
@@ -1532,11 +1532,11 @@
   </div></figure>
 
 <em>Trajectory after pose-graph optimisation. The plot renders the path in the x–y plane, so vertical motion isn&rsquo;t shown.</em></p>
-<p>There is <strong>no ground truth</strong> for this sequence — no motion capture in an office — so everything here is qualitative. No ATE, no drift percentage, and any number attached to it would be invented. What it does show is loop closure working: the path returns to where it started rather than spiralling away.</p>
+<p>There is <strong>no ground truth</strong> for this sequence, no motion capture in an office, so everything here is qualitative. No ATE, no drift percentage, and any number attached to it would be invented. What it does show is loop closure working: the path returns to where it started rather than spiralling away.</p>
 <h3 id="starting-at-rest">Starting at rest</h3>
-<p>The most useful thing this sequence taught me was a failure at the very beginning of the recording, and it isn&rsquo;t a bug — it&rsquo;s a property of the problem.</p>
+<p>The most useful thing this sequence taught me was a failure at the very beginning of the recording, and it isn&rsquo;t a bug. It&rsquo;s a property of the problem.</p>
 <p>Visual-inertial odometry recovers metric scale and gravity direction from the accelerometer. But an accelerometer at rest measures only gravity, and there is no way to separate &ldquo;which way is down&rdquo; from &ldquo;how fast am I accelerating&rdquo; without motion to disambiguate them. Start recording with the camera stationary and the initialiser has no excitation to work with; it converges on a poor estimate, and that error is baked into every pose that follows.</p>
-<p>That&rsquo;s exactly what happened — visible drift accumulated from the start of the trajectory, and it persisted until loop closure corrected it. It also explains the EuRoC pattern above: the &ldquo;difficult&rdquo; sequence is easier for VIO in this one specific respect. The practical lesson is that a data-collection protocol matters as much as a config file: move the camera through a few seconds of varied motion <strong>before</strong> anything you care about, and the whole run improves.</p>
+<p>That&rsquo;s exactly what happened: visible drift accumulated from the start of the trajectory, and it persisted until loop closure corrected it. It also explains the EuRoC pattern above: the &ldquo;difficult&rdquo; sequence is easier for VIO in this one specific respect. The practical lesson is that a data-collection protocol matters as much as a config file: move the camera through a few seconds of varied motion <strong>before</strong> anything you care about, and the whole run improves.</p>
 <p>Elsewhere in the sequence, low-texture regions produced feature sparsity and minor drift, which pose-graph optimisation largely absorbed.</p>
 <h2 id="limits-and-next-steps">Limits and next steps</h2>
 <p>Kimera-VIO&rsquo;s weak points on this data were the ones its authors document: drift in low-texture regions, and sensitivity to outlier visual measurements. The obvious extensions, in order of how much they&rsquo;d change the picture:</p>

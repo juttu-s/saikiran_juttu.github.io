@@ -120,4 +120,4 @@ We first built and trained a simple CNN model using the MNIST dataset:
 
 ---
 
-This project deepened our understanding of CNN design, filter learning, transfer learning, and real-time deployment — showing the full lifecycle from dataset to deployment.
+This project deepened our understanding of CNN design, filter learning, transfer learning, and real-time deployment, showing the full lifecycle from dataset to deployment.

@@ -14,7 +14,7 @@ image:
 
 Multi-Agent Robotics and Autonomy Lab, Northeastern University.
 
-> Er, Juttu, Yazıcıoğlu — submitted to **IROS 2026**.
+> Er, Juttu, Yazıcıoğlu, accepted at **IROS 2026**.
 > [arXiv:2603.22507](https://arxiv.org/abs/2603.22507) ·
 > [code](https://github.com/juttu-s/uav-ugv-collaborative-exploration)
 
@@ -31,8 +31,8 @@ is attached to the release.*
 ## The problem
 
 A quadrotor has maybe fifteen minutes of flight time. That is the binding
-constraint on aerial exploration, and the usual fix — fly back to a fixed
-charging station — wastes an increasing fraction of each tour on transit as the
+constraint on aerial exploration, and the usual fix, fly back to a fixed
+charging station, wastes an increasing fraction of each tour on transit as the
 frontier moves away.
 
 So the ground robot becomes the charging station. The UAV flies a sequence of
@@ -48,7 +48,7 @@ UGV cannot climb. In the test arenas neither robot alone achieves full coverage.
 
 Exploration targets are sampled into a **density-aware layered PRM** spanning
 air and ground, and each pair of tours comes from solving **coupled orienteering
-problems** — maximise information gain subject to a shared rendezvous time
+problems**, maximise information gain subject to a shared rendezvous time
 budget.
 
 The coupling lives in one line. Candidate aerial targets are scored
@@ -65,8 +65,7 @@ hard gates sit on top: a candidate is rejected if its gain is ≤ 10, if it has 
 ground twin, if the vertical corridor between the aerial node and its twin is
 not collision-free, or if that twin is unreachable in the ground graph.
 
-The orienteering problems are solved with **GRASP with path relinking** —
-randomised greedy insertion by score-to-time ratio, 2-opt and swap-insert local
+The orienteering problems are solved with **GRASP with path relinking**: randomised greedy insertion by score-to-time ratio, 2-opt and swap-insert local
 search, then path relinking between elite solutions. Every move is validated
 against the roadmap, with infinite time-matrix entries for non-edges, so no tour
 can shortcut off a collision-checked edge.
@@ -75,14 +74,14 @@ can shortcut off a collision-checked edge.
 
 A 20 Hz state machine runs the mission: initial takeoff, a 360° scan to seed the
 map, then plan → execute → rendezvous → recharge until the planner latches
-completion at 97% coverage. Both tours execute **simultaneously** — the UAV gets
+completion at 97% coverage. Both tours execute **simultaneously**, the UAV gets
 its whole path at once, the UGV gets waypoints dispatched one at a time through
 `move_base`.
 
 Three details that only show up once it runs on hardware:
 
 **Landing alignment.** Each UGV waypoint is given a yaw pointing at the next one,
-for smooth navigation — except the last, which instead inherits the *UAV's* final
+for smooth navigation, except the last, which instead inherits the *UAV's* final
 orientation. That is what squares the landing platform up with the descending
 drone.
 
@@ -92,7 +91,7 @@ otherwise end a tour early, mid-descent.
 
 **Replanning has to be joint.** If the UAV replans around an obstacle during
 execution, the coordinator cancels the UGV's active goal and recomputes *both*
-tours. The tours are coupled through a shared rendezvous — replanning one in
+tours. The tours are coupled through a shared rendezvous, replanning one in
 isolation silently breaks the guarantee that the drone can reach the ground
 robot before its budget runs out.
 

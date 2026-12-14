@@ -1116,10 +1116,10 @@
         <span class="absolute flex items-center justify-center w-6 h-6 bg-primary-100 rounded-full -start-3 ring-8 ring-white dark:ring-gray-900 dark:bg-primary-900">
             <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 256 256" class="w-5 h-5 text-primary-800 dark:text-primary-300"><path d="M216,56H176V48a24,24,0,0,0-24-24H104A24,24,0,0,0,80,48v8H40A16,16,0,0,0,24,72V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V72A16,16,0,0,0,216,56ZM96,48a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8v8H96ZM216,72v41.61A184,184,0,0,1,128,136a184.07,184.07,0,0,1-88-22.38V72Zm0,128H40V131.64A200.19,200.19,0,0,0,128,152a200.25,200.25,0,0,0,88-20.37V200ZM104,112a8,8,0,0,1,8-8h32a8,8,0,0,1,0,16H112A8,8,0,0,1,104,112Z"></path></svg>
         </span>
-      <h3 class="flex items-center mb-1 text-lg font-semibold text-gray-900 dark:text-white text-wrap">Robotics Research Intern
+      <h3 class="flex items-center mb-1 text-lg font-semibold text-gray-900 dark:text-white text-wrap">Robotics Researcher
         
       </h3>
-      <span class="block mb-2 text-sm font-normal leading-none text-gray-500 dark:text-gray-300">Northeastern University — Mechanical &amp; Industrial Engineering</span>
+      <span class="block mb-2 text-sm font-normal leading-none text-gray-500 dark:text-gray-300">Northeastern University, Mechanical &amp; Industrial Engineering</span>
       <time class="block mb-3 text-sm font-normal leading-none text-gray-500 dark:text-gray-300">
         
           May 2026 –
@@ -1129,7 +1129,9 @@
         
       </time>
       <div class="mb-4 text-base font-normal text-gray-500 dark:text-gray-300 text-wrap prose prose-slate dark:prose-invert"><ul>
-<li>Developing perception, planning, and control algorithms for heterogeneous multi-robot exploration in C++ and Python, under Prof. Yasin Yazicioglu.</li>
+<li>Developing perception, planning and control for heterogeneous multi-robot exploration in C++ and Python, under Prof. Yasin Yazicioglu.</li>
+<li>Diagnosed a silent failure at the software-to-actuator boundary in a vision-language-action pipeline: validated the harness by reproducing a published baseline at 88.8%, then isolated four faults in how observations and commands were represented, reaching 51.6% over 250 benchmark episodes with no change to the model.</li>
+<li>Ported a research autonomy stack to ROS 2 and restructured task execution around behavior trees (BT.CPP) with explicit fault-recovery branches, so a failed subtask degrades to a defined fallback instead of stalling the run.</li>
 <li>Validating algorithms across simulation benchmarks and hardware experiments to close the sim-to-real gap on field platforms.</li>
 </ul>
 </div>
@@ -1155,9 +1157,10 @@
         
       </time>
       <div class="mb-4 text-base font-normal text-gray-500 dark:text-gray-300 text-wrap prose prose-slate dark:prose-invert"><ul>
-<li>Built and containerized motion control features (in-place rotation, reverse driving) using the Stanley controller in Docker; validated end-to-end in simulation and field deployments on an autonomous agricultural platform.</li>
-<li>Integrated a BMS over CAN bus and designed electrical systems for IPC auto-ignition and Wake-on-LAN on Jetson AGX, enabling automated power sequencing and reducing manual intervention in field deployments.</li>
-<li>Deployed and configured field hardware; performed servo and rail calibration for precision automation.</li>
+<li>Deployed and commissioned an autonomous agricultural vehicle at a customer site: site survey, assembly and bench testing, actuator and rail calibration, pre-deployment checks against defined acceptance criteria, and on-site handover with operator training.</li>
+<li>Built a supervisory mode-switching layer over the platform&rsquo;s trajectory controller to add in-place rotation and reverse driving for headland turns in narrow rows, containerized in Docker and validated in simulation before field tuning.</li>
+<li>Traced a fleet-wide calibration fault from recorded data rather than from the machine: the robot detected its targets but the actuators missed them by a constant lateral offset, which meant a translation error rather than a scale error. The calibration tool had no residual check, so every unit carried the same error; wrote the procedure that replaced it.</li>
+<li>Integrated a battery management system over CAN bus on ESP32-S3 + MCP2515 through four stacked faults, and designed the electrical system for IPC auto-ignition and Wake-on-LAN remote compute bring-up on Jetson AGX.</li>
 </ul>
 </div>
 
@@ -1182,10 +1185,10 @@
         
       </time>
       <div class="mb-4 text-base font-normal text-gray-500 dark:text-gray-300 text-wrap prose prose-slate dark:prose-invert"><ul>
-<li>Architected a heterogeneous UAV–AGV system in ROS 2/C++, implementing a centralized Finite State Machine (FSM) coordinator to synchronize autonomous exploration, precise docking, and failure-recovery triggers.</li>
-<li>Engineered a multithreaded Dynamic Exploration Planner that solves the Orienteering Problem using GRASP metaheuristics, improving path-planning efficiency by 40% while computing obstacle-aware costs via Dijkstra&rsquo;s algorithm.</li>
-<li>Implemented battery-aware planning logic that dynamically adjusts solver constraints based on real-time flight metrics, ensuring safe UAV return while maximizing information gain.</li>
-<li>Designed and tested custom FPV drone hardware, tuning flight controllers with ArduPilot/PX4 to improve performance in GPS-denied environments.</li>
+<li>Architected a heterogeneous UAV–AGV system in ROS 1 / C++, implementing a centralized finite state machine to coordinate autonomous exploration, precise docking and failure-recovery triggers. Second author on research accepted at IEEE/RSJ IROS 2026.</li>
+<li>Built a dynamic exploration planner that formulates next-goal selection as an Orienteering Problem solved with GRASP metaheuristics, computing obstacle-aware traversal costs via Dijkstra over the occupancy grid.</li>
+<li>Implemented battery-aware planning that adjusts solver constraints from live flight metrics, ensuring safe UAV return while maximizing information gain.</li>
+<li>Designed and tested custom FPV drone hardware and tuned ArduPilot/PX4 flight controllers; maintained a shared fleet of ground robots, UAVs and arms, and trained 6 incoming researchers.</li>
 <li><a href="/saikiran_juttu.github.io/details/grad-research-assistant">Click here for more details</a></li>
 </ul>
 </div>
@@ -1211,11 +1214,12 @@
         
       </time>
       <div class="mb-4 text-base font-normal text-gray-500 dark:text-gray-300 text-wrap prose prose-slate dark:prose-invert"><ul>
-<li>Engineered a robust autonomy stack for the Scout Mini Rover using ROS 2, achieving time-synchronized sensor fusion of 3D LiDAR and Intel RealSense RGB-D data on an NVIDIA Jetson Orin.</li>
-<li>Implemented and tuned state-of-the-art SLAM solutions (Fast-LIO, LIO-SAM, VIO) in C++, optimizing backend parameters to reduce translation drift by 35% in GPS-denied environments.</li>
-<li>Configured Nav2 behavior trees and costmaps running at 20 Hz to enable dynamic obstacle avoidance and autonomous waypoint navigation with a 95% success rate in cluttered environments.</li>
-<li>Developed waypoint navigation pipelines for UAVs using the OptiTrack motion capture system, achieving fully automated takeoff, trajectory execution, and precision landing with sub-centimeter accuracy.</li>
-<li>Built a Dockerized deployment pipeline to standardize build environments, reducing device setup time by 80% and ensuring reproducibility across development and field units.</li>
+<li>Engineered an autonomy stack for the Scout Mini rover in ROS 2 on an NVIDIA Jetson Orin, fusing 3D LiDAR and Intel RealSense RGB-D data with camera-IMU calibration in Kalibr and LiDAR-camera extrinsic calibration.</li>
+<li>Implemented and tuned LiDAR-inertial and visual-inertial SLAM (Fast-LIO, LIO-SAM, RTAB-Map, ORB-SLAM2) in C++, comparing backend parameterizations on recorded datasets.</li>
+<li>Configured Nav2 behavior trees and costmaps for dynamic obstacle avoidance and autonomous waypoint navigation in cluttered environments.</li>
+<li>Wrote sensor drivers from scratch over serial for RTK-GPS and a VectorNav IMU, characterized the IMU with Allan variance before trusting it, and validated an I2C driver on Zephyr RTOS with fault detection and safe-state transitions on a hardware-in-the-loop rig.</li>
+<li>Built a Dockerized deployment pipeline to standardize build environments and make the same configuration reproducible across development and field units.</li>
+<li>Developed waypoint navigation pipelines for UAVs using an OptiTrack motion capture system, achieving automated takeoff, trajectory execution and precision landing.</li>
 <li><a href="/saikiran_juttu.github.io/details/robotics-coop">Click here for more details</a></li>
 </ul>
 </div>
@@ -1241,9 +1245,9 @@
         
       </time>
       <div class="mb-4 text-base font-normal text-gray-500 dark:text-gray-300 text-wrap prose prose-slate dark:prose-invert"><ul>
-<li>Architected a remote Sim-to-Real workflow, creating a high-fidelity Simscape simulation that requires students to validate kinematic safety and control logic before unlocking remote execution on physical hardware.</li>
-<li>Engineered a modular perception-and-control stack for the PincherX-100, implementing a custom analytical Inverse Kinematics (IK) solver and ArUco-based extrinsic calibration to achieve ±2.5 mm precision.</li>
-<li>Established the standard laboratory framework for a MathWorks-funded, cost-optimized curriculum, deploying a structured software repository that empowered students to bridge theory with hands-on robot control.</li>
+<li>Architected a remote sim-to-real workflow: a Simscape model students must use to validate kinematic safety and control logic before their code unlocks execution on physical hardware.</li>
+<li>Engineered a modular perception-and-control stack for the PincherX-100 with a custom analytical inverse kinematics solver and ArUco-based extrinsic calibration, achieving ±2.5 mm placement precision.</li>
+<li>Established the standard laboratory framework for a MathWorks-funded, cost-optimized curriculum, deploying a structured software repository students worked from.</li>
 <li><a href="/saikiran_juttu.github.io/details/teaching-assistant">Click here for more details</a></li>
 </ul>
 </div>
@@ -1256,7 +1260,7 @@
         <span class="absolute flex items-center justify-center w-6 h-6 bg-primary-100 rounded-full -start-3 ring-8 ring-white dark:ring-gray-900 dark:bg-primary-900">
             <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 256 256" class="w-5 h-5 text-primary-800 dark:text-primary-300"><path d="M216,56H176V48a24,24,0,0,0-24-24H104A24,24,0,0,0,80,48v8H40A16,16,0,0,0,24,72V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V72A16,16,0,0,0,216,56ZM96,48a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8v8H96ZM216,72v41.61A184,184,0,0,1,128,136a184.07,184.07,0,0,1-88-22.38V72Zm0,128H40V131.64A200.19,200.19,0,0,0,128,152a200.25,200.25,0,0,0,88-20.37V200ZM104,112a8,8,0,0,1,8-8h32a8,8,0,0,1,0,16H112A8,8,0,0,1,104,112Z"></path></svg>
         </span>
-      <h3 class="flex items-center mb-1 text-lg font-semibold text-gray-900 dark:text-white text-wrap">Mechanical Engineer
+      <h3 class="flex items-center mb-1 text-lg font-semibold text-gray-900 dark:text-white text-wrap">Field Engineer
         
       </h3>
       <span class="block mb-2 text-sm font-normal leading-none text-gray-500 dark:text-gray-300">Technip Energies</span>
@@ -1269,10 +1273,10 @@
         
       </time>
       <div class="mb-4 text-base font-normal text-gray-500 dark:text-gray-300 text-wrap prose prose-slate dark:prose-invert"><ul>
-<li>Designed and optimized large-scale piping systems using Smart3D, Navisworks, SolidWorks, and CATIA, gaining expertise in CAD modeling, system integration, and safety-compliant mechanical design.</li>
-<li>Engineered a predictive Load Monitoring System using signal processing on sensor data to estimate equipment fatigue life and reduce unplanned downtime.</li>
-<li>Collaborated with clients, vendors, and cross-functional teams to manage on-site integration and digitize workflows, implementing version control to ensure timely delivery of engineering assets.</li>
-<li>Gained expertise in large-scale system engineering and validation through EPC projects, building a foundation for developing robust, safety-critical robotic systems.</li>
+<li>On-site technical contact for clients, vendors and third-party contractors on multi-year industrial installations; trained site crews and wrote the installation and inspection procedures they executed without engineering present.</li>
+<li>Designed and optimized large-scale piping systems in Smart3D, Navisworks, SolidWorks and CATIA, working to safety-compliant mechanical design standards.</li>
+<li>Engineered a predictive load monitoring system using signal processing on sensor data to estimate equipment fatigue life and reduce unplanned downtime.</li>
+<li>Raised schedule and technical risks early with proposed workarounds, and kept structured records so work could be handed over without restarting.</li>
 </ul>
 </div>
 

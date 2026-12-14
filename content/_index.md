@@ -34,7 +34,7 @@ sections:
   - block: collection
     content:
       title: Recent work
-      text: Autonomy stacks on real hardware — the safety layer, the planner and the perception that feeds them.
+      text: Autonomy stacks on real hardware, the safety layer, the planner and the perception that feeds them.
       count: 3
       filters:
         folders:
@@ -61,7 +61,7 @@ sections:
       text: |-
         <div class="text-center">
 
-        **Looking for robotics software roles.** Perception, state estimation, planning — anything that ends up on a robot.
+        **Looking for robotics engineer roles.** I like the work that ends up on a real robot rather than stopping at simulation.
 
         [Browse the projects](./projects/) · [Read the experience](./experience/) · [Email me](mailto:juttu.s@northeastern.edu)
 

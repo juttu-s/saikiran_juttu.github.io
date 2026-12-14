@@ -11,7 +11,7 @@ tags:
   - RealSense
 categories:
   - SLAM and Visual-Inertial Odometry
-summary: Deployed Kimera-VIO in a reproducible Docker environment, reproduced its EuRoC V1 benchmark, then ran it on a self-collected RealSense D455 indoor sequence — where starting the camera at rest turned out to matter more than any parameter.
+summary: Deployed Kimera-VIO in a reproducible Docker environment, reproduced its EuRoC V1 benchmark, then ran it on a self-collected RealSense D455 indoor sequence, where starting the camera at rest turned out to matter more than any parameter.
 featured: true
 url_code: 'https://github.com/juttu-s/kimera-vio-eval'
 image:
@@ -19,7 +19,7 @@ image:
   preview_only: true
 ---
 
-An evaluation and deployment project rather than an algorithms one. [Kimera-VIO](https://github.com/MIT-SPARK/Kimera-VIO) from MIT-SPARK was used as shipped; the work here was getting it running reproducibly, reproducing its published benchmark on EuRoC, and then pointing it at a sequence it had never seen — recorded on an Intel RealSense D455 in an ordinary office — to find out what breaks when you leave the benchmark behind.
+An evaluation and deployment project rather than an algorithms one. [Kimera-VIO](https://github.com/MIT-SPARK/Kimera-VIO) from MIT-SPARK was used as shipped; the work here was getting it running reproducibly, reproducing its published benchmark on EuRoC, and then pointing it at a sequence it had never seen, recorded on an Intel RealSense D455 in an ordinary office, to find out what breaks when you leave the benchmark behind.
 
 ---
 
@@ -35,7 +35,7 @@ Worth stating, because the interesting failure later only makes sense against it
 
 ## Reproducibility
 
-The deliverable that mattered most was a **saved Docker image** with Kimera-VIO, ROS and every dependency preinstalled — distributed as a tarball so the whole pipeline comes up in three commands:
+The deliverable that mattered most was a **saved Docker image** with Kimera-VIO, ROS and every dependency preinstalled, distributed as a tarball so the whole pipeline comes up in three commands:
 
 ```bash
 docker load -i kimera-vio.tar
@@ -51,7 +51,7 @@ Stereo image pairs and IMU streams were synchronised and fed in through ROS.
 
 ## EuRoC benchmark
 
-Run on the **EuRoC MAV** Vicon Room 1 sequences — `V1_01`, `V1_02` and `V1_03`, spanning easy, medium and difficult, with motion-capture ground truth. That's three of the dataset's eleven sequences; the Machine Hall and Vicon Room 2 sets weren't covered.
+Run on the **EuRoC MAV** Vicon Room 1 sequences: `V1_01`, `V1_02` and `V1_03`, spanning easy, medium and difficult, with motion-capture ground truth. That's three of the dataset's eleven sequences; the Machine Hall and Vicon Room 2 sets weren't covered.
 
 ATE RMSE in metres, reproducing the published comparison across VIO pipelines:
 
@@ -61,7 +61,7 @@ ATE RMSE in metres, reproducing the published comparison across VIO pipelines:
 | V1_02 | 0.20 | 0.20 | 0.10 | 0.11 | **0.08** |
 | V1_03 | 0.24 | 0.67 | 0.14 | 0.18 | **0.07** |
 
-The pattern worth noting is the third row. Every other pipeline degrades on `V1_03` — the difficult sequence, with faster and more aggressive motion — while Kimera-VIO holds at 0.07 m. Aggressive motion is *good* for a visual-inertial system: it excites the IMU, which is what makes scale and gravity direction observable in the first place. Getting parameters into the range where that benchmark reproduces meant tuning IMU noise models, feature thresholds and optimiser tolerances. Throughput came out around **25 FPS**.
+The pattern worth noting is the third row. Every other pipeline degrades on `V1_03`, the difficult sequence, with faster and more aggressive motion, while Kimera-VIO holds at 0.07 m. Aggressive motion is *good* for a visual-inertial system: it excites the IMU, which is what makes scale and gravity direction observable in the first place. Getting parameters into the range where that benchmark reproduces meant tuning IMU noise models, feature thresholds and optimiser tolerances. Throughput came out around **25 FPS**.
 
 ## Custom dataset
 
@@ -70,15 +70,15 @@ Recorded with a **RealSense D455** in a room of desks, monitors and the usual of
 ![The post-optimisation trajectory recovering the oval path walked during recording](trajectory.png)
 *Trajectory after pose-graph optimisation. The plot renders the path in the x–y plane, so vertical motion isn't shown.*
 
-There is **no ground truth** for this sequence — no motion capture in an office — so everything here is qualitative. No ATE, no drift percentage, and any number attached to it would be invented. What it does show is loop closure working: the path returns to where it started rather than spiralling away.
+There is **no ground truth** for this sequence, no motion capture in an office, so everything here is qualitative. No ATE, no drift percentage, and any number attached to it would be invented. What it does show is loop closure working: the path returns to where it started rather than spiralling away.
 
 ### Starting at rest
 
-The most useful thing this sequence taught me was a failure at the very beginning of the recording, and it isn't a bug — it's a property of the problem.
+The most useful thing this sequence taught me was a failure at the very beginning of the recording, and it isn't a bug. It's a property of the problem.
 
 Visual-inertial odometry recovers metric scale and gravity direction from the accelerometer. But an accelerometer at rest measures only gravity, and there is no way to separate "which way is down" from "how fast am I accelerating" without motion to disambiguate them. Start recording with the camera stationary and the initialiser has no excitation to work with; it converges on a poor estimate, and that error is baked into every pose that follows.
 
-That's exactly what happened — visible drift accumulated from the start of the trajectory, and it persisted until loop closure corrected it. It also explains the EuRoC pattern above: the "difficult" sequence is easier for VIO in this one specific respect. The practical lesson is that a data-collection protocol matters as much as a config file: move the camera through a few seconds of varied motion **before** anything you care about, and the whole run improves.
+That's exactly what happened: visible drift accumulated from the start of the trajectory, and it persisted until loop closure corrected it. It also explains the EuRoC pattern above: the "difficult" sequence is easier for VIO in this one specific respect. The practical lesson is that a data-collection protocol matters as much as a config file: move the camera through a few seconds of varied motion **before** anything you care about, and the whole run improves.
 
 Elsewhere in the sequence, low-texture regions produced feature sparsity and minor drift, which pose-graph optimisation largely absorbed.
 

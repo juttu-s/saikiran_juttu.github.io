@@ -690,7 +690,7 @@
 &lt;li&gt;🔗 &lt;a href=&#34;https://github.com/juttu-s/Pattern-Recognition-and-Computer-Vision/tree/main/Recognition%20using%20Deep%20Networks&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;GitHub Repository&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;hr&gt;
-&lt;p&gt;This project deepened our understanding of CNN design, filter learning, transfer learning, and real-time deployment — showing the full lifecycle from dataset to deployment.&lt;/p&gt;
+&lt;p&gt;This project deepened our understanding of CNN design, filter learning, transfer learning, and real-time deployment, showing the full lifecycle from dataset to deployment.&lt;/p&gt;
 </description>
     </item>
     
@@ -699,7 +699,7 @@
       <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/object-recognition/</link>
       <pubDate>Sat, 30 Mar 2024 00:00:00 +0000</pubDate>
       <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/object-recognition/</guid>
-      <description>&lt;p&gt;Recognise objects on a tabletop from a live webcam, using classical computer vision and nothing else — no learned features, no pretrained backbone. Camera overhead, dark objects on a white surface, everything computed per frame in C++.&lt;/p&gt;
+      <description>&lt;p&gt;Recognise objects on a tabletop from a live webcam, using classical computer vision and nothing else, no learned features, no pretrained backbone. Camera overhead, dark objects on a white surface, everything computed per frame in C++.&lt;/p&gt;
 &lt;p&gt;The constraint that made this interesting: most of the pipeline had to be written from scratch. Two of the first four stages were required to be; three ended up that way. The only OpenCV algorithm doing real work is connected-component labelling.&lt;/p&gt;
 &lt;p&gt;
 
@@ -733,10 +733,10 @@
 &lt;hr&gt;
 &lt;h2 id=&#34;pipeline&#34;&gt;Pipeline&lt;/h2&gt;
 &lt;h3 id=&#34;thresholding-without-otsu&#34;&gt;Thresholding, without Otsu&lt;/h3&gt;
-&lt;p&gt;Rather than call a threshold function, the threshold is found by &lt;strong&gt;2-means clustering on sampled pixel values&lt;/strong&gt;. Sample the frame, converge two centroids — one settles on the dark object population, one on the light background — and put the threshold at their midpoint.&lt;/p&gt;
+&lt;p&gt;Rather than call a threshold function, the threshold is found by &lt;strong&gt;2-means clustering on sampled pixel values&lt;/strong&gt;. Sample the frame, converge two centroids, one settles on the dark object population, one on the light background, and put the threshold at their midpoint.&lt;/p&gt;
 &lt;p&gt;The appeal is that it&amp;rsquo;s &lt;em&gt;adaptive by construction&lt;/em&gt;. As the lighting shifts, both centroids move and the threshold tracks them, without a hand-tuned constant anywhere. It&amp;rsquo;s a genuinely better fit for a live feed than a fixed cut, and it&amp;rsquo;s about fifteen lines of code.&lt;/p&gt;
 &lt;h3 id=&#34;morphological-cleanup&#34;&gt;Morphological cleanup&lt;/h3&gt;
-&lt;p&gt;The thresholded feed had holes in it — printed text and specular highlights on dark objects read as background. So: &lt;strong&gt;dilation first to close the gaps, then erosion to remove the speckle&lt;/strong&gt; the dilation amplified. Written by hand rather than called, and the ordering was driven by looking at the actual defect rather than reaching for a default.&lt;/p&gt;
+&lt;p&gt;The thresholded feed had holes in it, printed text and specular highlights on dark objects read as background. So: &lt;strong&gt;dilation first to close the gaps, then erosion to remove the speckle&lt;/strong&gt; the dilation amplified. Written by hand rather than called, and the ordering was driven by looking at the actual defect rather than reaching for a default.&lt;/p&gt;
 &lt;h3 id=&#34;segmentation&#34;&gt;Segmentation&lt;/h3&gt;
 &lt;p&gt;&lt;code&gt;cv::connectedComponentsWithStats&lt;/code&gt; labels the regions; components below a size threshold are dropped as noise. Survivors get distinct colours for display.&lt;/p&gt;
 &lt;h3 id=&#34;features-from-moments-up&#34;&gt;Features, from moments up&lt;/h3&gt;
@@ -755,7 +755,7 @@
       &lt;/tr&gt;
       &lt;tr&gt;
           &lt;td&gt;θ&lt;/td&gt;
-          &lt;td&gt;Angle of the axis of least central moment — the object&amp;rsquo;s orientation&lt;/td&gt;
+          &lt;td&gt;Angle of the axis of least central moment, the object&amp;rsquo;s orientation&lt;/td&gt;
       &lt;/tr&gt;
       &lt;tr&gt;
           &lt;td&gt;Percent filled&lt;/td&gt;
@@ -767,12 +767,12 @@
       &lt;/tr&gt;
   &lt;/tbody&gt;
 &lt;/table&gt;
-&lt;p&gt;Stored to CSV alongside a label typed at capture time, which makes the training set inspectable — you can open it and see why the classifier does what it does.&lt;/p&gt;
+&lt;p&gt;Stored to CSV alongside a label typed at capture time, which makes the training set inspectable. You can open it and see why the classifier does what it does.&lt;/p&gt;
 &lt;h2 id=&#34;classification&#34;&gt;Classification&lt;/h2&gt;
 &lt;p&gt;Two classifiers over the same features:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Nearest neighbour&lt;/strong&gt; on cumulative scaled Euclidean distance — closest labelled example wins.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;k-NN with k = 4&lt;/strong&gt; — take the four nearest, majority vote.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Nearest neighbour&lt;/strong&gt; on cumulative scaled Euclidean distance, closest labelled example wins.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;k-NN with k = 4&lt;/strong&gt;, take the four nearest, majority vote.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;The k-NN version is the more robust of the two, and the reason is visible in the failure mode of the first. Nearest neighbour commits to a single best match, so when two classes differ only marginally in feature space, one noisy frame is enough to flip the decision. Requiring agreement among four neighbours means a single outlier can&amp;rsquo;t carry the vote.&lt;/p&gt;
 &lt;hr&gt;
@@ -789,7 +789,7 @@
   &lt;tbody&gt;
       &lt;tr&gt;
           &lt;td&gt;Percent filled&lt;/td&gt;
-          &lt;td&gt;0.34 (bracelet — a hollow loop) → 0.97 (phone — a filled rectangle)&lt;/td&gt;
+          &lt;td&gt;0.34 (bracelet, a hollow loop) → 0.97 (phone, a filled rectangle)&lt;/td&gt;
       &lt;/tr&gt;
       &lt;tr&gt;
           &lt;td&gt;Bounding box ratio&lt;/td&gt;
@@ -797,10 +797,10 @@
       &lt;/tr&gt;
   &lt;/tbody&gt;
 &lt;/table&gt;
-&lt;p&gt;Those two numbers do most of the discriminating, and they&amp;rsquo;re both scale- and rotation-invariant, which is the whole reason for computing orientation first and measuring the box &lt;em&gt;after&lt;/em&gt; aligning to it. Deliberately including several elongated objects — pen at 8.88, watch strap at 5.31, spoon at 3.99 — was what stress-tested it; anything can separate a pen from a phone, but separating a pen from a watch strap needs the percent-filled term to pull its weight.&lt;/p&gt;
+&lt;p&gt;Those two numbers do most of the discriminating, and they&amp;rsquo;re both scale- and rotation-invariant, which is the whole reason for computing orientation first and measuring the box &lt;em&gt;after&lt;/em&gt; aligning to it. Deliberately including several elongated objects, pen at 8.88, watch strap at 5.31, spoon at 3.99, was what stress-tested it; anything can separate a pen from a phone, but separating a pen from a watch strap needs the percent-filled term to pull its weight.&lt;/p&gt;
 &lt;p&gt;An extension pushed it to &lt;strong&gt;multiple objects simultaneously&lt;/strong&gt;, segmenting and classifying every region in the frame rather than assuming one object at a time.&lt;/p&gt;
 &lt;h2 id=&#34;honest-limitations&#34;&gt;Honest limitations&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;The feature vector includes absolute centroid position.&lt;/strong&gt; Centroid x and y range from 165 to 484 px across the dataset, and feeding those into a scaled-Euclidean distance means &lt;em&gt;where the object sits in frame&lt;/em&gt; contributes to the class decision — in a system whose stated goal is translation invariance. The three shape descriptors are the invariant ones and are doing the real work; the centroid terms are a liability I&amp;rsquo;d drop.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The feature vector includes absolute centroid position.&lt;/strong&gt; Centroid x and y range from 165 to 484 px across the dataset, and feeding those into a scaled-Euclidean distance means &lt;em&gt;where the object sits in frame&lt;/em&gt; contributes to the class decision, in a system whose stated goal is translation invariance. The three shape descriptors are the invariant ones and are doing the real work; the centroid terms are a liability I&amp;rsquo;d drop.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Lighting drives everything.&lt;/strong&gt; The 2-means threshold adapts, but it can only adapt to a bimodal scene. Introduce a shadow gradient across the white surface, or a mid-grey object, and the two-cluster assumption stops holding.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;No timing was measured.&lt;/strong&gt; The system runs interactively on a live feed, but there&amp;rsquo;s no frame-rate figure behind that, so I won&amp;rsquo;t claim one.&lt;/p&gt;
 &lt;h2 id=&#34;stack&#34;&gt;Stack&lt;/h2&gt;
@@ -813,29 +813,29 @@
       <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/quadrotor-control/</link>
       <pubDate>Tue, 05 Dec 2023 00:00:00 +0000</pubDate>
       <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/quadrotor-control/</guid>
-      <description>&lt;p&gt;Three optimal-control formulations on the same quadrotor plant, compared on the same test, in MATLAB and Simulink. The interesting part turned out not to be which controller settles fastest — it was reading the control-effort axes afterwards and realising what the fastest one was spending to get there.&lt;/p&gt;
+      <description>&lt;p&gt;Three optimal-control formulations on the same quadrotor plant, compared on the same test, in MATLAB and Simulink. The interesting part turned out not to be which controller settles fastest. It was reading the control-effort axes afterwards and realising what the fastest one was spending to get there.&lt;/p&gt;
 &lt;p&gt;Coursework for &lt;strong&gt;ME5659: Control Systems Engineering&lt;/strong&gt; at Northeastern.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;plant&#34;&gt;Plant&lt;/h2&gt;
 &lt;p&gt;A 6-DOF rigid body from the Newton–Euler equations, following &lt;a href=&#34;https://www.diva-portal.org/smash/get/diva2:860649/FULLTEXT01.pdf&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Sabatino (2015)&lt;/a&gt;:&lt;/p&gt;
-$$m(\omega_B \wedge v_B + \dot{v}_B) = f_B, \qquad I\dot{\omega}_B + \omega_B \wedge (I\omega_B) = m_B$$&lt;p&gt;Four rotors give four control inputs — one collective thrust and three body torques:&lt;/p&gt;
+$$m(\omega_B \wedge v_B + \dot{v}_B) = f_B, \qquad I\dot{\omega}_B + \omega_B \wedge (I\omega_B) = m_B$$&lt;p&gt;Four rotors give four control inputs, one collective thrust and three body torques:&lt;/p&gt;
 $$u = [f_t \quad \tau_x \quad \tau_y \quad \tau_z]^\mathsf{T}, \qquad \tau_x = bl(\Omega_3^2 - \Omega_1^2)$$&lt;p&gt;Simulation constants: &lt;strong&gt;m = 0.2 kg&lt;/strong&gt;, &lt;strong&gt;Ix = Iy = 0.1&lt;/strong&gt;, &lt;strong&gt;Iz = 0.15 kg·m²&lt;/strong&gt;, sample time &lt;strong&gt;0.01 s&lt;/strong&gt;. Inertia is treated as diagonal, which assumes the body frame&amp;rsquo;s origin and axes coincide with the barycentre and principal axes.&lt;/p&gt;
 &lt;h3 id=&#34;linearisation&#34;&gt;Linearisation&lt;/h3&gt;
 &lt;p&gt;Three stacked simplifications get from the nonlinear model to something &lt;code&gt;lqr()&lt;/code&gt; will accept:&lt;/p&gt;
 &lt;ol&gt;
-&lt;li&gt;&lt;strong&gt;Euler rates identified with body rates&lt;/strong&gt; — $[\dot\phi \; \dot\theta \; \dot\psi]^\mathsf{T} = [p \; q \; r]^\mathsf{T}$, valid for small angles.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Small oscillations&lt;/strong&gt; — sines replaced by their arguments, cosines by unity.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Hover equilibrium&lt;/strong&gt; — $\bar{u} = [mg \; 0 \; 0 \; 0]^\mathsf{T}$, the thrust that exactly cancels weight.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Euler rates identified with body rates&lt;/strong&gt;, $[\dot\phi \; \dot\theta \; \dot\psi]^\mathsf{T} = [p \; q \; r]^\mathsf{T}$, valid for small angles.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Small oscillations&lt;/strong&gt;, sines replaced by their arguments, cosines by unity.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Hover equilibrium&lt;/strong&gt;, $\bar{u} = [mg \; 0 \; 0 \; 0]^\mathsf{T}$, the thrust that exactly cancels weight.&lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;What comes out is fully decoupled: three double-integrator chains on attitude, three on position, with gravity coupling pitch into $\dot{u}$ and roll into $\dot{v}$. Twelve states, four inputs, and with $C = I_{12}$ (all states assumed measurable) both the controllability and observability matrices come back full rank 12.&lt;/p&gt;
-&lt;p&gt;The honest caveat on all of this: validity is bounded by the small-angle assumption and never quantified. A wind-disturbance matrix $D \in \mathbb{R}^{12 \times 6}$ is derived from the rotor and body-force channels — and then never exercised, since every simulation runs with &lt;code&gt;D = zeros&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;The honest caveat on all of this: validity is bounded by the small-angle assumption and never quantified. A wind-disturbance matrix $D \in \mathbb{R}^{12 \times 6}$ is derived from the rotor and body-force channels, and then never exercised, since every simulation runs with &lt;code&gt;D = zeros&lt;/code&gt;.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;controllers&#34;&gt;Controllers&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;LQR&lt;/strong&gt; — state feedback minimising $\int (x^\mathsf{T}Qx + u^\mathsf{T}Ru)\,dt$. Weights were left at $Q = I_{12}$, $R = I_4$; no weight tuning was performed, so all three controllers share the same underlying gain.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;LQR-PI&lt;/strong&gt; — PI action in the forward path, LQR state feedback around it, with an explicit injection point for unmodelled dynamics between the PI output and the plant. Integral action is what kills the steady-state error LQR leaves behind. Final hand-tune: &lt;code&gt;Kp = [500, 2, 200, 1]&lt;/code&gt;, &lt;code&gt;Ki = [1, 1, 1, 1]&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;LQG&lt;/strong&gt; — LQR plus a Kalman estimator, for the case where states are inferred rather than measured. Process noise covariance $10^{-3}$ on the six rate/velocity states, measurement noise $10^{-4}$.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;LQR&lt;/strong&gt;, state feedback minimising $\int (x^\mathsf{T}Qx + u^\mathsf{T}Ru)\,dt$. Weights were left at $Q = I_{12}$, $R = I_4$; no weight tuning was performed, so all three controllers share the same underlying gain.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;LQR-PI&lt;/strong&gt;, PI action in the forward path, LQR state feedback around it, with an explicit injection point for unmodelled dynamics between the PI output and the plant. Integral action is what kills the steady-state error LQR leaves behind. Final hand-tune: &lt;code&gt;Kp = [500, 2, 200, 1]&lt;/code&gt;, &lt;code&gt;Ki = [1, 1, 1, 1]&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;LQG&lt;/strong&gt;, LQR plus a Kalman estimator, for the case where states are inferred rather than measured. Process noise covariance $10^{-3}$ on the six rate/velocity states, measurement noise $10^{-4}$.&lt;/p&gt;
 &lt;h2 id=&#34;test&#34;&gt;Test&lt;/h2&gt;
-&lt;p&gt;Not a step response — a &lt;strong&gt;regulation-to-origin decay&lt;/strong&gt;. The quadrotor starts displaced at (x, y, z) = &lt;strong&gt;(5.5, 6, 7.5) m&lt;/strong&gt; with zero attitude and zero rates, reference at the origin, and each controller drives it home.&lt;/p&gt;
+&lt;p&gt;Not a step response, a &lt;strong&gt;regulation-to-origin decay&lt;/strong&gt;. The quadrotor starts displaced at (x, y, z) = &lt;strong&gt;(5.5, 6, 7.5) m&lt;/strong&gt; with zero attitude and zero rates, reference at the origin, and each controller drives it home.&lt;/p&gt;
 &lt;p&gt;The study&amp;rsquo;s summary comparison:&lt;/p&gt;
 &lt;table&gt;
   &lt;thead&gt;
@@ -868,9 +868,9 @@ $$u = [f_t \quad \tau_x \quad \tau_y \quad \tau_z]^\mathsf{T}, \qquad \tau_x = b
   &lt;/tbody&gt;
 &lt;/table&gt;
 &lt;h3 id=&#34;re-deriving-it&#34;&gt;Re-deriving it&lt;/h3&gt;
-&lt;p&gt;Rebuilding the plant from the constants above and re-solving the LQR reproduces the original run exactly where it can be checked. Both the controllability and observability matrices come back rank 12; the open-loop eigenvalues are all zero — marginally stable, six pure integrator pairs, which is what you expect from a decoupled double-integrator model and worth noting because it means the plant is &lt;em&gt;not&lt;/em&gt; asymptotically stable before feedback. Closing the loop puts every eigenvalue at Re ≤ −1.0. And the initial control effort comes out at&lt;/p&gt;
-$$u(0) = [-7.5,\; -6.0,\; 5.5,\; 0]$$&lt;p&gt;matching the report&amp;rsquo;s printed console output digit for digit — good evidence the model, weights and initial condition are transcribed correctly.&lt;/p&gt;
-&lt;p&gt;What doesn&amp;rsquo;t reproduce is the table. With $Q = I_{12}$, $R = I_4$ and that initial condition, the position channels decay &lt;strong&gt;monotonically with no overshoot at all&lt;/strong&gt;, settling to 2% in about &lt;strong&gt;4.4 s&lt;/strong&gt; — not 12% overshoot in 2.5 s. The response plots in the report agree with the re-derivation rather than with its own summary table: all three position traces are smooth monotone decays reaching zero around 4–5 s.&lt;/p&gt;
+&lt;p&gt;Rebuilding the plant from the constants above and re-solving the LQR reproduces the original run exactly where it can be checked. Both the controllability and observability matrices come back rank 12; the open-loop eigenvalues are all zero, marginally stable, six pure integrator pairs, which is what you expect from a decoupled double-integrator model and worth noting because it means the plant is &lt;em&gt;not&lt;/em&gt; asymptotically stable before feedback. Closing the loop puts every eigenvalue at Re ≤ −1.0. And the initial control effort comes out at&lt;/p&gt;
+$$u(0) = [-7.5,\; -6.0,\; 5.5,\; 0]$$&lt;p&gt;matching the report&amp;rsquo;s printed console output digit for digit, good evidence the model, weights and initial condition are transcribed correctly.&lt;/p&gt;
+&lt;p&gt;What doesn&amp;rsquo;t reproduce is the table. With $Q = I_{12}$, $R = I_4$ and that initial condition, the position channels decay &lt;strong&gt;monotonically with no overshoot at all&lt;/strong&gt;, settling to 2% in about &lt;strong&gt;4.4 s&lt;/strong&gt;, not 12% overshoot in 2.5 s. The response plots in the report agree with the re-derivation rather than with its own summary table: all three position traces are smooth monotone decays reaching zero around 4–5 s.&lt;/p&gt;
 &lt;p&gt;So I&amp;rsquo;d treat the overshoot and settling-time figures as unreliable, and the ordinal sensitivity ranking as qualitative judgement rather than measurement. What follows below is the part that &lt;em&gt;is&lt;/em&gt; visible in the data.&lt;/p&gt;
 &lt;p&gt;
 
@@ -900,7 +900,7 @@ $$u(0) = [-7.5,\; -6.0,\; 5.5,\; 0]$$&lt;p&gt;matching the report&amp;rsquo;s pr
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 
-&lt;em&gt;LQR-PI. Positions decay cleanly — but look at the vertical axes in the right two columns.&lt;/em&gt;&lt;/p&gt;
+&lt;em&gt;LQR-PI. Positions decay cleanly, but look at the vertical axes in the right two columns.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;
 
 
@@ -932,7 +932,7 @@ $$u(0) = [-7.5,\; -6.0,\; 5.5,\; 0]$$&lt;p&gt;matching the report&amp;rsquo;s pr
 &lt;em&gt;LQR, same test, same panel layout. Same position traces, wildly different actuator numbers.&lt;/em&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;what-the-settling-time-cost&#34;&gt;What the settling time cost&lt;/h2&gt;
-&lt;p&gt;Put those two figures side by side and the position columns are nearly indistinguishable — both controllers bring x, y and z to zero inside about five seconds with no visible overshoot. The difference is entirely in the actuator channels:&lt;/p&gt;
+&lt;p&gt;Put those two figures side by side and the position columns are nearly indistinguishable: both controllers bring x, y and z to zero inside about five seconds with no visible overshoot. The difference is entirely in the actuator channels:&lt;/p&gt;
 &lt;table&gt;
   &lt;thead&gt;
       &lt;tr&gt;
@@ -959,10 +959,10 @@ $$u(0) = [-7.5,\; -6.0,\; 5.5,\; 0]$$&lt;p&gt;matching the report&amp;rsquo;s pr
       &lt;/tr&gt;
   &lt;/tbody&gt;
 &lt;/table&gt;
-&lt;p&gt;LQR-PI pays roughly &lt;strong&gt;500×&lt;/strong&gt; the peak thrust perturbation for a position response that is visually indistinguishable. That is a direct consequence of &lt;code&gt;Kp = [500, 2, 200, 1]&lt;/code&gt; — the aggressive entries sit on exactly the thrust and pitch-torque channels where the blow-up appears. And unlike the settling times, this one is unambiguous: it&amp;rsquo;s printed on the axes of the report&amp;rsquo;s own figures.&lt;/p&gt;
+&lt;p&gt;LQR-PI pays roughly &lt;strong&gt;500×&lt;/strong&gt; the peak thrust perturbation for a position response that is visually indistinguishable. That is a direct consequence of &lt;code&gt;Kp = [500, 2, 200, 1]&lt;/code&gt;, the aggressive entries sit on exactly the thrust and pitch-torque channels where the blow-up appears. And unlike the settling times, this one is unambiguous: it&amp;rsquo;s printed on the axes of the report&amp;rsquo;s own figures.&lt;/p&gt;
 &lt;p&gt;On a real airframe those commands are far outside what any rotor can deliver, so the controller would saturate immediately and whatever settling-time advantage it has on paper would evaporate.&lt;/p&gt;
-&lt;p&gt;This is the part of the exercise that actually taught me something: a settling-time comparison with unbounded actuators isn&amp;rsquo;t a comparison of controllers, it&amp;rsquo;s a comparison of how hard each one is willing to push. Judge on overshoot and settling time alone and LQR-PI looks like a free improvement — plot the control effort and it obviously isn&amp;rsquo;t. Actuator limits belong &lt;em&gt;in&lt;/em&gt; the problem formulation, which is the argument for constrained optimal control rather than a discovery you make afterwards in the plots.&lt;/p&gt;
-&lt;p&gt;Two further limits worth stating plainly. &lt;strong&gt;Yaw was never exercised&lt;/strong&gt; — the yaw moment sits on a $\times 10^{-15}$ axis in both runs, i.e. numerically zero, because initial yaw is zero and the linearised yaw channel is fully decoupled. And the &lt;strong&gt;LQG run had noise switched off&lt;/strong&gt; (&lt;code&gt;NL = 0&lt;/code&gt;), so that row shows the estimator in the loop but does not demonstrate the noise rejection that is the entire reason to prefer LQG. This is a simulation-only study; there was no hardware.&lt;/p&gt;
+&lt;p&gt;This is the part of the exercise that actually taught me something: a settling-time comparison with unbounded actuators isn&amp;rsquo;t a comparison of controllers, it&amp;rsquo;s a comparison of how hard each one is willing to push. Judge on overshoot and settling time alone and LQR-PI looks like a free improvement, plot the control effort and it obviously isn&amp;rsquo;t. Actuator limits belong &lt;em&gt;in&lt;/em&gt; the problem formulation, which is the argument for constrained optimal control rather than a discovery you make afterwards in the plots.&lt;/p&gt;
+&lt;p&gt;Two further limits worth stating plainly. &lt;strong&gt;Yaw was never exercised&lt;/strong&gt;: the yaw moment sits on a $\times 10^{-15}$ axis in both runs, i.e. numerically zero, because initial yaw is zero and the linearised yaw channel is fully decoupled. And the &lt;strong&gt;LQG run had noise switched off&lt;/strong&gt; (&lt;code&gt;NL = 0&lt;/code&gt;), so that row shows the estimator in the loop but does not demonstrate the noise rejection that is the entire reason to prefer LQG. This is a simulation-only study; there was no hardware.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;the-test-couldnt-show-what-lqr-pi-is-for&#34;&gt;The test couldn&amp;rsquo;t show what LQR-PI is for&lt;/h2&gt;
 &lt;p&gt;Rebuilding the three loops to check the numbers turned up something the study missed
@@ -970,14 +970,14 @@ entirely, and it&amp;rsquo;s the most useful thing I took away from the project.
 &lt;p&gt;On this test, &lt;strong&gt;plain LQR already drives the state to zero.&lt;/strong&gt; Final position error comes out
 around 10⁻⁴ m, which is numerical integration error, not a control deficiency. There is no
 steady-state error, no persistent disturbance, no model mismatch. So integral action has
-nothing to remove — and adding it can only contribute phase lag. Re-running with proper
+nothing to remove, and adding it can only contribute phase lag. Re-running with proper
 integral action confirms exactly that: settling gets &lt;em&gt;worse&lt;/em&gt; (5.9 s against LQR&amp;rsquo;s 4.4 s) and
 overshoot appears where there was none.&lt;/p&gt;
-&lt;p&gt;Which means the standard justification for LQR-PI — that it eliminates steady-state error — is
+&lt;p&gt;Which means the standard justification for LQR-PI. That it eliminates steady-state error, is
 true, but &lt;strong&gt;the test cannot demonstrate it.&lt;/strong&gt; A regulation-to-origin decay on an undisturbed
 linear model is precisely the case where PI has no work to do.&lt;/p&gt;
-&lt;p&gt;The fix is to disturb it. Adding a constant wind force of 0.3 N and 0.2 N — using the
-disturbance matrix the report derives and then never exercises — separates them immediately:&lt;/p&gt;
+&lt;p&gt;The fix is to disturb it. Adding a constant wind force of 0.3 N and 0.2 N, using the
+disturbance matrix the report derives and then never exercises, separates them immediately:&lt;/p&gt;
 &lt;table&gt;
   &lt;thead&gt;
       &lt;tr&gt;
@@ -997,10 +997,10 @@ disturbance matrix the report derives and then never exercises — separates the
   &lt;/tbody&gt;
 &lt;/table&gt;
 &lt;p&gt;That&amp;rsquo;s the comparison the study should have run. It costs one extra term in the simulation, it
-uses a matrix already derived on page 13, and it turns &amp;ldquo;LQR-PI settles 0.7 s faster&amp;rdquo; — a claim
-that doesn&amp;rsquo;t survive re-derivation — into a difference that is unambiguous and large.&lt;/p&gt;
+uses a matrix already derived on page 13, and it turns &amp;ldquo;LQR-PI settles 0.7 s faster&amp;rdquo;, a claim
+that doesn&amp;rsquo;t survive re-derivation, into a difference that is unambiguous and large.&lt;/p&gt;
 &lt;h2 id=&#34;what-id-do-differently&#34;&gt;What I&amp;rsquo;d do differently&lt;/h2&gt;
-&lt;p&gt;Drop the linearisation. The plant is meaningfully nonlinear away from hover, and the natural next step is &lt;strong&gt;nonlinear model-predictive control&lt;/strong&gt; on the full model — which also gets you actuator constraints in the formulation rather than discovered afterwards in the plots, and lets you track a planned trajectory through a set of waypoints instead of regulating to a single point. Tuning $Q$ and $R$ rather than leaving them at identity would be the cheaper first improvement.&lt;/p&gt;
+&lt;p&gt;Drop the linearisation. The plant is meaningfully nonlinear away from hover, and the natural next step is &lt;strong&gt;nonlinear model-predictive control&lt;/strong&gt; on the full model, which also gets you actuator constraints in the formulation rather than discovered afterwards in the plots, and lets you track a planned trajectory through a set of waypoints instead of regulating to a single point. Tuning $Q$ and $R$ rather than leaving them at identity would be the cheaper first improvement.&lt;/p&gt;
 &lt;h2 id=&#34;stack&#34;&gt;Stack&lt;/h2&gt;
 &lt;p&gt;MATLAB (&lt;code&gt;ss&lt;/code&gt;, &lt;code&gt;ctrb&lt;/code&gt;, &lt;code&gt;obsv&lt;/code&gt;, &lt;code&gt;lqr&lt;/code&gt;), Simulink, three models for the three controllers.&lt;/p&gt;
 </description>

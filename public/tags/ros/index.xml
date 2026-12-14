@@ -13,11 +13,11 @@
     </image>
     
     <item>
-      <title>Scout Mini — Perception, Safety and Navigation on Real Hardware</title>
+      <title>Scout Mini: Perception, Safety and Navigation on Real Hardware</title>
       <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/</link>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
       <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/</guid>
-      <description>&lt;p&gt;A complete autonomy stack running on an &lt;strong&gt;AgileX Scout Mini&lt;/strong&gt; with a &lt;strong&gt;Jetson AGX Orin&lt;/strong&gt;, a &lt;strong&gt;RealSense D455&lt;/strong&gt; and a &lt;strong&gt;Livox MID360&lt;/strong&gt; — perception, a safety monitor, lidar-map navigation, a SLAM comparison harness, and the Docker and CI machinery that gets a tested release onto the robot.&lt;/p&gt;
+      <description>&lt;p&gt;A complete autonomy stack running on an &lt;strong&gt;AgileX Scout Mini&lt;/strong&gt; with a &lt;strong&gt;Jetson AGX Orin&lt;/strong&gt;, a &lt;strong&gt;RealSense D455&lt;/strong&gt; and a &lt;strong&gt;Livox MID360&lt;/strong&gt;: perception, a safety monitor, lidar-map navigation, a SLAM comparison harness, and the Docker and CI machinery that gets a tested release onto the robot.&lt;/p&gt;
 &lt;p&gt;The part I care most about is the safety layer, because it is the one component where being wrong has a physical consequence. Everything else in the stack is arranged around the constraint that &lt;strong&gt;one node owns &lt;code&gt;/cmd_vel&lt;/code&gt; and nothing else is allowed to write to it&lt;/strong&gt;.&lt;/p&gt;
 &lt;p&gt;
 
@@ -38,10 +38,10 @@
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;The Scout Mini in the lab: Livox MID360 on the mast, RealSense D455 facing forward, Jetson AGX Orin on the deck&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/scout-mini-autonomy/featured_hu12757144491290792516.webp 400w,
-               /saikiran_juttu.github.io/project/scout-mini-autonomy/featured_hu12221592373139877704.webp 760w,
-               /saikiran_juttu.github.io/project/scout-mini-autonomy/featured_hu6746114885164847095.webp 1200w&#34;
-               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/featured_hu12757144491290792516.webp&#34;
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/featured_hu2659625003080805334.webp 400w,
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/featured_hu10946299352438267685.webp 760w,
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/featured_hu11941282559091651796.webp 1200w&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/featured_hu2659625003080805334.webp&#34;
                width=&#34;760&#34;
                height=&#34;428&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
@@ -78,7 +78,7 @@
 &lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;the-safety-monitor&#34;&gt;The safety monitor&lt;/h2&gt;
-&lt;p&gt;&lt;code&gt;scout_safety&lt;/code&gt; sits between every command source and the wheels. It publishes &lt;code&gt;/cmd_vel&lt;/code&gt; at a fixed 20 Hz and emits zeros whenever nothing is allowed to move. Command inputs are prioritised — &lt;code&gt;/teleop/cmd_vel&lt;/code&gt; at 10 beats &lt;code&gt;/nav/cmd_vel&lt;/code&gt; at 5, so a human always overrides autonomy — and an input has to be newer than 0.5 s to count at all.&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;scout_safety&lt;/code&gt; sits between every command source and the wheels. It publishes &lt;code&gt;/cmd_vel&lt;/code&gt; at a fixed 20 Hz and emits zeros whenever nothing is allowed to move. Command inputs are prioritised: &lt;code&gt;/teleop/cmd_vel&lt;/code&gt; at 10 beats &lt;code&gt;/nav/cmd_vel&lt;/code&gt; at 5, so a human always overrides autonomy, and an input has to be newer than 0.5 s to count at all.&lt;/p&gt;
 &lt;p&gt;People come from the detector as 3-D positions, get transformed into &lt;code&gt;base_link&lt;/code&gt;, and drive a state:&lt;/p&gt;
 &lt;table&gt;
   &lt;thead&gt;
@@ -135,16 +135,16 @@
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
     &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Live safety output: the monitor shows SAFETY SLOW holding at a person 1.73 m ahead, capping speed at 0.39 m/s, with per-object distances on the detections&#34; srcset=&#34;
-               /saikiran_juttu.github.io/project/scout-mini-autonomy/safety-live_hu2716896231282242632.webp 400w,
-               /saikiran_juttu.github.io/project/scout-mini-autonomy/safety-live_hu18040879440484782277.webp 760w,
-               /saikiran_juttu.github.io/project/scout-mini-autonomy/safety-live_hu10315170855354586697.webp 1200w&#34;
-               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/safety-live_hu2716896231282242632.webp&#34;
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/safety-live_hu17280756567823036786.webp 400w,
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/safety-live_hu14992915480814014104.webp 760w,
+               /saikiran_juttu.github.io/project/scout-mini-autonomy/safety-live_hu3536027636934700486.webp 1200w&#34;
+               src=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/project/scout-mini-autonomy/safety-live_hu17280756567823036786.webp&#34;
                width=&#34;760&#34;
                height=&#34;462&#34;
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 
-&lt;em&gt;The monitor is the live annotated feed. The banner is the safety node&amp;rsquo;s own state — SLOW, holding for a person 1.73 m ahead, forward speed capped at 0.39 m/s — and the right-hand screen is the per-cycle telemetry it publishes.&lt;/em&gt;&lt;/p&gt;
+&lt;em&gt;The monitor is the live annotated feed. The banner is the safety node&amp;rsquo;s own state, SLOW, holding for a person 1.73 m ahead, forward speed capped at 0.39 m/s, and the right-hand screen is the per-cycle telemetry it publishes.&lt;/em&gt;&lt;/p&gt;
 &lt;h3 id=&#34;the-stop-distance-is-a-function-of-speed&#34;&gt;The stop distance is a function of speed&lt;/h3&gt;
 $$d_{stop} = d_0 + v \cdot t_{reaction} + \frac{v^2}{2a_{decel}}$$&lt;p&gt;At 0.5 m/s with the shipped defaults that is 0.8 + 0.15 + 0.125 = &lt;strong&gt;1.08 m&lt;/strong&gt;. Braking distance is not a constant, and treating it as one is how you get a robot that is safe at 0.2 m/s and not at 0.5.&lt;/p&gt;
 &lt;p&gt;
@@ -180,7 +180,7 @@ $$d_{stop} = d_0 + v \cdot t_{reaction} + \frac{v^2}{2a_{decel}}$$&lt;p&gt;At 0.
 &lt;h3 id=&#34;hysteresis-because-the-first-live-test-flickered&#34;&gt;Hysteresis, because the first live test flickered&lt;/h3&gt;
 &lt;p&gt;The node applies the most restrictive result of the last 0.5 s, for SLOW as well as STOP. This exists because the first time it ran on the robot, a person standing at the corridor edge made it toggle OK ↔ SLOW &lt;strong&gt;every 50–100 ms&lt;/strong&gt;. A detector that drops one box for one frame shouldn&amp;rsquo;t produce a speed step.&lt;/p&gt;
 &lt;h3 id=&#34;anything-that-bypasses-it&#34;&gt;Anything that bypasses it&lt;/h3&gt;
-&lt;p&gt;The layer is only as good as its monopoly on &lt;code&gt;/cmd_vel&lt;/code&gt;, and plenty of ROS software publishes there by default — &lt;code&gt;teleop_twist_keyboard&lt;/code&gt; does. So the node queries the master every 2 s and logs an ERROR naming any other publisher, exposing it as &lt;code&gt;bypass&lt;/code&gt; in its state topic. Confirming that &lt;code&gt;scout_base_node&lt;/code&gt; was the &lt;em&gt;only&lt;/em&gt; subscriber and nothing else was publishing was a documented bring-up step, not an assumption.&lt;/p&gt;
+&lt;p&gt;The layer is only as good as its monopoly on &lt;code&gt;/cmd_vel&lt;/code&gt;, and plenty of ROS software publishes there by default: &lt;code&gt;teleop_twist_keyboard&lt;/code&gt; does. So the node queries the master every 2 s and logs an ERROR naming any other publisher, exposing it as &lt;code&gt;bypass&lt;/code&gt; in its state topic. Confirming that &lt;code&gt;scout_base_node&lt;/code&gt; was the &lt;em&gt;only&lt;/em&gt; subscriber and nothing else was publishing was a documented bring-up step, not an assumption.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;This is not a certified safety function.&lt;/strong&gt; It is perception-based monitoring in Python, the hardware e-stop stays within reach, and the limitations section below is not boilerplate.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;perception&#34;&gt;Perception&lt;/h2&gt;
@@ -214,7 +214,7 @@ $$d_{stop} = d_0 + v \cdot t_{reaction} + \frac{v^2}{2a_{decel}}$$&lt;p&gt;At 0.
 &lt;/table&gt;
 &lt;p&gt;The DeepStream path runs &lt;code&gt;appsrc → nvvideoconvert → nvstreammux → nvinfer (YOLO11s FP16) → nvtracker&lt;/code&gt;. Depth registration, 3-D positions, re-ID and every published topic are the same code either way, so the backend is a swap rather than a fork.&lt;/p&gt;
 &lt;h3 id=&#34;not-using-the-drivers-aligned-depth&#34;&gt;Not using the driver&amp;rsquo;s aligned depth&lt;/h3&gt;
-&lt;p&gt;&lt;code&gt;realsense-ros&lt;/code&gt; here links the apt &lt;code&gt;librealsense2&lt;/code&gt; 2.50 from &lt;code&gt;/opt/ros/noetic&lt;/code&gt;, which is CPU-only. Its alignment drops aligned depth to &lt;strong&gt;~5 Hz&lt;/strong&gt; and delivers colour in bursts at ~200 ms latency — unusable for a safety loop. Running the camera with &lt;code&gt;align_depth:=false&lt;/code&gt; keeps colour and depth at a steady 30 Hz, and the detector reprojects raw depth into the colour image on the GPU instead, matching the driver&amp;rsquo;s own aligned output to &lt;strong&gt;~5 mm median&lt;/strong&gt;. That registered depth is then republished for the navigation costmaps, so it gets computed once and used twice.&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;realsense-ros&lt;/code&gt; here links the apt &lt;code&gt;librealsense2&lt;/code&gt; 2.50 from &lt;code&gt;/opt/ros/noetic&lt;/code&gt;, which is CPU-only. Its alignment drops aligned depth to &lt;strong&gt;~5 Hz&lt;/strong&gt; and delivers colour in bursts at ~200 ms latency, unusable for a safety loop. Running the camera with &lt;code&gt;align_depth:=false&lt;/code&gt; keeps colour and depth at a steady 30 Hz, and the detector reprojects raw depth into the colour image on the GPU instead, matching the driver&amp;rsquo;s own aligned output to &lt;strong&gt;~5 mm median&lt;/strong&gt;. That registered depth is then republished for the navigation costmaps, so it gets computed once and used twice.&lt;/p&gt;
 &lt;h3 id=&#34;re-identification&#34;&gt;Re-identification&lt;/h3&gt;
 &lt;p&gt;ByteTrack matches on predicted position alone, so turning the camera away and back gave a person a brand-new id. New tracks now appear as &lt;code&gt;#?&lt;/code&gt; while a TensorRT appearance embedding is compared against people who have gone out of view; a cosine match ≥ 0.6 restores the old id, and people are remembered for 300 s. The tracker is class-gated so a person&amp;rsquo;s track cannot jump onto a chair.&lt;/p&gt;
 &lt;hr&gt;
@@ -238,7 +238,7 @@ $$d_{stop} = d_0 + v \cdot t_{reaction} + \frac{v^2}{2a_{decel}}$$&lt;p&gt;At 0.
       &lt;/tr&gt;
       &lt;tr&gt;
           &lt;td&gt;lethal cells on the robot itself&lt;/td&gt;
-          &lt;td&gt;the Livox driver emits (0,0,0) for no-return beams — &lt;strong&gt;~18% of a scan&lt;/strong&gt;&lt;/td&gt;
+          &lt;td&gt;the Livox driver emits (0,0,0) for no-return beams, &lt;strong&gt;~18% of a scan&lt;/strong&gt;&lt;/td&gt;
           &lt;td&gt;&lt;code&gt;CropBox&lt;/code&gt; drops ±0.4 m around the lidar&lt;/td&gt;
       &lt;/tr&gt;
       &lt;tr&gt;
@@ -253,31 +253,31 @@ $$d_{stop} = d_0 + v \cdot t_{reaction} + \frac{v^2}{2a_{decel}}$$&lt;p&gt;At 0.
       &lt;/tr&gt;
   &lt;/tbody&gt;
 &lt;/table&gt;
-&lt;p&gt;A separate frame bug is worth naming because it was silent: until late October, &lt;code&gt;base_link&lt;/code&gt; &lt;em&gt;was&lt;/em&gt; the lidar rather than the Scout&amp;rsquo;s turning centre. Every turn in place swung the robot&amp;rsquo;s origin around a 0.18 m circle and the footprint sat 0.18 m too far forward — a geometry error that produces plausible-looking behaviour right up until it clips something.&lt;/p&gt;
+&lt;p&gt;A separate frame bug is worth naming because it was silent: until late October, &lt;code&gt;base_link&lt;/code&gt; &lt;em&gt;was&lt;/em&gt; the lidar rather than the Scout&amp;rsquo;s turning centre. Every turn in place swung the robot&amp;rsquo;s origin around a 0.18 m circle and the footprint sat 0.18 m too far forward, a geometry error that produces plausible-looking behaviour right up until it clips something.&lt;/p&gt;
 &lt;h3 id=&#34;the-map-you-record-is-not-the-map-you-want&#34;&gt;The map you record is not the map you want&lt;/h3&gt;
-&lt;p&gt;DLIO&amp;rsquo;s saved map is sparse because its keyframes are voxelised at 25 cm for odometry. Re-placing every full-resolution scan at DLIO&amp;rsquo;s pose and merging at 5 cm turned &lt;strong&gt;5,891 scans / 107 M points into 1.67 M voxels&lt;/strong&gt;, against DLIO&amp;rsquo;s own 57 k — the grid went from 1,541 occupied cells to 44,438, which is the difference between dotted lines and actual walls.&lt;/p&gt;
+&lt;p&gt;DLIO&amp;rsquo;s saved map is sparse because its keyframes are voxelised at 25 cm for odometry. Re-placing every full-resolution scan at DLIO&amp;rsquo;s pose and merging at 5 cm turned &lt;strong&gt;5,891 scans / 107 M points into 1.67 M voxels&lt;/strong&gt;, against DLIO&amp;rsquo;s own 57 k, the grid went from 1,541 occupied cells to 44,438, which is the difference between dotted lines and actual walls.&lt;/p&gt;
 &lt;p&gt;Then the floor test found the obvious-in-hindsight problem: the people walking behind the robot during mapping had been &lt;strong&gt;stamped into the map as walls, occupying 51% of the driven path&lt;/strong&gt;. Ignoring returns closer than 1.2 m and clearing the swept volume along the trajectory took that to 0%.&lt;/p&gt;
 &lt;h3 id=&#34;first-successful-goal&#34;&gt;First successful goal&lt;/h3&gt;
 &lt;p&gt;After fixing localisation initialisation, ghost obstacles in the global costmap, and a recovery spin running at twice the intended rate: &lt;strong&gt;79.8 s, 8.4 m driven, 0.14 m final position error, zero transform errors&lt;/strong&gt;, inliers ≥ 0.997.&lt;/p&gt;
-&lt;p&gt;It is not graceful yet — average speed 0.12 m/s with 19 turn-direction reversals over the drive. DWA tuning is the open item.&lt;/p&gt;
+&lt;p&gt;It is not graceful yet, average speed 0.12 m/s with 19 turn-direction reversals over the drive. DWA tuning is the open item.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;shipping-it&#34;&gt;Shipping it&lt;/h2&gt;
 &lt;p&gt;Four containers split by &lt;strong&gt;failure domain&lt;/strong&gt; rather than one per process: &lt;code&gt;master&lt;/code&gt; never restarts because ROS 1 nodes don&amp;rsquo;t re-register with a new master, while &lt;code&gt;safety&lt;/code&gt;, &lt;code&gt;perception&lt;/code&gt; and &lt;code&gt;base&lt;/code&gt; restart on failure independently.&lt;/p&gt;
-&lt;p&gt;CI runs on every push: ruff and shellcheck, a &lt;code&gt;catkin_make&lt;/code&gt; of all four packages in &lt;code&gt;ros:noetic&lt;/code&gt;, unit tests, and — the useful part — &lt;strong&gt;each of the 15 safety scenarios as its own job&lt;/strong&gt; against a freshly started node with the shipped config. A failing scenario on master opens an issue listing every failed assertion with its measured value against its threshold, and attaches the bag and logs. The scenario that matters most: kill the detector mid-run and every &lt;code&gt;/cmd_vel&lt;/code&gt; must be exactly zero within the staleness budget of 0.39 s — &lt;strong&gt;measured 0.31–0.32 s&lt;/strong&gt;.&lt;/p&gt;
-&lt;p&gt;Tagged releases build arm64 images to GHCR. &lt;code&gt;deploy.sh&lt;/code&gt; then pulls them onto the robot and gates the rollout — it verifies the images are arm64 and carry the tag&amp;rsquo;s commit, &lt;strong&gt;refuses to deploy unless the robot is idle&lt;/strong&gt;, runs the safety scenarios on the Orin itself, restarts the stack, smoke-tests it, and rolls back on failure. Perception is never built in CI because it needs CUDA and TensorRT on JetPack, so a deploy keeps whichever perception image is already running.&lt;/p&gt;
+&lt;p&gt;CI runs on every push: ruff and shellcheck, a &lt;code&gt;catkin_make&lt;/code&gt; of all four packages in &lt;code&gt;ros:noetic&lt;/code&gt;, unit tests, and, the useful part, &lt;strong&gt;each of the 15 safety scenarios as its own job&lt;/strong&gt; against a freshly started node with the shipped config. A failing scenario on master opens an issue listing every failed assertion with its measured value against its threshold, and attaches the bag and logs. The scenario that matters most: kill the detector mid-run and every &lt;code&gt;/cmd_vel&lt;/code&gt; must be exactly zero within the staleness budget of 0.39 s, &lt;strong&gt;measured 0.31–0.32 s&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Tagged releases build arm64 images to GHCR. &lt;code&gt;deploy.sh&lt;/code&gt; then pulls them onto the robot and gates the rollout. It verifies the images are arm64 and carry the tag&amp;rsquo;s commit, &lt;strong&gt;refuses to deploy unless the robot is idle&lt;/strong&gt;, runs the safety scenarios on the Orin itself, restarts the stack, smoke-tests it, and rolls back on failure. Perception is never built in CI because it needs CUDA and TensorRT on JetPack, so a deploy keeps whichever perception image is already running.&lt;/p&gt;
 &lt;p&gt;Nothing requiring the robot, the sensors or the GPU is tested in CI, and the README says so rather than implying coverage it doesn&amp;rsquo;t have.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;slam-comparison&#34;&gt;SLAM comparison&lt;/h2&gt;
-&lt;p&gt;&lt;code&gt;slam_eval&lt;/code&gt; replays one recorded session through &lt;strong&gt;DLIO, FAST-LIO, LIO-SAM and RTAB-Map&lt;/strong&gt; and scores them with &lt;code&gt;evo&lt;/code&gt;. The fiddly part is not running them, it is making the comparison fair: each method wants a different input format and stamps its output differently. FAST-LIO stamps the &lt;em&gt;end&lt;/em&gt; of a scan where DLIO stamps the header, so the harness carries a per-method &lt;code&gt;stamp_offset&lt;/code&gt;; the MID360 IMU reports acceleration in &lt;strong&gt;g&lt;/strong&gt; rather than m/s², which LIO-SAM needs converted; and each method&amp;rsquo;s body frame sits at a different offset from the lidar, so trajectories have to be moved into a common frame before any number means anything.&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;slam_eval&lt;/code&gt; replays one recorded session through &lt;strong&gt;DLIO, FAST-LIO, LIO-SAM and RTAB-Map&lt;/strong&gt; and scores them with &lt;code&gt;evo&lt;/code&gt;. The fiddly part is not running them but making the comparison fair: each method wants a different input format and stamps its output differently. FAST-LIO stamps the &lt;em&gt;end&lt;/em&gt; of a scan where DLIO stamps the header, so the harness carries a per-method &lt;code&gt;stamp_offset&lt;/code&gt;; the MID360 IMU reports acceleration in &lt;strong&gt;g&lt;/strong&gt; rather than m/s², which LIO-SAM needs converted; and each method&amp;rsquo;s body frame sits at a different offset from the lidar, so trajectories have to be moved into a common frame before any number means anything.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;known-limitations&#34;&gt;Known limitations&lt;/h2&gt;
 &lt;p&gt;Stated plainly, because a safety-adjacent system that advertises only its successes is worse than useless:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Forward view only.&lt;/strong&gt; The D455 sees ~87° × 58°. Sides and rear are blind — hence the reverse speed cap. The MID360 sees 360° but isn&amp;rsquo;t used for people yet.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Forward view only.&lt;/strong&gt; The D455 sees ~87° × 58°. Sides and rear are blind, hence the reverse speed cap. The MID360 sees 360° but isn&amp;rsquo;t used for people yet.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Close range.&lt;/strong&gt; The D455&amp;rsquo;s minimum depth is ~0.4–0.5 m. Someone closer than that has no depth at all, handled by a box-size rule rather than a measurement.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Missed detections.&lt;/strong&gt; The stop logic only knows what YOLO reports. Poor light, occlusion, unusual poses and partial views all cost detections.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;People only.&lt;/strong&gt; COCO class 0 is protected; every other obstacle needs the lidar or depth path.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Python, not real-time.&lt;/strong&gt; A scheduling hiccup surfaces as stale detections and is handled as FAULT — fail-safe, but it is a fault, not protection.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Python, not real-time.&lt;/strong&gt; A scheduling hiccup surfaces as stale detections and is handled as FAULT, fail-safe, but it is a fault, not protection.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Navigation is bench- and lab-tested&lt;/strong&gt;, not deployed. No global relocalisation; losing localisation means setting the pose by hand.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id=&#34;stack&#34;&gt;Stack&lt;/h2&gt;
@@ -290,10 +290,8 @@ $$d_{stop} = d_0 + v \cdot t_{reaction} + \frac{v^2}{2a_{decel}}$$&lt;p&gt;At 0.
       <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/uav-ugv-collaborative-exploration/</link>
       <pubDate>Sun, 01 Mar 2026 00:00:00 +0000</pubDate>
       <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/uav-ugv-collaborative-exploration/</guid>
-      <description>&lt;p&gt;Research with the Multi-Agent Robotics and Autonomy Lab, Northeastern University —
-C. I. Er, S. Juttu, Y. Yazıcıoğlu, &lt;a href=&#34;https://arxiv.org/abs/2603.22507&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;arXiv:2603.22507&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The full write-up — problem, planner, coordinator, shared mapping and a hardware run —
-is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/details/grad-research-assistant/&#34;&gt;Graduate Research Assistant&lt;/a&gt; page.&lt;/p&gt;
+      <description>&lt;p&gt;Research with the Multi-Agent Robotics and Autonomy Lab, Northeastern University, C. I. Er, S. Juttu, Y. Yazıcıoğlu, &lt;a href=&#34;https://arxiv.org/abs/2603.22507&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;arXiv:2603.22507&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The full write-up: problem, planner, coordinator, shared mapping and a hardware run, is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/saikiran_juttu.github.io/details/grad-research-assistant/&#34;&gt;Graduate Research Assistant&lt;/a&gt; page.&lt;/p&gt;
 </description>
     </item>
     
@@ -302,7 +300,7 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
       <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/kimera-vio/</link>
       <pubDate>Fri, 26 Apr 2024 00:00:00 +0000</pubDate>
       <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/kimera-vio/</guid>
-      <description>&lt;p&gt;An evaluation and deployment project rather than an algorithms one. &lt;a href=&#34;https://github.com/MIT-SPARK/Kimera-VIO&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Kimera-VIO&lt;/a&gt; from MIT-SPARK was used as shipped; the work here was getting it running reproducibly, reproducing its published benchmark on EuRoC, and then pointing it at a sequence it had never seen — recorded on an Intel RealSense D455 in an ordinary office — to find out what breaks when you leave the benchmark behind.&lt;/p&gt;
+      <description>&lt;p&gt;An evaluation and deployment project rather than an algorithms one. &lt;a href=&#34;https://github.com/MIT-SPARK/Kimera-VIO&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Kimera-VIO&lt;/a&gt; from MIT-SPARK was used as shipped; the work here was getting it running reproducibly, reproducing its published benchmark on EuRoC, and then pointing it at a sequence it had never seen, recorded on an Intel RealSense D455 in an ordinary office, to find out what breaks when you leave the benchmark behind.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;what-kimera-vio-is-doing&#34;&gt;What Kimera-VIO is doing&lt;/h2&gt;
 &lt;p&gt;Worth stating, because the interesting failure later only makes sense against it.&lt;/p&gt;
@@ -310,7 +308,7 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
 &lt;p&gt;&lt;strong&gt;Back end.&lt;/strong&gt; A factor graph over position, orientation and velocity, with IMU factors and visual reprojection factors as edges, optimised incrementally by &lt;strong&gt;iSAM2&lt;/strong&gt; in GTSAM. Robust losses (Huber, Cauchy) absorb the outliers that survive the front end. Output is a pose trajectory, velocity estimates and a sparse landmark map.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Loop closure.&lt;/strong&gt; Kimera-RPGO detects loops and runs robust pose-graph optimisation over them to produce a globally consistent trajectory.&lt;/p&gt;
 &lt;h2 id=&#34;reproducibility&#34;&gt;Reproducibility&lt;/h2&gt;
-&lt;p&gt;The deliverable that mattered most was a &lt;strong&gt;saved Docker image&lt;/strong&gt; with Kimera-VIO, ROS and every dependency preinstalled — distributed as a tarball so the whole pipeline comes up in three commands:&lt;/p&gt;
+&lt;p&gt;The deliverable that mattered most was a &lt;strong&gt;saved Docker image&lt;/strong&gt; with Kimera-VIO, ROS and every dependency preinstalled, distributed as a tarball so the whole pipeline comes up in three commands:&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;docker load -i kimera-vio.tar
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;docker run -it kimera-vio
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;python3 visual.py data_pgo.csv     &lt;span class=&#34;c1&#34;&gt;# inside the container&lt;/span&gt;
@@ -318,7 +316,7 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
 &lt;p&gt;Stereo image pairs and IMU streams were synchronised and fed in through ROS.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;euroc-benchmark&#34;&gt;EuRoC benchmark&lt;/h2&gt;
-&lt;p&gt;Run on the &lt;strong&gt;EuRoC MAV&lt;/strong&gt; Vicon Room 1 sequences — &lt;code&gt;V1_01&lt;/code&gt;, &lt;code&gt;V1_02&lt;/code&gt; and &lt;code&gt;V1_03&lt;/code&gt;, spanning easy, medium and difficult, with motion-capture ground truth. That&amp;rsquo;s three of the dataset&amp;rsquo;s eleven sequences; the Machine Hall and Vicon Room 2 sets weren&amp;rsquo;t covered.&lt;/p&gt;
+&lt;p&gt;Run on the &lt;strong&gt;EuRoC MAV&lt;/strong&gt; Vicon Room 1 sequences: &lt;code&gt;V1_01&lt;/code&gt;, &lt;code&gt;V1_02&lt;/code&gt; and &lt;code&gt;V1_03&lt;/code&gt;, spanning easy, medium and difficult, with motion-capture ground truth. That&amp;rsquo;s three of the dataset&amp;rsquo;s eleven sequences; the Machine Hall and Vicon Room 2 sets weren&amp;rsquo;t covered.&lt;/p&gt;
 &lt;p&gt;ATE RMSE in metres, reproducing the published comparison across VIO pipelines:&lt;/p&gt;
 &lt;table&gt;
   &lt;thead&gt;
@@ -358,7 +356,7 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
       &lt;/tr&gt;
   &lt;/tbody&gt;
 &lt;/table&gt;
-&lt;p&gt;The pattern worth noting is the third row. Every other pipeline degrades on &lt;code&gt;V1_03&lt;/code&gt; — the difficult sequence, with faster and more aggressive motion — while Kimera-VIO holds at 0.07 m. Aggressive motion is &lt;em&gt;good&lt;/em&gt; for a visual-inertial system: it excites the IMU, which is what makes scale and gravity direction observable in the first place. Getting parameters into the range where that benchmark reproduces meant tuning IMU noise models, feature thresholds and optimiser tolerances. Throughput came out around &lt;strong&gt;25 FPS&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;The pattern worth noting is the third row. Every other pipeline degrades on &lt;code&gt;V1_03&lt;/code&gt;, the difficult sequence, with faster and more aggressive motion, while Kimera-VIO holds at 0.07 m. Aggressive motion is &lt;em&gt;good&lt;/em&gt; for a visual-inertial system: it excites the IMU, which is what makes scale and gravity direction observable in the first place. Getting parameters into the range where that benchmark reproduces meant tuning IMU noise models, feature thresholds and optimiser tolerances. Throughput came out around &lt;strong&gt;25 FPS&lt;/strong&gt;.&lt;/p&gt;
 &lt;h2 id=&#34;custom-dataset&#34;&gt;Custom dataset&lt;/h2&gt;
 &lt;p&gt;Recorded with a &lt;strong&gt;RealSense D455&lt;/strong&gt; in a room of desks, monitors and the usual office clutter, walking an approximately oval path back to the starting point.&lt;/p&gt;
 &lt;p&gt;
@@ -390,11 +388,11 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
   &lt;/div&gt;&lt;/figure&gt;
 
 &lt;em&gt;Trajectory after pose-graph optimisation. The plot renders the path in the x–y plane, so vertical motion isn&amp;rsquo;t shown.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;There is &lt;strong&gt;no ground truth&lt;/strong&gt; for this sequence — no motion capture in an office — so everything here is qualitative. No ATE, no drift percentage, and any number attached to it would be invented. What it does show is loop closure working: the path returns to where it started rather than spiralling away.&lt;/p&gt;
+&lt;p&gt;There is &lt;strong&gt;no ground truth&lt;/strong&gt; for this sequence, no motion capture in an office, so everything here is qualitative. No ATE, no drift percentage, and any number attached to it would be invented. What it does show is loop closure working: the path returns to where it started rather than spiralling away.&lt;/p&gt;
 &lt;h3 id=&#34;starting-at-rest&#34;&gt;Starting at rest&lt;/h3&gt;
-&lt;p&gt;The most useful thing this sequence taught me was a failure at the very beginning of the recording, and it isn&amp;rsquo;t a bug — it&amp;rsquo;s a property of the problem.&lt;/p&gt;
+&lt;p&gt;The most useful thing this sequence taught me was a failure at the very beginning of the recording, and it isn&amp;rsquo;t a bug. It&amp;rsquo;s a property of the problem.&lt;/p&gt;
 &lt;p&gt;Visual-inertial odometry recovers metric scale and gravity direction from the accelerometer. But an accelerometer at rest measures only gravity, and there is no way to separate &amp;ldquo;which way is down&amp;rdquo; from &amp;ldquo;how fast am I accelerating&amp;rdquo; without motion to disambiguate them. Start recording with the camera stationary and the initialiser has no excitation to work with; it converges on a poor estimate, and that error is baked into every pose that follows.&lt;/p&gt;
-&lt;p&gt;That&amp;rsquo;s exactly what happened — visible drift accumulated from the start of the trajectory, and it persisted until loop closure corrected it. It also explains the EuRoC pattern above: the &amp;ldquo;difficult&amp;rdquo; sequence is easier for VIO in this one specific respect. The practical lesson is that a data-collection protocol matters as much as a config file: move the camera through a few seconds of varied motion &lt;strong&gt;before&lt;/strong&gt; anything you care about, and the whole run improves.&lt;/p&gt;
+&lt;p&gt;That&amp;rsquo;s exactly what happened: visible drift accumulated from the start of the trajectory, and it persisted until loop closure corrected it. It also explains the EuRoC pattern above: the &amp;ldquo;difficult&amp;rdquo; sequence is easier for VIO in this one specific respect. The practical lesson is that a data-collection protocol matters as much as a config file: move the camera through a few seconds of varied motion &lt;strong&gt;before&lt;/strong&gt; anything you care about, and the whole run improves.&lt;/p&gt;
 &lt;p&gt;Elsewhere in the sequence, low-texture regions produced feature sparsity and minor drift, which pose-graph optimisation largely absorbed.&lt;/p&gt;
 &lt;h2 id=&#34;limits-and-next-steps&#34;&gt;Limits and next steps&lt;/h2&gt;
 &lt;p&gt;Kimera-VIO&amp;rsquo;s weak points on this data were the ones its authors document: drift in low-texture regions, and sensitivity to outlier visual measurements. The obvious extensions, in order of how much they&amp;rsquo;d change the picture:&lt;/p&gt;
@@ -413,8 +411,8 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
       <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/sg-slam/</link>
       <pubDate>Fri, 19 Apr 2024 00:00:00 +0000</pubDate>
       <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/sg-slam/</guid>
-      <description>&lt;p&gt;Feature-based visual SLAM assumes the world holds still. It doesn&amp;rsquo;t. When someone walks through the frame, their features get matched across keyframes like any other, and the optimiser dutifully fits a camera trajectory to a person who was never part of the scene geometry. On the TUM &lt;code&gt;fr3/walking_*&lt;/code&gt; sequences this is not a marginal degradation — ORB-SLAM2&amp;rsquo;s absolute trajectory error goes to roughly half a metre.&lt;/p&gt;
-&lt;p&gt;This project reimplements &lt;strong&gt;SG-SLAM&lt;/strong&gt; (&lt;a href=&#34;https://ieeexplore.ieee.org/document/10018238&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Cheng, Sun, Zhang &amp;amp; Zhang, &lt;em&gt;IEEE TIM&lt;/em&gt; vol. 72, 2023&lt;/a&gt;), which addresses this by adding two parallel threads to ORB-SLAM2 — one for object detection, one for semantic mapping — and a feature-rejection stage in the tracking thread that consults both geometry and semantics before deciding what to keep.&lt;/p&gt;
+      <description>&lt;p&gt;Feature-based visual SLAM assumes the world holds still. It doesn&amp;rsquo;t. When someone walks through the frame, their features get matched across keyframes like any other, and the optimiser dutifully fits a camera trajectory to a person who was never part of the scene geometry. On the TUM &lt;code&gt;fr3/walking_*&lt;/code&gt; sequences this is not a marginal degradation, ORB-SLAM2&amp;rsquo;s absolute trajectory error goes to roughly half a metre.&lt;/p&gt;
+&lt;p&gt;This project reimplements &lt;strong&gt;SG-SLAM&lt;/strong&gt; (&lt;a href=&#34;https://ieeexplore.ieee.org/document/10018238&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Cheng, Sun, Zhang &amp;amp; Zhang, &lt;em&gt;IEEE TIM&lt;/em&gt; vol. 72, 2023&lt;/a&gt;), which addresses this by adding two parallel threads to ORB-SLAM2, one for object detection, one for semantic mapping, and a feature-rejection stage in the tracking thread that consults both geometry and semantics before deciding what to keep.&lt;/p&gt;
 &lt;p&gt;
 
 
@@ -443,13 +441,13 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
                loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
   &lt;/div&gt;&lt;/figure&gt;
 
-&lt;em&gt;The three threads running together. Left: the live frame — note the green ORB features sit on desks, walls and shelving, not on the person. Bottom: the reconstructed point cloud with detected objects labelled and localised.&lt;/em&gt;&lt;/p&gt;
+&lt;em&gt;The three threads running together. Left: the live frame: note the green ORB features sit on desks, walls and shelving, not on the person. Bottom: the reconstructed point cloud with detected objects labelled and localised.&lt;/em&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;why-not-just-mask-out-the-people&#34;&gt;Why not just mask out the people&lt;/h2&gt;
 &lt;p&gt;The obvious approach is to run a detector, draw boxes around every &lt;em&gt;a priori&lt;/em&gt; dynamic class, and discard whatever falls inside. That fails in both directions, and SG-SLAM&amp;rsquo;s design is a direct response to each failure:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Things move that aren&amp;rsquo;t in a box.&lt;/strong&gt; A detector trained on 20 classes will miss a swinging door, a rolling cart, a shadow. Masking gives you no protection outside the boxes it drew.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Things in boxes aren&amp;rsquo;t always moving.&lt;/strong&gt; A parked chair, an empty sofa, a person sitting perfectly still — all get classified dynamic, all get thrown away. In a cluttered indoor scene that can mean discarding the best-textured features you have.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Things in boxes aren&amp;rsquo;t always moving.&lt;/strong&gt; A parked chair, an empty sofa, a person sitting perfectly still, all get classified dynamic, all get thrown away. In a cluttered indoor scene that can mean discarding the best-textured features you have.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id=&#34;the-rejection-criterion&#34;&gt;The rejection criterion&lt;/h2&gt;
 &lt;p&gt;The mechanism that avoids both is worth reading closely, because it is subtler than a mask. Reproduced from the paper&amp;rsquo;s Algorithm 1:&lt;/p&gt;
@@ -473,10 +471,10 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;13:     end if
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;14: end for
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;There is &lt;strong&gt;one&lt;/strong&gt; threshold, &lt;code&gt;e_std&lt;/code&gt;, and it is compared against a point-to-epipolar-line distance in both branches. The difference is that inside a detected region (line 6) that distance is first &lt;strong&gt;multiplied&lt;/strong&gt; by the object class&amp;rsquo;s dynamic weight.&lt;/p&gt;
-&lt;p&gt;So semantics act as a per-class multiplier on the geometric residual, not as a veto. A high-weight class like a person has its residual inflated, so it gets rejected on much weaker geometric evidence than a low-weight class like a chair. But a genuinely stationary object still passes — its epipolar distance is near zero, and scaling near-zero by three is still near-zero. Meanwhile line 10 runs everywhere the detector saw nothing, so unmodelled motion is still caught geometrically.&lt;/p&gt;
+&lt;p&gt;So semantics act as a per-class multiplier on the geometric residual, not as a veto. A high-weight class like a person has its residual inflated, so it gets rejected on much weaker geometric evidence than a low-weight class like a chair. But a genuinely stationary object still passes. Its epipolar distance is near zero, and scaling near-zero by three is still near-zero. Meanwhile line 10 runs everywhere the detector saw nothing, so unmodelled motion is still caught geometrically.&lt;/p&gt;
 &lt;p&gt;Two implementation details that are easy to miss: the optical flow at line 1 runs &lt;strong&gt;backwards&lt;/strong&gt;, tracking the current frame&amp;rsquo;s points into the previous frame to reconstruct correspondences, and the fundamental matrix uses the &lt;strong&gt;seven-point&lt;/strong&gt; method inside RANSAC rather than the more common normalised eight-point variant.&lt;/p&gt;
 &lt;h2 id=&#34;detector&#34;&gt;Detector&lt;/h2&gt;
-&lt;p&gt;Detection runs an &lt;strong&gt;SSD with a MobileNetV3 backbone under NCNN&lt;/strong&gt;, Tencent&amp;rsquo;s mobile CPU inference framework. That choice is what makes the real-time claim plausible without a GPU in the loop — the whole point of SG-SLAM over heavier semantic-SLAM systems is that it targets mobile platforms. The tracking thread computes its geometric quantities, blocks on the detector&amp;rsquo;s 2-D result for that frame, then runs rejection and tracks; only surviving features reach local mapping, loop closing and full bundle adjustment, all of which are unmodified ORB-SLAM2.&lt;/p&gt;
+&lt;p&gt;Detection runs an &lt;strong&gt;SSD with a MobileNetV3 backbone under NCNN&lt;/strong&gt;, Tencent&amp;rsquo;s mobile CPU inference framework. That choice is what makes the real-time claim plausible without a GPU in the loop, the whole point of SG-SLAM over heavier semantic-SLAM systems is that it targets mobile platforms. The tracking thread computes its geometric quantities, blocks on the detector&amp;rsquo;s 2-D result for that frame, then runs rejection and tracks; only surviving features reach local mapping, loop closing and full bundle adjustment, all of which are unmodified ORB-SLAM2.&lt;/p&gt;
 &lt;div style=&#34;display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:start&#34;&gt;
 &lt;div&gt;
 &lt;p&gt;
@@ -541,10 +539,10 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
 &lt;em&gt;Objects localised in 3-D with class labels.&lt;/em&gt;&lt;/p&gt;
 &lt;/div&gt;
 &lt;/div&gt;
-&lt;p&gt;The semantic mapping thread fuses the 2-D detections with per-keyframe point clouds generated from the depth images and camera poses, then extracts each object&amp;rsquo;s position and extent into a 3-D semantic object database. That database, a global OctoMap and the camera poses are all published over ROS for RViz — which is the real difference from plain ORB-SLAM2, whose output is a sparse cloud with no idea what anything is.&lt;/p&gt;
+&lt;p&gt;The semantic mapping thread fuses the 2-D detections with per-keyframe point clouds generated from the depth images and camera poses, then extracts each object&amp;rsquo;s position and extent into a 3-D semantic object database. That database, a global OctoMap and the camera poses are all published over ROS for RViz, which is the real difference from plain ORB-SLAM2, whose output is a sparse cloud with no idea what anything is.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;results&#34;&gt;Results&lt;/h2&gt;
-&lt;p&gt;Benchmark figures below are the published results from Cheng et al., reproduced here rather than independently measured. Metric is &lt;strong&gt;ATE RMSE in metres&lt;/strong&gt; — these are error &lt;em&gt;reductions&lt;/em&gt;, not accuracy gains.&lt;/p&gt;
+&lt;p&gt;Benchmark figures below are the published results from Cheng et al., reproduced here rather than independently measured. Metric is &lt;strong&gt;ATE RMSE in metres&lt;/strong&gt;. These are error &lt;em&gt;reductions&lt;/em&gt;, not accuracy gains.&lt;/p&gt;
 &lt;h3 id=&#34;tum-rgb-d&#34;&gt;TUM RGB-D&lt;/h3&gt;
 &lt;table&gt;
   &lt;thead&gt;
@@ -595,15 +593,15 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
   &lt;/tbody&gt;
 &lt;/table&gt;
 &lt;h3 id=&#34;bonn-rgb-d-dynamic-9-sequences&#34;&gt;Bonn RGB-D Dynamic (9 sequences)&lt;/h3&gt;
-&lt;p&gt;Best and worst of the set: &lt;code&gt;synchronous2&lt;/code&gt; improves 1.4069 → 0.0164 m (&lt;strong&gt;98.83%&lt;/strong&gt;), while &lt;code&gt;synchronous&lt;/code&gt; — nominally the same scene, different take — only reaches 1.1411 → 0.3262 m (&lt;strong&gt;71.41%&lt;/strong&gt;). The &lt;code&gt;moving_nonobstructing_box&lt;/code&gt; pair land around 71–79%, the &lt;code&gt;crowd&lt;/code&gt; and &lt;code&gt;person_tracking&lt;/code&gt; sequences 93–97%.&lt;/p&gt;
+&lt;p&gt;Best and worst of the set: &lt;code&gt;synchronous2&lt;/code&gt; improves 1.4069 → 0.0164 m (&lt;strong&gt;98.83%&lt;/strong&gt;), while &lt;code&gt;synchronous&lt;/code&gt;, nominally the same scene, different take, only reaches 1.1411 → 0.3262 m (&lt;strong&gt;71.41%&lt;/strong&gt;). The &lt;code&gt;moving_nonobstructing_box&lt;/code&gt; pair land around 71–79%, the &lt;code&gt;crowd&lt;/code&gt; and &lt;code&gt;person_tracking&lt;/code&gt; sequences 93–97%.&lt;/p&gt;
 &lt;h3 id=&#34;reading-the-numbers-honestly&#34;&gt;Reading the numbers honestly&lt;/h3&gt;
 &lt;p&gt;Two things about this table are worth saying out loud, because they&amp;rsquo;re the parts a results summary usually hides.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;The 31% on &lt;code&gt;sitting_static&lt;/code&gt; isn&amp;rsquo;t a weak result, it&amp;rsquo;s the control.&lt;/strong&gt; That sequence is low-dynamic — a person seated, barely moving. There is almost nothing for dynamic-feature rejection to remove, so the gain collapses to a third of what the walking sequences show. The rotational-drift table is starker still: 7.99% on the same sequence. That&amp;rsquo;s the expected shape of the result, and it&amp;rsquo;s evidence the mechanism is doing what it claims rather than just globally discarding features.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;RMSE improves far more than the median does.&lt;/strong&gt; On &lt;code&gt;walking_static&lt;/code&gt; the ATE RMSE drops 98% while the RPE median improvements sit at 43–53%. The gain is concentrated in &lt;em&gt;catastrophic&lt;/em&gt; frames — the ones where a person crossing the view wrecks the pose estimate entirely — not in the typical frame. That&amp;rsquo;s the right thing for a SLAM system to fix, since a single badly-corrupted keyframe propagates into the map, but it does mean &amp;ldquo;98% better&amp;rdquo; describes the tail, not the average.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The 31% on &lt;code&gt;sitting_static&lt;/code&gt; isn&amp;rsquo;t a weak result, it&amp;rsquo;s the control.&lt;/strong&gt; That sequence is low-dynamic, a person seated, barely moving. There is almost nothing for dynamic-feature rejection to remove, so the gain collapses to a third of what the walking sequences show. The rotational-drift table is starker still: 7.99% on the same sequence. That&amp;rsquo;s the expected shape of the result, and it&amp;rsquo;s evidence the mechanism is doing what it claims rather than just globally discarding features.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;RMSE improves far more than the median does.&lt;/strong&gt; On &lt;code&gt;walking_static&lt;/code&gt; the ATE RMSE drops 98% while the RPE median improvements sit at 43–53%. The gain is concentrated in &lt;em&gt;catastrophic&lt;/em&gt; frames, the ones where a person crossing the view wrecks the pose estimate entirely, not in the typical frame. That&amp;rsquo;s the right thing for a SLAM system to fix, since a single badly-corrupted keyframe propagates into the map, but it does mean &amp;ldquo;98% better&amp;rdquo; describes the tail, not the average.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;where-it-breaks&#34;&gt;Where it breaks&lt;/h2&gt;
-&lt;p&gt;The failure mode falls straight out of Algorithm 1, and the paper is upfront about it: &lt;strong&gt;an object moving along the epipolar line direction is invisible to this test.&lt;/strong&gt; Its features produce a point-to-epipolar-line distance of approximately zero despite genuinely moving, so line 10 accepts them as static. The semantic branch doesn&amp;rsquo;t save you either — multiplying a near-zero residual by a dynamic weight still clears the threshold. In practice that means someone walking directly toward or away from the camera is much harder to reject than someone crossing the view.&lt;/p&gt;
-&lt;p&gt;The other open item is semantic map precision. Object extents come from thresholding a depth-derived point cloud inside a 2-D box, which is coarse — good enough to say &amp;ldquo;there is a monitor at roughly here&amp;rdquo;, not good enough for manipulation.&lt;/p&gt;
+&lt;p&gt;The failure mode falls straight out of Algorithm 1, and the paper is upfront about it: &lt;strong&gt;an object moving along the epipolar line direction is invisible to this test.&lt;/strong&gt; Its features produce a point-to-epipolar-line distance of approximately zero despite genuinely moving, so line 10 accepts them as static. The semantic branch doesn&amp;rsquo;t save you either, multiplying a near-zero residual by a dynamic weight still clears the threshold. In practice that means someone walking directly toward or away from the camera is much harder to reject than someone crossing the view.&lt;/p&gt;
+&lt;p&gt;The other open item is semantic map precision. Object extents come from thresholding a depth-derived point cloud inside a 2-D box, which is coarse, good enough to say &amp;ldquo;there is a monitor at roughly here&amp;rdquo;, not good enough for manipulation.&lt;/p&gt;
 &lt;h2 id=&#34;stack&#34;&gt;Stack&lt;/h2&gt;
 &lt;p&gt;C++ (ORB-SLAM2 core), Python, Ubuntu 18.04, ROS Melodic, NCNN, OpenCV, OctoMap, RViz. Evaluated on TUM RGB-D and the Bonn RGB-D Dynamic dataset.&lt;/p&gt;
 </description>
@@ -614,16 +612,16 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
       <link>https://juttu-s.github.io/saikiran_juttu.github.io/project/dead-reckoning/</link>
       <pubDate>Tue, 09 Apr 2024 00:00:00 +0000</pubDate>
       <guid>https://juttu-s.github.io/saikiran_juttu.github.io/project/dead-reckoning/</guid>
-      <description>&lt;p&gt;Take away the GPS fix and a vehicle has to work out where it is from acceleration and rotation alone. This project does that end to end on real data — instrument a car, calibrate the magnetometer properly, fuse a heading estimate, integrate forward velocity, and reconstruct the trajectory — then compares the result against GPS to find out how long dead reckoning actually survives.&lt;/p&gt;
+      <description>&lt;p&gt;Take away the GPS fix and a vehicle has to work out where it is from acceleration and rotation alone. This project does that end to end on real data: instrument a car, calibrate the magnetometer properly, fuse a heading estimate, integrate forward velocity, and reconstruct the trajectory, then compares the result against GPS to find out how long dead reckoning actually survives.&lt;/p&gt;
 &lt;p&gt;The short answer: &lt;strong&gt;about three minutes.&lt;/strong&gt; After that it is off by the length of a city block.&lt;/p&gt;
 &lt;p&gt;Coursework for &lt;strong&gt;EECE5554: Robotics Sensing and Navigation&lt;/strong&gt; at Northeastern.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;setup&#34;&gt;Setup&lt;/h2&gt;
-&lt;p&gt;A &lt;strong&gt;VectorNav VN-100&lt;/strong&gt; IMU mounted inside the vehicle in a custom holder, deliberately aligned so its &lt;strong&gt;x-axis points along the vehicle&amp;rsquo;s forward direction&lt;/strong&gt; and the unit sits level. That alignment is doing real work later — it&amp;rsquo;s what lets &lt;code&gt;accel_x&lt;/code&gt; be treated as forward acceleration and &lt;code&gt;accel_y&lt;/code&gt; as lateral without a rotation. A magnetic-mount GPS puck went on the roof, both feeding one laptop over ROS.&lt;/p&gt;
+&lt;p&gt;A &lt;strong&gt;VectorNav VN-100&lt;/strong&gt; IMU mounted inside the vehicle in a custom holder, deliberately aligned so its &lt;strong&gt;x-axis points along the vehicle&amp;rsquo;s forward direction&lt;/strong&gt; and the unit sits level. That alignment is doing real work later. It&amp;rsquo;s what lets &lt;code&gt;accel_x&lt;/code&gt; be treated as forward acceleration and &lt;code&gt;accel_y&lt;/code&gt; as lateral without a rotation. A magnetic-mount GPS puck went on the roof, both feeding one laptop over ROS.&lt;/p&gt;
 &lt;p&gt;Two datasets:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Circles&lt;/strong&gt; — five laps of the Ruggles station circle, recorded purely to excite the magnetometer through a full 360° of heading. This is calibration data, not navigation data.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Driving&lt;/strong&gt; — a 2–3 km route around Boston with at least ten turns, roughly 1300 s, routed to avoid tunnels and underpasses so the GPS reference stays continuous.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Circles&lt;/strong&gt;, five laps of the Ruggles station circle, recorded purely to excite the magnetometer through a full 360° of heading. This is calibration data, not navigation data.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Driving&lt;/strong&gt;, a 2–3 km route around Boston with at least ten turns, roughly 1300 s, routed to avoid tunnels and underpasses so the GPS reference stays continuous.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;magnetometer-calibration&#34;&gt;Magnetometer calibration&lt;/h2&gt;
@@ -646,7 +644,7 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
 
 &lt;figure  &gt;
   &lt;div class=&#34;flex justify-center	&#34;&gt;
-    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Magnetometer X-Y scatter before and after calibration — the measured ring offset from the origin, the calibrated ring centred on it&#34; srcset=&#34;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Magnetometer X-Y scatter before and after calibration, the measured ring offset from the origin, the calibrated ring centred on it&#34; srcset=&#34;
                /saikiran_juttu.github.io/project/dead-reckoning/magnetometer-calibration_hu14454973726823894715.webp 400w,
                /saikiran_juttu.github.io/project/dead-reckoning/magnetometer-calibration_hu7592282109666284957.webp 760w,
                /saikiran_juttu.github.io/project/dead-reckoning/magnetometer-calibration_hu17823870522234568360.webp 1200w&#34;
@@ -659,15 +657,15 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
 &lt;em&gt;Five laps of the Ruggles circle. Orange is raw, blue is corrected.&lt;/em&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;The ring is off-centre&lt;/strong&gt; → &lt;strong&gt;hard iron&lt;/strong&gt; distortion. A constant field offset from permanent magnets, ferrous structure or current-carrying conductors near the sensor. The raw ring here sits up and to the right of the origin, biased by roughly 0.27 G in x and 0.22 G in y. Correction is a per-axis bias subtraction that recentres the cluster.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;The ring is deformed&lt;/strong&gt; → &lt;strong&gt;soft iron&lt;/strong&gt; distortion. Non-uniform scaling and rotation from nearby ferrous material. You can see it in both rings as a distinct kink near the +x side — the shape isn&amp;rsquo;t circular and no amount of translation fixes that. Correction is a matrix that scales and rotates the data back toward a circle.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The ring is deformed&lt;/strong&gt; → &lt;strong&gt;soft iron&lt;/strong&gt; distortion. Non-uniform scaling and rotation from nearby ferrous material. You can see it in both rings as a distinct kink near the +x side, the shape isn&amp;rsquo;t circular and no amount of translation fixes that. Correction is a matrix that scales and rotates the data back toward a circle.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;The parameters come from a least-squares ellipse fit to the circle-driving data, applied as bias subtraction followed by the correction matrix. Being able to read &lt;em&gt;which&lt;/em&gt; distortion you have off the plot before fixing either is the useful part of this exercise — the two have different causes and different remedies, and the geometry tells you which you&amp;rsquo;re looking at.&lt;/p&gt;
+&lt;p&gt;The parameters come from a least-squares ellipse fit to the circle-driving data, applied as bias subtraction followed by the correction matrix. Being able to read &lt;em&gt;which&lt;/em&gt; distortion you have off the plot before fixing either is the useful part of this exercise: the two have different causes and different remedies, and the geometry tells you which you&amp;rsquo;re looking at.&lt;/p&gt;
 &lt;h2 id=&#34;heading&#34;&gt;Heading&lt;/h2&gt;
-&lt;p&gt;Neither heading source is usable alone. The magnetometer gives absolute heading but is noisy and sensitive to the vehicle&amp;rsquo;s own electrical and magnetic environment. The gyro is clean over short intervals but integrates its bias without bound — the raw integrated yaw here climbs to about &lt;strong&gt;+405°&lt;/strong&gt; by t ≈ 560 s and plateaus near 300°, which is meaningless as an absolute heading.&lt;/p&gt;
+&lt;p&gt;Neither heading source is usable alone. The magnetometer gives absolute heading but is noisy and sensitive to the vehicle&amp;rsquo;s own electrical and magnetic environment. The gyro is clean over short intervals but integrates its bias without bound, the raw integrated yaw here climbs to about &lt;strong&gt;+405°&lt;/strong&gt; by t ≈ 560 s and plateaus near 300°, which is meaningless as an absolute heading.&lt;/p&gt;
 &lt;p&gt;A complementary filter takes the half of each signal that&amp;rsquo;s trustworthy:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;0.5 Hz low-pass&lt;/strong&gt; on magnetometer yaw — keeps the slow-moving absolute reference, discards the noise&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;0.1 Hz high-pass&lt;/strong&gt; on gyro yaw — keeps short-term rate fidelity, discards the drift&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;0.5 Hz low-pass&lt;/strong&gt; on magnetometer yaw, keeps the slow-moving absolute reference, discards the noise&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;0.1 Hz high-pass&lt;/strong&gt; on gyro yaw, keeps short-term rate fidelity, discards the drift&lt;/li&gt;
 &lt;li&gt;blended with coefficient &lt;strong&gt;0.98&lt;/strong&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;
@@ -701,8 +699,8 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
 &lt;em&gt;The two filtered branches, the fused output, and the VN-100&amp;rsquo;s internal estimate for comparison.&lt;/em&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;forward-velocity-and-the-number-that-gave-the-game-away&#34;&gt;Forward velocity, and the number that gave the game away&lt;/h2&gt;
-&lt;p&gt;Integrating raw accelerometer output produces nonsense. The raw forward-velocity trace peaks around &lt;strong&gt;+35 m/s&lt;/strong&gt; and dips to &lt;strong&gt;−15 m/s&lt;/strong&gt; — the car did neither. That&amp;rsquo;s accelerometer bias being integrated into an unbounded ramp, plus road vibration and the gravity component that any unnoticed slope injects into the forward axis.&lt;/p&gt;
-&lt;p&gt;Two corrections bring it into physical range: a high-pass filter on forward acceleration to strip the low-frequency bias, then clamps — negative velocities to zero, plus an upper bound. That gets the adjusted trace to a plausible &lt;strong&gt;0–11 m/s&lt;/strong&gt;, against GPS-derived velocity peaking at 12.7 m/s.&lt;/p&gt;
+&lt;p&gt;Integrating raw accelerometer output produces nonsense. The raw forward-velocity trace peaks around &lt;strong&gt;+35 m/s&lt;/strong&gt; and dips to &lt;strong&gt;−15 m/s&lt;/strong&gt;. The car did neither. That&amp;rsquo;s accelerometer bias being integrated into an unbounded ramp, plus road vibration and the gravity component that any unnoticed slope injects into the forward axis.&lt;/p&gt;
+&lt;p&gt;Two corrections bring it into physical range: a high-pass filter on forward acceleration to strip the low-frequency bias, then clamps, negative velocities to zero, plus an upper bound. That gets the adjusted trace to a plausible &lt;strong&gt;0–11 m/s&lt;/strong&gt;, against GPS-derived velocity peaking at 12.7 m/s.&lt;/p&gt;
 &lt;p&gt;
 
 
@@ -733,8 +731,8 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
 
 &lt;em&gt;Blue: integrate the raw signal and the car reaches 35 m/s and reverses. Orange: after high-pass filtering and clamping.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;Then aligning the dead-reckoned track to GPS required scaling the IMU distances by &lt;strong&gt;2.25×&lt;/strong&gt;.&lt;/p&gt;
-&lt;p&gt;That factor is the most informative number in the whole project, and it isn&amp;rsquo;t a calibration constant — it&amp;rsquo;s a symptom. A 2.25× scale error means the integrated velocity was systematically &lt;strong&gt;less than half&lt;/strong&gt; the true speed, and both corrections above are implicated. The high-pass filter that removed accelerometer bias also removed genuine low-frequency acceleration, because a car accelerating gently from a light and a slowly-drifting bias occupy the same part of the spectrum. And clamping negative velocity to zero doesn&amp;rsquo;t just discard drift — it &lt;strong&gt;rectifies&lt;/strong&gt; the signal, converting every real deceleration the drifting integrator pushed below zero into &amp;ldquo;stationary&amp;rdquo;. Distance travelled comes out short in both cases.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;The filter that fixed the drift destroyed the scale.&lt;/strong&gt; Getting both would need the bias estimated as a state rather than filtered out — which is the argument for a Kalman filter over hand-tuned Butterworths, and the direction I&amp;rsquo;d take this next.&lt;/p&gt;
+&lt;p&gt;That factor is the most informative number in the whole project, and it isn&amp;rsquo;t a calibration constant. It&amp;rsquo;s a symptom. A 2.25× scale error means the integrated velocity was systematically &lt;strong&gt;less than half&lt;/strong&gt; the true speed, and both corrections above are implicated. The high-pass filter that removed accelerometer bias also removed genuine low-frequency acceleration, because a car accelerating gently from a light and a slowly-drifting bias occupy the same part of the spectrum. And clamping negative velocity to zero doesn&amp;rsquo;t just discard drift. It &lt;strong&gt;rectifies&lt;/strong&gt; the signal, converting every real deceleration the drifting integrator pushed below zero into &amp;ldquo;stationary&amp;rdquo;. Distance travelled comes out short in both cases.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The filter that fixed the drift destroyed the scale.&lt;/strong&gt; Getting both would need the bias estimated as a state rather than filtered out, which is the argument for a Kalman filter over hand-tuned Butterworths, and the direction I&amp;rsquo;d take this next.&lt;/p&gt;
 &lt;h2 id=&#34;trajectory&#34;&gt;Trajectory&lt;/h2&gt;
 &lt;p&gt;
 
@@ -770,10 +768,10 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
 &lt;li&gt;The two agree to within about &lt;strong&gt;2 m for the first 150–200 s&lt;/strong&gt;&lt;/li&gt;
 &lt;li&gt;After that they diverge, reaching roughly &lt;strong&gt;400 m&lt;/strong&gt; of displacement error by the end of the ~2–3 km route&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;Dead reckoning worked best exactly where you&amp;rsquo;d expect — early, on straight, level road. It degraded with each successive turn, and the two causes are &lt;strong&gt;gyro bias instability&lt;/strong&gt; feeding heading error into every subsequent position update, and &lt;strong&gt;unanticipated road slopes&lt;/strong&gt; tilting gravity onto the forward axis where it gets integrated as acceleration.&lt;/p&gt;
-&lt;p&gt;One honest wrinkle in the alignment: the IMU track was rotated 14° and the GPS track 25°, in opposite service of making the first straight segments agree. Rotating &lt;em&gt;both&lt;/em&gt; by &lt;em&gt;different&lt;/em&gt; amounts means the result no longer references true north — a single rotation of the difference would have been the defensible choice.&lt;/p&gt;
+&lt;p&gt;Dead reckoning worked best exactly where you&amp;rsquo;d expect, early, on straight, level road. It degraded with each successive turn, and the two causes are &lt;strong&gt;gyro bias instability&lt;/strong&gt; feeding heading error into every subsequent position update, and &lt;strong&gt;unanticipated road slopes&lt;/strong&gt; tilting gravity onto the forward axis where it gets integrated as acceleration.&lt;/p&gt;
+&lt;p&gt;One honest wrinkle in the alignment: the IMU track was rotated 14° and the GPS track 25°, in opposite service of making the first straight segments agree. Rotating &lt;em&gt;both&lt;/em&gt; by &lt;em&gt;different&lt;/em&gt; amounts means the result no longer references true north, a single rotation of the difference would have been the defensible choice.&lt;/p&gt;
 &lt;h2 id=&#34;the-takeaway&#34;&gt;The takeaway&lt;/h2&gt;
-&lt;p&gt;There&amp;rsquo;s a usable operating envelope here and it&amp;rsquo;s narrow. Roughly &lt;strong&gt;150–200 seconds of GPS outage&lt;/strong&gt; is survivable at 2 m accuracy, which is enough to cross a tunnel or an urban canyon. It is nowhere near enough to navigate on, and the failure is not graceful — error grows superlinearly as heading error compounds. Any real system needs periodic absolute fixes, and the interesting engineering question is how sparse those fixes can be, not whether you need them.&lt;/p&gt;
+&lt;p&gt;There&amp;rsquo;s a usable operating envelope here and it&amp;rsquo;s narrow. Roughly &lt;strong&gt;150–200 seconds of GPS outage&lt;/strong&gt; is survivable at 2 m accuracy, which is enough to cross a tunnel or an urban canyon. It is nowhere near enough to navigate on, and the failure is not graceful, error grows superlinearly as heading error compounds. Any real system needs periodic absolute fixes, and the interesting engineering question is how sparse those fixes can be, not whether you need them.&lt;/p&gt;
 &lt;h2 id=&#34;stack&#34;&gt;Stack&lt;/h2&gt;
 &lt;p&gt;ROS (rosbag, sensor nodes), Python, SciPy (&lt;code&gt;butter&lt;/code&gt;/&lt;code&gt;filtfilt&lt;/code&gt;, least-squares fitting), matplotlib, UTM projection. Hardware: VectorNav VN-100, magnetic-mount GPS puck, Northeastern&amp;rsquo;s instrumented &amp;ldquo;nuance&amp;rdquo; vehicle.&lt;/p&gt;
 </description>
@@ -787,7 +785,7 @@ is on the &lt;a href=&#34;https://juttu-s.github.io/saikiran_juttu.github.io/sai
       <description>&lt;h2 id=&#34;energy-aware-collaborative-exploration-for-a-uavugv-team&#34;&gt;Energy-Aware Collaborative Exploration for a UAV–UGV Team&lt;/h2&gt;
 &lt;p&gt;Multi-Agent Robotics and Autonomy Lab, Northeastern University.&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;Er, Juttu, Yazıcıoğlu — submitted to &lt;strong&gt;IROS 2026&lt;/strong&gt;.
+&lt;p&gt;Er, Juttu, Yazıcıoğlu, accepted at &lt;strong&gt;IROS 2026&lt;/strong&gt;.
 &lt;a href=&#34;https://arxiv.org/abs/2603.22507&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;arXiv:2603.22507&lt;/a&gt; ·
 &lt;a href=&#34;https://github.com/juttu-s/uav-ugv-collaborative-exploration&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;code&lt;/a&gt;&lt;/p&gt;
 &lt;/blockquote&gt;
@@ -800,8 +798,8 @@ is attached to the release.&lt;/em&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id=&#34;the-problem&#34;&gt;The problem&lt;/h2&gt;
 &lt;p&gt;A quadrotor has maybe fifteen minutes of flight time. That is the binding
-constraint on aerial exploration, and the usual fix — fly back to a fixed
-charging station — wastes an increasing fraction of each tour on transit as the
+constraint on aerial exploration, and the usual fix, fly back to a fixed
+charging station, wastes an increasing fraction of each tour on transit as the
 frontier moves away.&lt;/p&gt;
 &lt;p&gt;So the ground robot becomes the charging station. The UAV flies a sequence of
 &lt;strong&gt;energy-bounded tours&lt;/strong&gt;, each ending in a rendezvous where it lands on a
@@ -813,7 +811,7 @@ UGV cannot climb. In the test arenas neither robot alone achieves full coverage.
 &lt;h2 id=&#34;planning&#34;&gt;Planning&lt;/h2&gt;
 &lt;p&gt;Exploration targets are sampled into a &lt;strong&gt;density-aware layered PRM&lt;/strong&gt; spanning
 air and ground, and each pair of tours comes from solving &lt;strong&gt;coupled orienteering
-problems&lt;/strong&gt; — maximise information gain subject to a shared rendezvous time
+problems&lt;/strong&gt;, maximise information gain subject to a shared rendezvous time
 budget.&lt;/p&gt;
 &lt;p&gt;The coupling lives in one line. Candidate aerial targets are scored&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-fallback&#34; data-lang=&#34;fallback&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;score = info_gain · exp(−λ · t_ugv_path)
@@ -824,20 +822,19 @@ because the rendezvous has to be feasible or the tour strands the drone. Four
 hard gates sit on top: a candidate is rejected if its gain is ≤ 10, if it has no
 ground twin, if the vertical corridor between the aerial node and its twin is
 not collision-free, or if that twin is unreachable in the ground graph.&lt;/p&gt;
-&lt;p&gt;The orienteering problems are solved with &lt;strong&gt;GRASP with path relinking&lt;/strong&gt; —
-randomised greedy insertion by score-to-time ratio, 2-opt and swap-insert local
+&lt;p&gt;The orienteering problems are solved with &lt;strong&gt;GRASP with path relinking&lt;/strong&gt;: randomised greedy insertion by score-to-time ratio, 2-opt and swap-insert local
 search, then path relinking between elite solutions. Every move is validated
 against the roadmap, with infinite time-matrix entries for non-edges, so no tour
 can shortcut off a collision-checked edge.&lt;/p&gt;
 &lt;h2 id=&#34;coordination&#34;&gt;Coordination&lt;/h2&gt;
 &lt;p&gt;A 20 Hz state machine runs the mission: initial takeoff, a 360° scan to seed the
 map, then plan → execute → rendezvous → recharge until the planner latches
-completion at 97% coverage. Both tours execute &lt;strong&gt;simultaneously&lt;/strong&gt; — the UAV gets
+completion at 97% coverage. Both tours execute &lt;strong&gt;simultaneously&lt;/strong&gt;, the UAV gets
 its whole path at once, the UGV gets waypoints dispatched one at a time through
 &lt;code&gt;move_base&lt;/code&gt;.&lt;/p&gt;
 &lt;p&gt;Three details that only show up once it runs on hardware:&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Landing alignment.&lt;/strong&gt; Each UGV waypoint is given a yaw pointing at the next one,
-for smooth navigation — except the last, which instead inherits the &lt;em&gt;UAV&amp;rsquo;s&lt;/em&gt; final
+for smooth navigation, except the last, which instead inherits the &lt;em&gt;UAV&amp;rsquo;s&lt;/em&gt; final
 orientation. That is what squares the landing platform up with the descending
 drone.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Touchdown debouncing.&lt;/strong&gt; Touchdown is confirmed only after the UAV holds below
@@ -845,7 +842,7 @@ drone.&lt;/p&gt;
 otherwise end a tour early, mid-descent.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Replanning has to be joint.&lt;/strong&gt; If the UAV replans around an obstacle during
 execution, the coordinator cancels the UGV&amp;rsquo;s active goal and recomputes &lt;em&gt;both&lt;/em&gt;
-tours. The tours are coupled through a shared rendezvous — replanning one in
+tours. The tours are coupled through a shared rendezvous, replanning one in
 isolation silently breaks the guarantee that the drone can reach the ground
 robot before its budget runs out.&lt;/p&gt;
 &lt;h2 id=&#34;shared-mapping&#34;&gt;Shared mapping&lt;/h2&gt;
