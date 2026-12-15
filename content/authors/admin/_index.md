@@ -7,7 +7,7 @@ status:
   icon: 🤖
 superuser: true
 highlight_name: true
-role: Robotics Software Engineer
+role: Robotics Engineer
 avatar:
   size: 10000  # You can increase this to 180 or 200 if you'd like
   shape: rectangle # Or use "rectangle" for a square image

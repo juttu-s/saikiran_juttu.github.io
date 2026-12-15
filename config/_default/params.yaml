@@ -14,7 +14,7 @@ marketing:
     site_type: Person
     local_business_type: ''
     org_name: 'Northeastern University'
-    description: 'Robotics Software Engineer with an MS in Robotics from Northeastern University, specializing in SLAM, state estimation, multi-robot planning, and ROS 2 autonomy on embedded platforms.'
+    description: 'Robotics Engineer with an MS in Robotics from Northeastern University, specializing in SLAM, state estimation, multi-robot planning, and autonomy deployed on embedded platforms.'
     twitter: ''
 
 # Site header
